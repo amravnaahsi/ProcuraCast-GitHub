@@ -4,7 +4,7 @@ Kaya AI Grand Challenge · Track 03 Vertical Agents (Amber sub-agents) · Studen
 
 ProcuraCast is a suite of three construction-procurement specialists. Each can be called on its own by another agent over MCP, and they also run as one chain where each output feeds the next.
 
-**Demo video:** [link]  ·  **Pitch deck:** [link]
+**Demo video:** https://youtu.be/fd_O0PPTD_U  ·  **Pitch deck:** https://drive.google.com/file/d/13VOZEmaEac3gD1NYt7sce-o3mJGRi6f9/view?usp=sharing
 
 **Team Reflections, IIT Bombay:** Ishaan · Nyasa · Paritosh
 
