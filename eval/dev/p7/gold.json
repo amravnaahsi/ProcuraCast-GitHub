@@ -1,0 +1,12 @@
+{
+ "winner": "everest_steel_infra",
+ "status": "award",
+ "landed": {
+  "kirby_building_systems": 23180000,
+  "pennar_engineered_bldg": 24605000,
+  "everest_steel_infra": 22588000,
+  "zamil_steel_india": 23789500,
+  "lloyds_heavy_fab": 23550000
+ },
+ "reason": null
+}

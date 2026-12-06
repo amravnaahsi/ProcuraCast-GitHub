@@ -1,0 +1,27 @@
+VERTIV ENERGY PRIVATE LIMITED
+Ref: VEPL/HYD/DC/2026/6019
+Date: 09 October 2026
+
+To: VP - Infrastructure Procurement, Telangana CloudCore Data Centres Pvt. Ltd., Hyderabad
+Subject: Commercial Proposal - 4 Nos. 400 kVA Modular UPS with Li-ion Banks (RFQ-103)
+
+Dear Sir,
+We are pleased to quote our Liebert Trinergy / EXL modular 400 kVA UPS systems with 15-min
+Lithium-Ion battery cabinets for HYD-2.
+
+1. COMMERCIAL SUMMARY (EX-GST, FOR GACHIBOWLI SITE)
+   400 kVA Modular UPS + 15-min Li-ion Bank: INR 46.50 lakh per UPS
+   Total for 4 Nos.: INR 1,86,00,000
+
+2. DELIVERY COMMITMENT
+   Promised arrival at Gachibowli site: Day 79 from PO date.
+
+3. COMMERCIAL NOTES & ANNEXURE B
+   - EMD: 2% | Warranty: 24 mos UPS / 60 mos battery | Offer Validity: 45 days | PBG: 10%.
+   - Included: External 800A 4P MBS, seismic battery racks with BMS Modbus/SNMP gateway, and
+     interconnecting DC power cables between UPS and battery cabinets.
+   - Annexure B, Note 6: Dummy load bank arrangement and diesel/power consumption during site
+     IST shall be arranged by the data centre operator.
+
+Yours truly,
+Karthik Reddy, Director - Hyperscale & Colocation

@@ -1,0 +1,3 @@
+activity,days,predecessors,needs_delivery,target_day,delay_cost_per_day
+Pump foundation,20,,false,,
+Pump installation,10,Pump foundation,true,50,10000

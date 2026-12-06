@@ -1,0 +1,107 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 24.02,
+  "tokens_in": 1018,
+  "tokens_out": 962,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "item_03.txt",
+   "quantity": 7,
+   "unit": "condensate trays",
+   "quantity_quote": "Please quote for the supply of 7 condensate trays for Saffron Jetty.",
+   "items": [
+    {
+     "id": "a",
+     "description": "packing",
+     "adder": 1450,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "If excluded, add INR 1,450 once per complete order",
+     "line": 4
+    }
+   ],
+   "target_day": 16,
+   "delay_cost_per_day": 300,
+   "delay_quote": "Charge INR 300 per calendar day after Day 16.",
+   "delay_file": "item_03.txt",
+   "currency": "INR",
+   "fx": {
+    "USD": null
+   },
+   "unit_rate_governs": true,
+   "words_prevail": false
+  },
+  "suppliers": [
+   {
+    "name": "PECAN HEATH",
+    "files": [
+     "item_01.txt"
+    ],
+    "price_total": 32340,
+    "price_currency": "INR",
+    "price_quote": "Unit price INR 4,620 per tray. Extended total INR 30,340.",
+    "price_file": "item_01.txt",
+    "price_line": 3,
+    "price_basis": "4,620 x 7",
+    "unit_price": 4620,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 16,
+    "arrival_quote": "Delivery to site Day 16.",
+    "arrival_file": "item_01.txt",
+    "arrival_line": 3,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Packing included.",
+      "file": "item_01.txt",
+      "line": 3
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": [
+     "Unit rate INR 4,620 multiplied by 7 trays equals 32,340, which differs from printed extended total of 30,340. Unit rate governs per RFQ terms."
+    ]
+   },
+   {
+    "name": "PEARL CAIRN",
+    "files": [
+     "item_02.txt"
+    ],
+    "price_total": 31500,
+    "price_currency": "INR",
+    "price_quote": "Unit price INR 4,500 per tray. Extended total INR 31,500.",
+    "price_file": "item_02.txt",
+    "price_line": 3,
+    "price_basis": "4,500 x 7",
+    "unit_price": 4500,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 15,
+    "arrival_quote": "Delivery to site Day 15.",
+    "arrival_file": "item_02.txt",
+    "arrival_line": 3,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Packing included.",
+      "file": "item_02.txt",
+      "line": 3
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

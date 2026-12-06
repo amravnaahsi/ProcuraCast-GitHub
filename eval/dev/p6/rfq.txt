@@ -1,0 +1,29 @@
+REQUEST FOR QUOTATION (RFQ)
+RFQ Ref: CLH/CHN/CBL/2026/058
+Date: 05 October 2026
+Buyer: Coromandel Logistics Hub Pvt. Ltd., SIPCOT Industrial Park, Sriperumbudur, Chennai
+Project: 11 kV Ring Main Feeder Cabling - Blocks A to D
+
+1. REQUIREMENT SUMMARY
+Supply and delivery of 4,500 metres (4.5 km / 9 standard drums of 500 m each) of
+3C x 240 sq.mm, 11 kV (E) Grade, XLPE Insulated, Galvanised Steel Flat Strip Armoured,
+FRLS PVC Outer Sheathed Stranded Aluminium Conductor Power Cable (IS 7098 Part 2).
+
+2. REQUIRED SUPPLY AND WORK ITEMS & COST ADDERS
+All offers must be ex-GST (18% at actuals) and include the following required items. Any
+excluded item will be added during evaluation at the stated rates below:
+  (a) Non-returnable steel drums (500 m standard length, 9 drums): INR 28,000 per drum
+  (b) Heat-shrinkable indoor/outdoor 11 kV termination kits (18 kits total): INR 18,500 per kit
+  (c) Factory acceptance high-voltage & partial discharge witness test: INR 95,000 lump sum
+  (d) Freight & transit insurance to Sriperumbudur site (FOR site): INR 1,80,000 lump sum
+
+3. SCHEDULE & EVALUATION BASIS
+Target arrival day and daily delay cost are given by the delivery-gated line in schedule.csv.
+Evaluation formula (strict):
+  landed cost = quantity x unit price + stated adders for each required item that a bid excludes + delay_cost_per_day x max(0, promised arrival day - target day).
+No forecasting: do NOT adjust promised arrival days using history.csv.
+Unconditional pricing only: LME-linked conditional discounts or metal-index rebates are not
+applied during bid leveling.
+
+4. COMMERCIAL INFORMATION
+- EMD: 1.5% | Warranty: 18 months from delivery | Offer Validity: 30 days | Retention: 5%

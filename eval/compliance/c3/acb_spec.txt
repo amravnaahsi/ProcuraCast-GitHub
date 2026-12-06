@@ -1,0 +1,10 @@
+MALWA METRO RAIL - SPECIFICATION FOR LT AIR CIRCUIT BREAKERS (4 Nos.)
+Clause 4.1  Rated current: 2500 A
+Clause 4.2  Ultimate breaking capacity Icu: 50 kA minimum at 415 V
+Clause 4.3  Poles: 4P
+Clause 4.4  Release: microprocessor based with LSIG protection
+Clause 4.5  Enclosure degree of protection: IP54
+Clause 4.6  Standard: IEC 60947-2
+Clause 4.7  Make: Schneider Masterpact MTZ or approved equal
+Clause 4.8  Operation: motorised, 240 V AC
+Clause 4.9  Auxiliary contacts: minimum 4NO + 4NC

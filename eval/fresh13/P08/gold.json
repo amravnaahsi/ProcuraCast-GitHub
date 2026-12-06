@@ -1,0 +1,14 @@
+{
+ "winner": "Sable Inlet",
+ "status": "award",
+ "landed": {
+  "Sable Inlet": 64000,
+  "Ochre Tor": null
+ },
+ "landed_range": {
+  "Ochre Tor": [
+   76500,
+   84000
+  ]
+ }
+}

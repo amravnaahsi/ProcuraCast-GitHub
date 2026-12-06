@@ -1,0 +1,13 @@
+BHARAT TRANSFORMERS LTD - GUARANTEED TECHNICAL PARTICULARS
+Ref BTL/GTP/2026/31
+
+Rating: 2000 kVA, ONAN
+Voltage ratio: 11 kV / 433 V
+Percentage impedance: 6.5 %
+No-load loss: 2.4 kW
+Load loss at 75 °C: 18.5 kW
+Vector group: Dyn11
+Winding: Aluminium
+Top oil temperature rise: 45 °C
+Tap changer: off-circuit (OCTC), ±5 % in 2.5 % steps
+Design standard: IS 1180

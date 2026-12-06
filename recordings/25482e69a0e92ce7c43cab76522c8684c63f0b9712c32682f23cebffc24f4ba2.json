@@ -1,0 +1,335 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 41.83,
+  "tokens_in": 4280,
+  "tokens_out": 3787,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "rfq.txt",
+   "quantity": 185,
+   "unit": "MT",
+   "quantity_quote": "185 Metric Tonnes (MT)",
+   "items": [
+    {
+     "id": "a",
+     "description": "SA 2.5 abrasive grit blasting & 75-micron zinc-rich epoxy primer",
+     "adder": 6500,
+     "count": 185,
+     "basis": "per_unit",
+     "quote": "(a) SA 2.5 abrasive grit blasting & 75-micron zinc-rich epoxy primer: INR 6,500 per MT",
+     "line": 15
+    },
+    {
+     "id": "b",
+     "description": "100% Ultrasonic Testing (UT) on full-penetration flange butt welds + NDT report",
+     "adder": 240000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(b) 100% Ultrasonic Testing (UT) on full-penetration flange butt welds + NDT report: INR 2,40,000 lump sum",
+     "line": 16
+    },
+    {
+     "id": "c",
+     "description": "High-strength friction-grip (HSFG) Grade 10.9 M24 bolts, nuts & washers (supply)",
+     "adder": 4200,
+     "count": 185,
+     "basis": "per_unit",
+     "quote": "(c) High-strength friction-grip (HSFG) Grade 10.9 M24 bolts, nuts & washers (supply): INR 4,200 per MT",
+     "line": 17
+    },
+    {
+     "id": "d",
+     "description": "Site erection using 80T mobile crane & plumb/alignment",
+     "adder": 14500,
+     "count": 185,
+     "basis": "per_unit",
+     "quote": "(d) Site erection using 80T mobile crane & plumb/alignment: INR 14,500 per MT",
+     "line": 18
+    }
+   ],
+   "target_day": 60,
+   "delay_cost_per_day": 55000,
+   "delay_quote": "Portal frame steel arrival & bay erection,18,Grade slab sub-base compaction,true,60,55000",
+   "delay_file": "schedule.csv",
+   "currency": "INR",
+   "fx": null,
+   "unit_rate_governs": null,
+   "words_prevail": null
+  },
+  "suppliers": [
+   {
+    "name": "Everest Industries Limited",
+    "files": [
+     "bids\\everest_steel_infra.txt",
+     "amendments\\2026-10-14_everest_add1.txt",
+     "amendments\\2026-10-20_everest_add2.txt"
+    ],
+    "price_total": 22533000,
+    "price_currency": "INR",
+    "price_quote": "revised firm all-in rate of INR 1,21,800 per MT (Total INR 2,25,33,000 for 185 MT)",
+    "price_file": "amendments\\2026-10-20_everest_add2.txt",
+    "price_line": 12,
+    "price_basis": "1,21,800 per MT for 185 MT",
+    "unit_price": 121800,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 61,
+    "arrival_quote": "We also pull our promised site arrival to Day 61.",
+    "arrival_file": "amendments\\2026-10-20_everest_add2.txt",
+    "arrival_line": 13,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "include BOTH SA 2.5 grit blasting with 75-micron zinc-rich epoxy primer",
+      "file": "amendments\\2026-10-20_everest_add2.txt",
+      "line": 10
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "100% Ultrasonic Testing (UT) on Flange Butt Welds | 1 Lot | Included",
+      "file": "bids\\everest_steel_infra.txt",
+      "line": 7
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "AND Grade 10.9 HSFG bolts/nuts/washers",
+      "file": "amendments\\2026-10-20_everest_add2.txt",
+      "line": 11
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "Site Erection (80T Mobile Crane) & Alignment | 185 MT | Included",
+      "file": "bids\\everest_steel_infra.txt",
+      "line": 8
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Kirby Building Systems & Structures India Pvt. Ltd.",
+    "files": [
+     "bids\\kirby_building_systems.txt"
+    ],
+    "price_total": 22940000,
+    "price_currency": "INR",
+    "price_quote": "All-inclusive Rate: INR 1,24,000 per MT (Total for 185 MT: INR 2,29,40,000)",
+    "price_file": "bids\\kirby_building_systems.txt",
+    "price_line": 13,
+    "price_basis": "1,24,000 per MT for 185 MT",
+    "unit_price": 124000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 58,
+    "arrival_quote": "Promised arrival at Taloja site: Day 58 from PO issuance.",
+    "arrival_file": "bids\\kirby_building_systems.txt",
+    "arrival_line": 16,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Included: SA 2.5 grit blasting with 75-micron zinc-rich epoxy primer",
+      "file": "bids\\kirby_building_systems.txt",
+      "line": 20
+     },
+     {
+      "id": "b",
+      "status": "excluded",
+      "quote": "100% ultrasonic testing (UT) of butt welds by third-party NDT agency is excluded.",
+      "file": "bids\\kirby_building_systems.txt",
+      "line": 23
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Grade 10.9 HSFG fasteners",
+      "file": "bids\\kirby_building_systems.txt",
+      "line": 20
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "80T mobile crane site erection and alignment.",
+      "file": "bids\\kirby_building_systems.txt",
+      "line": 21
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Lloyds Heavy Fabrication Works Ltd.",
+    "files": [
+     "bids\\lloyds_heavy_fab.txt"
+    ],
+    "price_total": 23310000,
+    "price_currency": "INR",
+    "price_quote": "INR 1.26 lakh per MT (Total INR 2,33,10,000, ex-GST).",
+    "price_file": "bids\\lloyds_heavy_fab.txt",
+    "price_line": 10,
+    "price_basis": "1.26 lakh per MT for 185 MT",
+    "unit_price": 126000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 59,
+    "arrival_quote": "Promised arrival at Taloja site: Day 59 from PO date.",
+    "arrival_file": "bids\\lloyds_heavy_fab.txt",
+    "arrival_line": 13,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "We offer fabrication, blasting/priming",
+      "file": "bids\\lloyds_heavy_fab.txt",
+      "line": 9
+     },
+     {
+      "id": "b",
+      "status": "excluded",
+      "quote": "100% UT NDT on flange butt welds excluded; only 10% spot RT included.",
+      "file": "bids\\lloyds_heavy_fab.txt",
+      "line": 15
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "HSFG fasteners",
+      "file": "bids\\lloyds_heavy_fab.txt",
+      "line": 9
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "80T crane erection",
+      "file": "bids\\lloyds_heavy_fab.txt",
+      "line": 9
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Pennar Engineered Building Systems",
+    "files": [
+     "bids\\pennar_engineered_bldg.txt"
+    ],
+    "price_total": 21922500,
+    "price_currency": "INR",
+    "price_quote": "Quoted Rate: INR 118.50 per kg (Total INR 2,19,22,500 for 185 MT, FOR Taloja, ex-GST).",
+    "price_file": "bids\\pennar_engineered_bldg.txt",
+    "price_line": 11,
+    "price_basis": "118.50 per kg for 185,000 kg (185 MT)",
+    "unit_price": 118500,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 60,
+    "arrival_quote": "Promised site arrival: Day 60 from PO.",
+    "arrival_file": "bids\\pennar_engineered_bldg.txt",
+    "arrival_line": 12,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Our rate covers SA 2.5 blasting, epoxy primer",
+      "file": "bids\\pennar_engineered_bldg.txt",
+      "line": 18
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "100% UT NDT on flange butt welds",
+      "file": "bids\\pennar_engineered_bldg.txt",
+      "line": 19
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Grade 10.9 HSFG fasteners",
+      "file": "bids\\pennar_engineered_bldg.txt",
+      "line": 19
+     },
+     {
+      "id": "d",
+      "status": "excluded",
+      "quote": "site erection and craneage are not part of this quote (supply-only to site).",
+      "file": "bids\\pennar_engineered_bldg.txt",
+      "line": 19
+     }
+    ],
+    "conditional_offers_ignored": [
+     "Conditional site rebate: Rate drops to INR 116.00/kg if Konkan supplies free electricity and 20T yard crane at Taloja."
+    ],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Zamil Steel Buildings India",
+    "files": [
+     "bids\\zamil_steel_india.txt"
+    ],
+    "price_total": 22662500,
+    "price_currency": "INR",
+    "price_quote": "Rate per MT (FOR Taloja, ex-GST): INR 1,22,5OO / MT",
+    "price_file": "bids\\zamil_steel_india.txt",
+    "price_line": 7,
+    "price_basis": "1,22,500 per MT for 185 MT",
+    "unit_price": 122500,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 62,
+    "arrival_quote": "Promised Arrival Day: Day 62 from PO.",
+    "arrival_file": "bids\\zamil_steel_india.txt",
+    "arrival_line": 8,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Included: SA 2.5 abrasive grit blasting + 75-micron zinc-rich epoxy primer",
+      "file": "bids\\zamil_steel_india.txt",
+      "line": 9
+     },
+     {
+      "id": "b",
+      "status": "excluded",
+      "quote": "third-party 100% UT NDT excluded.",
+      "file": "bids\\zamil_steel_india.txt",
+      "line": 14
+     },
+     {
+      "id": "c",
+      "status": "excluded",
+      "quote": "HSFG Grade 10.9 connection bolts",
+      "file": "bids\\zamil_steel_india.txt",
+      "line": 14
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "site erection with 80T crane and alignment.",
+      "file": "bids\\zamil_steel_india.txt",
+      "line": 9
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

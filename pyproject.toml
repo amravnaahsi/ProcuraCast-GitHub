@@ -1,0 +1,20 @@
+[project]
+name = "procuracast"
+version = "1.0.0"
+description = "Bid-leveling specialist for construction procurement (Kaya AI Grand Challenge, Track 03)"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.20", "pydantic>=2.6", "pypdf>=4.0"]
+
+[project.optional-dependencies]
+docx = ["python-docx>=1.1"]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+procuracast = "procuracast.__main__:main"
+procuracast-mcp = "procuracast.server:main"
+
+[tool.setuptools]
+packages = ["procuracast"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

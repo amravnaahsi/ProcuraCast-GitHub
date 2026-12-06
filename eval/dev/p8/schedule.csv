@@ -1,0 +1,6 @@
+activity,days,predecessors,needs_delivery,target_day,delay_cost_per_day
+RCC core shaft casting up to 14th floor,65,,false,,
+Shaft plumb verification & pit waterproofing,35,RCC core shaft casting up to 14th floor,false,,
+Lift equipment delivery & shaft erection,30,Shaft plumb verification & pit waterproofing,true,120,90000
+Car interior fit-out & speed governor test,15,Lift equipment delivery & shaft erection,false,,
+PWD Lift Inspector inspection & OC handover,12,Car interior fit-out & speed governor test,false,,

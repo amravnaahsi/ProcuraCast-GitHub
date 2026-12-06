@@ -1,0 +1,283 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 40.37,
+  "tokens_in": 4800,
+  "tokens_out": 3277,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "rfq.txt",
+   "quantity": 2,
+   "unit": "Nos.",
+   "quantity_quote": "2 (Two) Nos. 500 TR Water-Cooled Centrifugal Chillers",
+   "items": [
+    {
+     "id": "a",
+     "description": "Vibration isolation spring mounts & concrete inertia pads",
+     "adder": 145000,
+     "count": 2,
+     "basis": "per_unit",
+     "quote": "(a) Vibration isolation spring mounts & concrete inertia pads: INR 1,45,000 per chiller",
+     "line": 16
+    },
+    {
+     "id": "b",
+     "description": "Factory witness performance test (AHRI 550/590) for 2 buyer engineers",
+     "adder": 320000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(b) Factory witness performance test (AHRI 550/590) for 2 buyer engineers: INR 3,20,000 lump sum",
+     "line": 17
+    },
+    {
+     "id": "c",
+     "description": "First charge of refrigerant & POE oil + site vacuuming/commissioning",
+     "adder": 480000,
+     "count": 2,
+     "basis": "per_unit",
+     "quote": "(c) First charge of refrigerant & POE oil + site vacuuming/commissioning: INR 4,80,000 per chiller",
+     "line": 18
+    },
+    {
+     "id": "d",
+     "description": "Crane unloading, rigging & placement onto basement plantroom plinth",
+     "adder": 210000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(d) Crane unloading, rigging & placement onto basement plantroom plinth: INR 2,10,000 lump sum",
+     "line": 19
+    }
+   ],
+   "target_day": 95,
+   "delay_cost_per_day": 85000,
+   "delay_quote": "Chiller rigging & plinth placement,10,Primary chilled water header piping,true,95,85000",
+   "delay_file": "schedule.csv",
+   "currency": "INR",
+   "fx": null,
+   "unit_rate_governs": null,
+   "words_prevail": null
+  },
+  "suppliers": [
+   {
+    "name": "Blue Star Industrial Cooling Division",
+    "files": [
+     "bids\\bluestar_industrial.txt",
+     "amendments\\2026-10-14_bluestar_rev1.txt",
+     "amendments\\2026-10-21_bluestar_rev2.txt"
+    ],
+    "price_total": 23400000,
+    "price_currency": "INR",
+    "price_quote": "Our final firm unit price is revised to INR 1.17 Crore per chiller",
+    "price_file": "amendments\\2026-10-21_bluestar_rev2.txt",
+    "price_line": 11,
+    "price_basis": "INR 1.17 Crore per chiller x 2 chillers",
+    "unit_price": 11700000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 98,
+    "arrival_quote": "promised arrival at Hinjewadi site is revised from Day 92 to Day 98 from PO date",
+    "arrival_file": "amendments\\2026-10-21_bluestar_rev2.txt",
+    "arrival_line": 12,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Vibration isolation spring mounts, concrete inertia base pads",
+      "file": "bids\\bluestar_industrial.txt",
+      "line": 28
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "AHRI 550/590 factory witness test at Dadra works for two engineers",
+      "file": "bids\\bluestar_industrial.txt",
+      "line": 28
+     },
+     {
+      "id": "c",
+      "status": "excluded",
+      "quote": "First fill of R-134a refrigerant and POE oil shall be supplied on chargeable basis at prevailing market rates; only nitrogen holding charge is part of dispatch.",
+      "file": "bids\\bluestar_industrial.txt",
+      "line": 31
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "50T crane unloading and rigging onto the basement plinth are included in the above unit price.",
+      "file": "bids\\bluestar_industrial.txt",
+      "line": 29
+     }
+    ],
+    "conditional_offers_ignored": [
+     "An early-award rebate of 1.5% on ex-works value applies if confirmed PO with 25% advance is issued within 7 calendar days."
+    ],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Trane India Solutions",
+    "files": [
+     "bids\\trane_india_solutions.txt"
+    ],
+    "price_total": 22900000,
+    "price_currency": "INR",
+    "price_quote": "Unit Price: INR 114.50 lakh per chiller (total INR 2,29,00,000 for 2 units, excl. GST).",
+    "price_file": "bids\\trane_india_solutions.txt",
+    "price_line": 11,
+    "price_basis": "INR 114.50 lakh per chiller x 2 units",
+    "unit_price": 11450000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 101,
+    "arrival_quote": "Delivery to Pune site: Day 101 from PO date",
+    "arrival_file": "bids\\trane_india_solutions.txt",
+    "arrival_line": 12,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "We have factored in the spring isolators with inertia pads",
+      "file": "bids\\trane_india_solutions.txt",
+      "line": 15
+     },
+     {
+      "id": "b",
+      "status": "excluded",
+      "quote": "factory witness testing is billed extra if your team travels to Chennai.",
+      "file": "bids\\trane_india_solutions.txt",
+      "line": 19
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "full first charge of R-1234ze refrigerant, oil, vacuuming, and factory-trained commissioning engineers.",
+      "file": "bids\\trane_india_solutions.txt",
+      "line": 15
+     },
+     {
+      "id": "d",
+      "status": "excluded",
+      "quote": "crane unloading and shifting to the basement plinth will be in Sahyadri's account",
+      "file": "bids\\trane_india_solutions.txt",
+      "line": 18
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Voltas Limited",
+    "files": [
+     "bids\\voltas_mep_systems.txt",
+     "amendments\\2026-10-19_voltas_clarification.txt"
+    ],
+    "price_total": 23360000,
+    "price_currency": "INR",
+    "price_quote": "Spring isolators and concrete inertia base pads for both 500 TR chillers are now fully included in our quoted rate of INR 1,16,80,000 per chiller at no extra cost.",
+    "price_file": "amendments\\2026-10-19_voltas_clarification.txt",
+    "price_line": 8,
+    "price_basis": "INR 1,16,80,000 per chiller x 2 chillers",
+    "unit_price": 11680000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 94,
+    "arrival_quote": "Our site arrival commitment remains Day 94.",
+    "arrival_file": "amendments\\2026-10-19_voltas_clarification.txt",
+    "arrival_line": 10,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Spring isolators and concrete inertia base pads for both 500 TR chillers are now fully included in our quoted rate of INR 1,16,80,000 per chiller at no extra cost.",
+      "file": "amendments\\2026-10-19_voltas_clarification.txt",
+      "line": 8
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "AHRI 550/590 Witness Test (2 Buyer Engineers)  | 1   | Included        | Included",
+      "file": "bids\\voltas_mep_systems.txt",
+      "line": 7
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "First Charge R-134a + Oil + Site Commissioning | 2   | Included        | Included",
+      "file": "bids\\voltas_mep_systems.txt",
+      "line": 8
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "Site Crane Unloading & Plinth Rigging          | 1   | Included        | Included",
+      "file": "bids\\voltas_mep_systems.txt",
+      "line": 9
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "York / JCI Thermal Systems India",
+    "files": [
+     "bids\\york_jci_thermal.txt"
+    ],
+    "price_total": 23080000,
+    "price_currency": "INR",
+    "price_quote": "1. Unit Price (FOR Pune site, excl. GST): INR 1,15,4O,000 per chiller.",
+    "price_file": "bids\\york_jci_thermal.txt",
+    "price_line": 7,
+    "price_basis": "INR 1,15,40,000 per chiller x 2 chillers",
+    "unit_price": 11540000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 99,
+    "arrival_quote": "3. Promised Arrival at Site: 99 day5 from receipt of firm Purchase Order.",
+    "arrival_file": "bids\\york_jci_thermal.txt",
+    "arrival_line": 9,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Spring vibration isolators, inertia base frames",
+      "file": "bids\\york_jci_thermal.txt",
+      "line": 11
+     },
+     {
+      "id": "b",
+      "status": "excluded",
+      "quote": "AHRI witness test travel/test-bed fees stand excluded.",
+      "file": "bids\\york_jci_thermal.txt",
+      "line": 15
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "full first charge of R-134a and POE oil, site vacuuming and commissioning supervision.",
+      "file": "bids\\york_jci_thermal.txt",
+      "line": 11
+     },
+     {
+      "id": "d",
+      "status": "excluded",
+      "quote": "Rigging, hydra/crane offloading at site",
+      "file": "bids\\york_jci_thermal.txt",
+      "line": 15
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

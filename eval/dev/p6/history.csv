@@ -1,0 +1,6 @@
+configuration,promised_days,actual_days,completed
+3Cx240-11kV-XLPE-Al,40,49,true
+3Cx240-11kV-XLPE-Al,45,54,true
+3Cx185-11kV-XLPE-Al,35,38,true
+3Cx240-11kV-XLPE-Al,44,51,true
+3Cx240-11kV-XLPE-Al,48,60,false

@@ -1,0 +1,6 @@
+configuration,promised_days,actual_days,completed
+11kV-1250A-VCB-12P,80,96,true
+11kV-1250A-VCB-12P,85,101,true
+11kV-1250A-VCB-8P,70,74,true
+11kV-1250A-VCB-12P,84,92,true
+11kV-1250A-VCB-12P,88,108,false

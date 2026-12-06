@@ -1,0 +1,282 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 49.26,
+  "tokens_in": 3898,
+  "tokens_out": 3228,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "rfq.txt",
+   "quantity": 4,
+   "unit": "Nos.",
+   "quantity_quote": "4 (Four) Nos.",
+   "items": [
+    {
+     "id": "a",
+     "description": "External Maintenance Bypass Switchboard (MBS, 800 A, 4P)",
+     "adder": 240000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(a) External Maintenance Bypass Switchboard (MBS, 800 A, 4P): INR 2,40,000 per UPS",
+     "line": 15
+    },
+    {
+     "id": "b",
+     "description": "Seismic Zone-II/III battery racks & BMS Modbus/SNMP integration",
+     "adder": 185000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(b) Seismic Zone-II/III battery racks & BMS Modbus/SNMP integration: INR 1,85,000 per UPS",
+     "line": 16
+    },
+    {
+     "id": "c",
+     "description": "Load bank rental (400 kVA resistive/reactive) for 4-hour Integrated System Test (IST)",
+     "adder": 450000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(c) Load bank rental (400 kVA resistive/reactive) for 4-hour Integrated System Test (IST): INR 4,50,000 lump sum",
+     "line": 17
+    },
+    {
+     "id": "d",
+     "description": "Interconnecting DC power cables (UPS frame to battery racks)",
+     "adder": 110000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(d) Interconnecting DC power cables (UPS frame to battery racks): INR 1,10,000 per UPS",
+     "line": 18
+    }
+   ],
+   "target_day": 80,
+   "delay_cost_per_day": 120000,
+   "delay_quote": "UPS & Li-ion rack positioning,10,Main LT busduct & incomer energisation,true,80,120000",
+   "delay_file": "schedule.csv",
+   "currency": "INR",
+   "fx": {},
+   "unit_rate_governs": null,
+   "words_prevail": null
+  },
+  "suppliers": [
+   {
+    "name": "Delta Power Solutions India",
+    "files": [
+     "bids\\delta_power_solutions.txt"
+    ],
+    "price_total": 17920000,
+    "price_currency": "INR",
+    "price_quote": "Unit Rate (FOR Hyderabad, ex-GST): INR 44,8O,OOO per UPS",
+    "price_file": "bids\\delta_power_solutions.txt",
+    "price_line": 7,
+    "price_basis": "44,80,000 x 4",
+    "unit_price": 4480000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 84,
+    "arrival_quote": "Promised Delivery to Site: Day 84 from Purchase Order.",
+    "arrival_file": "bids\\delta_power_solutions.txt",
+    "arrival_line": 8,
+    "items": [
+     {
+      "id": "a",
+      "status": "excluded",
+      "quote": "External MBS (800A) and site load bank for IST are outside our commercial offer.",
+      "file": "bids\\delta_power_solutions.txt",
+      "line": 13
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "Inclusions: Seismic battery racks, BMS Modbus/SNMP interface, DC power cables.",
+      "file": "bids\\delta_power_solutions.txt",
+      "line": 9
+     },
+     {
+      "id": "c",
+      "status": "excluded",
+      "quote": "External MBS (800A) and site load bank for IST are outside our commercial offer.",
+      "file": "bids\\delta_power_solutions.txt",
+      "line": 13
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "Inclusions: Seismic battery racks, BMS Modbus/SNMP interface, DC power cables.",
+      "file": "bids\\delta_power_solutions.txt",
+      "line": 9
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Eaton Power Quality",
+    "files": [
+     "bids\\eaton_power_quality.txt"
+    ],
+    "price_total": 18080000,
+    "price_currency": "INR",
+    "price_quote": "Unit price: INR 45,20,000 per UPS (INR 1,80,80,000 for 4 units, FOR Hyderabad, excl. GST).",
+    "price_file": "bids\\eaton_power_quality.txt",
+    "price_line": 10,
+    "price_basis": "45,20,000 x 4",
+    "unit_price": 4520000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 81,
+    "arrival_quote": "Promised arrival: Day 81 from PO.",
+    "arrival_file": "bids\\eaton_power_quality.txt",
+    "arrival_line": 11,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "External 800A MBS and DC interconnecting cables are included.",
+      "file": "bids\\eaton_power_quality.txt",
+      "line": 12
+     },
+     {
+      "id": "b",
+      "status": "excluded",
+      "quote": "Clarification before evaluation: BMS SNMP card is included, but seismic Zone-II/III battery rack bracing and site load-bank hire for IST are not in our numbers.",
+      "file": "bids\\eaton_power_quality.txt",
+      "line": 18
+     },
+     {
+      "id": "c",
+      "status": "excluded",
+      "quote": "Clarification before evaluation: BMS SNMP card is included, but seismic Zone-II/III battery rack bracing and site load-bank hire for IST are not in our numbers.",
+      "file": "bids\\eaton_power_quality.txt",
+      "line": 18
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "External 800A MBS and DC interconnecting cables are included.",
+      "file": "bids\\eaton_power_quality.txt",
+      "line": 12
+     }
+    ],
+    "conditional_offers_ignored": [
+     "Additional 3% bundle discount applies if CloudCore awards our 5-year comprehensive AMC simultaneously."
+    ],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Schneider Electric IT Business India (APC)",
+    "files": [
+     "bids\\schneider_apc_critical.txt",
+     "amendments\\2026-10-16_schneider_rev1.txt",
+     "amendments\\2026-10-23_schneider_rev2.txt"
+    ],
+    "price_total": 17440000,
+    "price_currency": "INR",
+    "price_quote": "This brings our all-in per-UPS rate to INR 43,60,000 (INR 1,74,40,000 for 4 systems).",
+    "price_file": "amendments\\2026-10-23_schneider_rev2.txt",
+    "price_line": 10,
+    "price_basis": "43,60,000 x 4",
+    "unit_price": 4360000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 80,
+    "arrival_quote": "promised arrival stays Day 80",
+    "arrival_file": "amendments\\2026-10-23_schneider_rev2.txt",
+    "arrival_line": 8,
+    "items": [
+     {
+      "id": "a",
+      "status": "excluded",
+      "quote": "External 800A MBS remains excluded.",
+      "file": "amendments\\2026-10-23_schneider_rev2.txt",
+      "line": 11
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "15-min Li-ion Battery Cabinet (Seismic+BMS)",
+      "file": "bids\\schneider_apc_critical.txt",
+      "line": 9
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Load Bank Hire (400 kVA) for 4-hr Site IST",
+      "file": "bids\\schneider_apc_critical.txt",
+      "line": 10
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "DC interconnecting cables remain included",
+      "file": "amendments\\2026-10-23_schneider_rev2.txt",
+      "line": 8
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Vertiv Energy Private Limited",
+    "files": [
+     "bids\\vertiv_energy_india.txt"
+    ],
+    "price_total": 18600000,
+    "price_currency": "INR",
+    "price_quote": "Total for 4 Nos.: INR 1,86,00,000",
+    "price_file": "bids\\vertiv_energy_india.txt",
+    "price_line": 14,
+    "price_basis": "46,50,000 x 4",
+    "unit_price": 4650000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 79,
+    "arrival_quote": "Promised arrival at Gachibowli site: Day 79 from PO date.",
+    "arrival_file": "bids\\vertiv_energy_india.txt",
+    "arrival_line": 17,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Included: External 800A 4P MBS, seismic battery racks with BMS Modbus/SNMP gateway, and interconnecting DC power cables between UPS and battery cabinets.",
+      "file": "bids\\vertiv_energy_india.txt",
+      "line": 21
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "Included: External 800A 4P MBS, seismic battery racks with BMS Modbus/SNMP gateway, and interconnecting DC power cables between UPS and battery cabinets.",
+      "file": "bids\\vertiv_energy_india.txt",
+      "line": 21
+     },
+     {
+      "id": "c",
+      "status": "excluded",
+      "quote": "Annexure B, Note 6: Dummy load bank arrangement and diesel/power consumption during site IST shall be arranged by the data centre operator.",
+      "file": "bids\\vertiv_energy_india.txt",
+      "line": 23
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "Included: External 800A 4P MBS, seismic battery racks with BMS Modbus/SNMP gateway, and interconnecting DC power cables between UPS and battery cabinets.",
+      "file": "bids\\vertiv_energy_india.txt",
+      "line": 21
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+PIONEER SWITCHGEAR - CLAUSE-BY-CLAUSE COMPLIANCE STATEMENT
+| Clause | Specified | Offered | Remarks |
+|---|---|---|---|
+| 4.1 | 2500 A | 2500 A | Complied |
+| 4.2 | 50 kA min | 65 kA at 415 V | Complied (higher) |
+| 4.3 | 4P | 4P | Complied |
+| 4.4 | LSIG | Micrologic 5.0 X LSIG | Complied |
+| 4.5 | IP54 | IP42 | Deviation - IP54 panel door kit not offered |
+| 4.6 | IEC 60947-2 | IEC 60947-2 | Complied |
+| 4.7 | Masterpact MTZ or equal | ABB Emax 2 E2.2 | Equivalent offered |
+| 4.8 | Motorised 240 V AC | Motor operator 240 V AC | Complied |
+| 4.9 | 4NO+4NC min | 4NO+4NC | Complied |

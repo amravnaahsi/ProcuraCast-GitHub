@@ -1,0 +1,27 @@
+ABB INDIA LIMITED - ELECTRIFICATION DISTRIBUTION SOLUTIONS
+Ref: ABB/AMD/MV/2026/5109
+Date: 08 October 2026
+
+To: Chief Engineer - Electrical, Sabarmati Industrial Infrastructure Ltd., Ahmedabad
+Subject: Formal Tender Response - 12 Panels 11 kV VCB Switchgear (RFQ-041)
+
+Dear Sir,
+We submit our formal offer for 12 panels of UniGear ZS1 11 kV, 1250 A, 26.3 kA (3s) indoor
+metal-clad VCB switchgear (3.15" x 0.39" / 80 mm x 10 mm copper busbar).
+
+1. COMMERCIAL OFFER (FOR SANAND GIDC, EX-GST)
+   11 kV, 1250 A VCB Panel (uniform rate across Incomers, Bus Coupler, Outgoing):
+   INR 7,45,000 per panel (Total for 12 panels: INR 89,40,000)
+
+2. DELIVERY
+   Promised arrival at Sanand site: Day 85 from PO date.
+
+3. COMMERCIAL CONDITIONS
+   3.1 EMD: 2% | PBG: 10% | Warranty: 18 months | Validity: 60 days.
+   3.2 Included: REF615 IEC 61850 numerical relays (12 nos.), CPRI routine witness testing,
+       and complete site erection, busbar torqueing, hi-pot, and relay injection testing.
+   3.3 Exhaust Ducting Clause: Internal arc exhaust plenum ducting to exterior wall is
+       civil/HVAC agency work and excluded.
+
+Yours faithfully,
+Harshad Patel, Regional Sales Head - Gujarat

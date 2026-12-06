@@ -1,0 +1,18 @@
+{
+ "winner": null,
+ "status": "clarify",
+ "landed": {
+  "Sorrel Basin": null,
+  "Indigo Tarn": 317500
+ },
+ "landed_range": {
+  "Sorrel Basin": [
+   0,
+   null
+  ]
+ },
+ "decisive": {
+  "supplier": "Sorrel Basin",
+  "item": "price"
+ }
+}

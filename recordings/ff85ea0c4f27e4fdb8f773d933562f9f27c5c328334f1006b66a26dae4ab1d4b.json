@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 19.69,
+  "tokens_in": 994,
+  "tokens_out": 910,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "item_01.txt",
+   "quantity": 2400,
+   "unit": "metres",
+   "quantity_quote": "Please quote for the supply of 2400 metres of control cable for Saffron Jetty.",
+   "items": [
+    {
+     "id": "a",
+     "description": "freight",
+     "adder": 4600,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "If excluded, add INR 4,600 once per complete order; if expressly included add zero.",
+     "line": 4
+    }
+   ],
+   "target_day": 21,
+   "delay_cost_per_day": 800,
+   "delay_quote": "Required site arrival: Day 21. Charge INR 800 per calendar day after Day 21.",
+   "delay_file": "item_01.txt",
+   "currency": "INR",
+   "fx": {},
+   "unit_rate_governs": null,
+   "words_prevail": null
+  },
+  "suppliers": [
+   {
+    "name": "JASPER REACH",
+    "files": [
+     "item_02.txt"
+    ],
+    "price_total": 126000,
+    "price_currency": "INR",
+    "price_quote": "Price INR 52,500 per km.",
+    "price_file": "item_02.txt",
+    "price_line": 3,
+    "price_basis": "2.4 km x INR 52,500 per km",
+    "unit_price": 52500,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 21,
+    "arrival_quote": "Site arrival Day 21.",
+    "arrival_file": "item_02.txt",
+    "arrival_line": 3,
+    "items": [
+     {
+      "id": "a",
+      "status": "excluded",
+      "quote": "Freight excluded.",
+      "file": "item_02.txt",
+      "line": 3
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "CLOVER MESA",
+    "files": [
+     "item_03.txt"
+    ],
+    "price_total": 129000,
+    "price_currency": "INR",
+    "price_quote": "Lump sum INR 1,29,000 for the entire 2,400 metres.",
+    "price_file": "item_03.txt",
+    "price_line": 3,
+    "price_basis": "stated lot price",
+    "unit_price": null,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 21,
+    "arrival_quote": "Site arrival Day 21.",
+    "arrival_file": "item_03.txt",
+    "arrival_line": 3,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Freight included.",
+      "file": "item_03.txt",
+      "line": 3
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

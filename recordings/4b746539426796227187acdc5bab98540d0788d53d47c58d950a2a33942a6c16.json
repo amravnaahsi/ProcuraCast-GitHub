@@ -1,0 +1,231 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 22.05,
+  "tokens_in": 1111,
+  "tokens_out": 2398,
+  "error": null
+ },
+ "response": {
+  "requirements": [
+   {
+    "id": "R1",
+    "parameter": "flow",
+    "text": "flow not less than 120 m3/h",
+    "operator": ">=",
+    "value": 120,
+    "value_max": null,
+    "unit": "m3/h",
+    "options": [],
+    "mandatory": true,
+    "quote": "flow not less than 120 m3/h",
+    "file": "rfq.txt",
+    "line": 6
+   },
+   {
+    "id": "R2",
+    "parameter": "total head",
+    "text": "total head at least 45 m",
+    "operator": ">=",
+    "value": 45,
+    "value_max": null,
+    "unit": "m",
+    "options": [],
+    "mandatory": true,
+    "quote": "total head at least 45 m",
+    "file": "rfq.txt",
+    "line": 6
+   },
+   {
+    "id": "R3",
+    "parameter": "motor rated output",
+    "text": "motor rated output not exceeding 30 kW",
+    "operator": "<=",
+    "value": 30,
+    "value_max": null,
+    "unit": "kW",
+    "options": [],
+    "mandatory": true,
+    "quote": "motor rated output not exceeding 30 kW",
+    "file": "rfq.txt",
+    "line": 6
+   },
+   {
+    "id": "R4",
+    "parameter": "casing material",
+    "text": "casing ductile iron or cast steel",
+    "operator": "one_of",
+    "value": null,
+    "value_max": null,
+    "unit": null,
+    "options": [
+     "ductile iron",
+     "cast steel"
+    ],
+    "mandatory": true,
+    "quote": "casing ductile iron or cast steel",
+    "file": "rfq.txt",
+    "line": 6
+   }
+  ],
+  "suppliers": [
+   {
+    "name": "KAVERI FLUID SYSTEMS",
+    "files": [
+     "bid_kaveri.txt"
+    ],
+    "responses": [
+     {
+      "id": "R1",
+      "status": "deviates",
+      "offered": "118 m3/h",
+      "offered_value": 118,
+      "offered_unit": "m3/h",
+      "quote": "Pump: 118 m3/h at 48 m, motor 37 kW TEFC IE3, ductile iron casing.",
+      "file": "bid_kaveri.txt",
+      "line": 4,
+      "reason": "Offered flow rate of 118 m3/h is less than the required minimum of 120 m3/h."
+     },
+     {
+      "id": "R2",
+      "status": "complies",
+      "offered": "48 m",
+      "offered_value": 48,
+      "offered_unit": "m",
+      "quote": "Pump: 118 m3/h at 48 m, motor 37 kW TEFC IE3, ductile iron casing.",
+      "file": "bid_kaveri.txt",
+      "line": 4,
+      "reason": "Offered head of 48 m exceeds the required minimum of 45 m."
+     },
+     {
+      "id": "R3",
+      "status": "deviates",
+      "offered": "37 kW",
+      "offered_value": 37,
+      "offered_unit": "kW",
+      "quote": "Pump: 118 m3/h at 48 m, motor 37 kW TEFC IE3, ductile iron casing.",
+      "file": "bid_kaveri.txt",
+      "line": 4,
+      "reason": "Offered motor power rating of 37 kW exceeds the specified maximum limit of 30 kW."
+     },
+     {
+      "id": "R4",
+      "status": "complies",
+      "offered": "ductile iron casing",
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "Pump: 118 m3/h at 48 m, motor 37 kW TEFC IE3, ductile iron casing.",
+      "file": "bid_kaveri.txt",
+      "line": 4,
+      "reason": "Offered material ductile iron matches one of the specified allowed options."
+     }
+    ]
+   },
+   {
+    "name": "NILGIRI PUMPS LTD",
+    "files": [
+     "bid_nilgiri.txt"
+    ],
+    "responses": [
+     {
+      "id": "R1",
+      "status": "complies",
+      "offered": "125 m3/h",
+      "offered_value": 125,
+      "offered_unit": "m3/h",
+      "quote": "Duty: 125 m3/h at 46 m head; motor 40 HP (29.8 kW) IE3; casing cast steel.",
+      "file": "bid_nilgiri.txt",
+      "line": 4,
+      "reason": "Offered flow rate of 125 m3/h meets the minimum requirement of 120 m3/h."
+     },
+     {
+      "id": "R2",
+      "status": "complies",
+      "offered": "46 m head",
+      "offered_value": 46,
+      "offered_unit": "m",
+      "quote": "Duty: 125 m3/h at 46 m head; motor 40 HP (29.8 kW) IE3; casing cast steel.",
+      "file": "bid_nilgiri.txt",
+      "line": 4,
+      "reason": "Offered head of 46 m meets the minimum requirement of 45 m."
+     },
+     {
+      "id": "R3",
+      "status": "complies",
+      "offered": "29.8 kW",
+      "offered_value": 29.8,
+      "offered_unit": "kW",
+      "quote": "Duty: 125 m3/h at 46 m head; motor 40 HP (29.8 kW) IE3; casing cast steel.",
+      "file": "bid_nilgiri.txt",
+      "line": 4,
+      "reason": "Offered motor rating of 29.8 kW does not exceed the maximum allowed output of 30 kW."
+     },
+     {
+      "id": "R4",
+      "status": "complies",
+      "offered": "casing cast steel",
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "Duty: 125 m3/h at 46 m head; motor 40 HP (29.8 kW) IE3; casing cast steel.",
+      "file": "bid_nilgiri.txt",
+      "line": 4,
+      "reason": "Offered casing material cast steel matches one of the specified allowed options."
+     }
+    ]
+   },
+   {
+    "name": "PALANI ENGINEERING WORKS",
+    "files": [
+     "bid_palani.txt"
+    ],
+    "responses": [
+     {
+      "id": "R1",
+      "status": "complies",
+      "offered": "122 m3/h",
+      "offered_value": 122,
+      "offered_unit": "m3/h",
+      "quote": "Performance: 122 m3/h, 47 m head, 30 kW motor, ductile iron casing.",
+      "file": "bid_palani.txt",
+      "line": 4,
+      "reason": "Offered flow rate of 122 m3/h meets the minimum requirement of 120 m3/h."
+     },
+     {
+      "id": "R2",
+      "status": "complies",
+      "offered": "47 m head",
+      "offered_value": 47,
+      "offered_unit": "m",
+      "quote": "Performance: 122 m3/h, 47 m head, 30 kW motor, ductile iron casing.",
+      "file": "bid_palani.txt",
+      "line": 4,
+      "reason": "Offered head of 47 m meets the minimum requirement of 45 m."
+     },
+     {
+      "id": "R3",
+      "status": "complies",
+      "offered": "30 kW motor",
+      "offered_value": 30,
+      "offered_unit": "kW",
+      "quote": "Performance: 122 m3/h, 47 m head, 30 kW motor, ductile iron casing.",
+      "file": "bid_palani.txt",
+      "line": 4,
+      "reason": "Offered motor output of 30 kW does not exceed the maximum allowed 30 kW."
+     },
+     {
+      "id": "R4",
+      "status": "complies",
+      "offered": "ductile iron casing",
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "Performance: 122 m3/h, 47 m head, 30 kW motor, ductile iron casing.",
+      "file": "bid_palani.txt",
+      "line": 4,
+      "reason": "Offered material ductile iron matches one of the specified allowed options."
+     }
+    ]
+   }
+  ]
+ }
+}

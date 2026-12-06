@@ -1,0 +1,6 @@
+activity,days,predecessors,needs_delivery,target_day,delay_cost_per_day
+UPS room raised floor & fire suppression,35,,false,,
+Main LT busduct & incomer energisation,30,UPS room raised floor & fire suppression,false,,
+UPS & Li-ion rack positioning,10,Main LT busduct & incomer energisation,true,80,120000
+DC cabling & MBS termination,12,UPS & Li-ion rack positioning,false,,
+Level-4 & Level-5 IST load bank run,8,DC cabling & MBS termination,false,,

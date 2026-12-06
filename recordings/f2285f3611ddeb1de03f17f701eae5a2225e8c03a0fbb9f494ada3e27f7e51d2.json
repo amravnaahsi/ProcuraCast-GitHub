@@ -1,0 +1,286 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 38.47,
+  "tokens_in": 3856,
+  "tokens_out": 3258,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "rfq.txt",
+   "quantity": 4500,
+   "unit": "metres",
+   "quantity_quote": "Supply and delivery of 4,500 metres (4.5 km / 9 standard drums of 500 m each)",
+   "items": [
+    {
+     "id": "a",
+     "description": "Non-returnable steel drums (500 m standard length, 9 drums)",
+     "adder": 28000,
+     "count": 9,
+     "basis": "per_other",
+     "quote": "(a) Non-returnable steel drums (500 m standard length, 9 drums): INR 28,000 per drum",
+     "line": 15
+    },
+    {
+     "id": "b",
+     "description": "Heat-shrinkable indoor/outdoor 11 kV termination kits (18 kits total)",
+     "adder": 18500,
+     "count": 18,
+     "basis": "per_other",
+     "quote": "(b) Heat-shrinkable indoor/outdoor 11 kV termination kits (18 kits total): INR 18,500 per kit",
+     "line": 16
+    },
+    {
+     "id": "c",
+     "description": "Factory acceptance high-voltage & partial discharge witness test",
+     "adder": 95000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(c) Factory acceptance high-voltage & partial discharge witness test: INR 95,000 lump sum",
+     "line": 17
+    },
+    {
+     "id": "d",
+     "description": "Freight & transit insurance to Sriperumbudur site (FOR site)",
+     "adder": 180000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(d) Freight & transit insurance to Sriperumbudur site (FOR site): INR 1,80,000 lump sum",
+     "line": 18
+    }
+   ],
+   "target_day": 45,
+   "delay_cost_per_day": 35000,
+   "delay_quote": "11 kV cable drum receipt & pulling,10,Sand bedding & warning tile prep,true,45,35000",
+   "delay_file": "schedule.csv",
+   "currency": "INR",
+   "fx": {},
+   "unit_rate_governs": true,
+   "words_prevail": true
+  },
+  "suppliers": [
+   {
+    "name": "APAR Industries Ltd.",
+    "files": [
+     "bids/apar_industries.txt"
+    ],
+    "price_total": 9540000,
+    "price_currency": "INR",
+    "price_quote": "Unit Rate (FOR Sriperumbudur, ex-GST): INR 2,12O / mtr",
+    "price_file": "bids/apar_industries.txt",
+    "price_line": 7,
+    "price_basis": "2,120 x 4,500 metres",
+    "unit_price": 2120,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 49,
+    "arrival_quote": "Promised Arrival at Site: Day 49 from PO date.",
+    "arrival_file": "bids/apar_industries.txt",
+    "arrival_line": 8,
+    "items": [
+     {
+      "id": "a",
+      "status": "excluded",
+      "quote": "Termination kits (18 nos.) and non-returnable steel drums excluded (supplied on wooden reels).",
+      "file": "bids/apar_industries.txt",
+      "line": 13
+     },
+     {
+      "id": "b",
+      "status": "excluded",
+      "quote": "Termination kits (18 nos.) and non-returnable steel drums excluded (supplied on wooden reels).",
+      "file": "bids/apar_industries.txt",
+      "line": 13
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Included: Freight & transit insurance to site, factory HV and PD witness test.",
+      "file": "bids/apar_industries.txt",
+      "line": 9
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "Included: Freight & transit insurance to site, factory HV and PD witness test.",
+      "file": "bids/apar_industries.txt",
+      "line": 9
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": [
+     "OCR text '2,12O' interpreted as integer rate 2,120 per metre"
+    ]
+   },
+   {
+    "name": "Havells India Limited",
+    "files": [
+     "bids/havells_industrial.txt"
+    ],
+    "price_total": 9630000,
+    "price_currency": "INR",
+    "price_quote": "- Rate: INR 21.40 lakh per km (Total INR 96,30,000 for 4.5 km, FOR Sriperumbudur, ex-GST).",
+    "price_file": "bids/havells_industrial.txt",
+    "price_line": 10,
+    "price_basis": "21.40 lakh per km x 4.5 km",
+    "unit_price": 2140,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 47,
+    "arrival_quote": "- Promised site arrival: Day 47 from PO.",
+    "arrival_file": "bids/havells_industrial.txt",
+    "arrival_line": 12,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "- Non-returnable steel drums (9 x 500 m) and freight/transit insurance are included.",
+      "file": "bids/havells_industrial.txt",
+      "line": 11
+     },
+     {
+      "id": "b",
+      "status": "excluded",
+      "quote": "Commercial clarification: Termination kits (18 nos.) and witness PD testing at Alwar works are outside our offered rate.",
+      "file": "bids/havells_industrial.txt",
+      "line": 18
+     },
+     {
+      "id": "c",
+      "status": "excluded",
+      "quote": "Commercial clarification: Termination kits (18 nos.) and witness PD testing at Alwar works are outside our offered rate.",
+      "file": "bids/havells_industrial.txt",
+      "line": 18
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "- Non-returnable steel drums (9 x 500 m) and freight/transit insurance are included.",
+      "file": "bids/havells_industrial.txt",
+      "line": 11
+     }
+    ],
+    "conditional_offers_ignored": [
+     "Metal-linked rebate: Discount of INR 40,000 per km if aluminium LME drops below USD 2,350/MT on dispatch date."
+    ],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "KEI Industries Limited",
+    "files": [
+     "bids/kei_industries.txt",
+     "amendments/2026-10-13_kei_rev1.txt",
+     "amendments/2026-10-18_kei_rev2.txt"
+    ],
+    "price_total": 9450000,
+    "price_currency": "INR",
+    "price_quote": "revising our FOR Sriperumbudur rate (freight and transit insurance fully included) down to INR 10,50,000 per 500 m drum (INR 94,50,000 for 9 drums)",
+    "price_file": "amendments/2026-10-18_kei_rev2.txt",
+    "price_line": 8,
+    "price_basis": "10,50,000 per drum x 9 drums",
+    "unit_price": 2100,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 45,
+    "arrival_quote": "pulling our promised site arrival to Day 45 from PO.",
+    "arrival_file": "amendments/2026-10-18_kei_rev2.txt",
+    "arrival_line": 10,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Non-returnable steel drums and factory witness testing remain included",
+      "file": "amendments/2026-10-18_kei_rev2.txt",
+      "line": 10
+     },
+     {
+      "id": "b",
+      "status": "excluded",
+      "quote": "11 kV termination kits remain excluded.",
+      "file": "amendments/2026-10-18_kei_rev2.txt",
+      "line": 11
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Non-returnable steel drums and factory witness testing remain included",
+      "file": "amendments/2026-10-18_kei_rev2.txt",
+      "line": 10
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "revising our FOR Sriperumbudur rate (freight and transit insurance fully included)",
+      "file": "amendments/2026-10-18_kei_rev2.txt",
+      "line": 8
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": [
+     "Revision 2 supersedes Revision 1 entirely and revises commercial terms to FOR site INR 10,50,000/drum (INR 94,50,000 total) and Day 45 delivery."
+    ]
+   },
+   {
+    "name": "Polycab India Limited",
+    "files": [
+     "bids/polycab_cables.txt"
+    ],
+    "price_total": 9810000,
+    "price_currency": "INR",
+    "price_quote": "Unit Rate: INR 2,180 per metre (Total for 4,500 metres: INR 98,10,000).",
+    "price_file": "bids/polycab_cables.txt",
+    "price_line": 13,
+    "price_basis": "2,180 per metre x 4,500 metres",
+    "unit_price": 2180,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 44,
+    "arrival_quote": "Promised arrival at Sriperumbudur site: Day 44 from PO date.",
+    "arrival_file": "bids/polycab_cables.txt",
+    "arrival_line": 16,
+    "items": [
+     {
+      "id": "a",
+      "status": "excluded",
+      "quote": "3.3 Packing Clause: Cable shall be dispatched on returnable wooden drums; steel drums are not included and attract extra charges.",
+      "file": "bids/polycab_cables.txt",
+      "line": 22
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "Included: 18 nos. Raychem 11 kV heat-shrinkable termination kits",
+      "file": "bids/polycab_cables.txt",
+      "line": 20
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "factory HV & partial discharge witness testing at Halol works",
+      "file": "bids/polycab_cables.txt",
+      "line": 20
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "FOR site freight with transit insurance.",
+      "file": "bids/polycab_cables.txt",
+      "line": 22
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

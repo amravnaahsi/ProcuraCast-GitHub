@@ -1,0 +1,6 @@
+activity,days,predecessors,needs_delivery,target_day,delay_cost_per_day
+DG yard RCC foundation & oil pit,25,,false,,
+Exhaust shaft steel support erection,20,DG yard RCC foundation & oil pit,false,,
+DG set unloading & foundation placement,8,Exhaust shaft steel support erection,true,65,75000
+Exhaust stack & busduct hookup,14,DG set unloading & foundation placement,false,,
+CEIG inspection & full-load sync trial,10,Exhaust stack & busduct hookup,false,,

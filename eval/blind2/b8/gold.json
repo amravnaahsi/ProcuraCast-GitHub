@@ -1,0 +1,5 @@
+{"winner":null,"status":"clarify",
+ "decisive":{"supplier":"Polar Industrial","item":"PLC"},
+ "landed":{"Frostline Refrigeration":7600000,"Polar Industrial":null,"Himgiri Cooling Systems":7720000},
+ "landed_range":{"Polar Industrial":[7300000,7800000]},
+ "notes":"Polar is silent on the PLC control panel. Included: 73,00,000 wins. Not included: +5,00,000 = 78,00,000 and Frostline (76,00,000) wins. Himgiri 74,40,000 + commissioning 1,00,000 + 6 days x 30,000 = 77,20,000."}

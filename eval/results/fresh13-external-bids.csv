@@ -1,0 +1,28 @@
+case,supplier,matched_as,gold_INR,predicted_point,low,high,exact
+P01,Umber Quay,Umber Quay,88400,89300,88400,89300,False
+P01,Kestrel Nook,Kestrel Nook,85600,86500,85600,86500,False
+P01,Wicker Bluff,Wicker Bluff,91200,,,,False
+P02,Bracken Weir,Bracken Weir,100650,94250,93750,94250,False
+P02,Linden Shoal,Linden Shoal,97800,98300,97800,98300,False
+P03,Thistle Wharf,Thistle Wharf,159550,154150,152800,154150,False
+P03,Opal Fen,Opal FEN,157200,158550,157200,158550,False
+P04,Mallow Crest,Mallow Crest,242200,233700,232000,233700,False
+P04,Russet Haven,Russet Haven,239500,241200,239500,241200,False
+P05,Hazel Moor,Hazel,125000,125000,125000,125000,True
+P05,Silver Rill,Silver Rill,120700,120700,120700,120700,True
+P06,Alder Spire,Alder Spire,180920,,,,False
+P06,Copper Mere,Copper Mere,184000,185000,184000,185000,False
+P07,Garnet Vale,Garnet Vale,"[271000, 287000]",271800,271000,271800,False
+P07,Birch Sound,Birch Sound,279000,279800,279000,279800,False
+P08,Sable Inlet,Sable Inlet,64000,64600,64000,64600,False
+P08,Ochre Tor,Ochre TOR,"[76500, 84000]",77100,76500,77100,False
+P09,Pecan Heath,Pecan Heath,32340,30340,30340,30340,False
+P09,Pearl Cairn,Pearl Cairn,31500,31500,31500,31500,True
+P10,Sorrel Basin,Sorrel Basin,"[0, null]",,,,False
+P10,Indigo Tarn,Indigo Tarn,317500,318450,317500,318450,False
+P11,Jasper Reach,Jasper Reach,130600,,,,False
+P11,Clover Mesa,Clover Mesa,129000,129000,129000,129000,True
+P12,Elm Shingle,ELM Shingle,397500,403250,403250,403250,False
+P12,Ivory Dune,Ivory Dune,401000,402250,401000,402250,False
+P13,Thistle Wharf,Thistle Wharf,152800,154150,152800,154150,False
+P13,Opal Fen,Opal FEN,157200,158550,157200,158550,False

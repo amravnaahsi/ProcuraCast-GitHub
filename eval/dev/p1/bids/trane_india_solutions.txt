@@ -1,0 +1,25 @@
+From: Vikram Deshmukh <vikram.deshmukh@trane-india.example>
+To: procurement@sahyadritechpark.example
+Date: 10 October 2026 16:42 IST
+Subject: Re: RFQ-014 - 2 x 500 TR Centrifugal Chillers (Building C, Hinjewadi)
+
+Hi Ajay,
+
+Please find our commercial numbers for the 2 nos. 500 TR Trane CenTraVac VFD chillers
+(R-1234ze, 308 kW input at AHRI full load).
+
+- Unit Price: INR 114.50 lakh per chiller (total INR 2,29,00,000 for 2 units, excl. GST).
+- Delivery to Pune site: Day 101 from PO date (compressor impeller lead time is tight this Q4).
+- EMD: 2% accepted; Warranty: 24 months from commissioning; Validity: 60 days; PBG: 10%.
+
+We have factored in the spring isolators with inertia pads as well as the full first charge of
+R-1234ze refrigerant, oil, vacuuming, and factory-trained commissioning engineers.
+
+Just to keep our price sharp, crane unloading and shifting to the basement plinth will be in
+Sahyadri's account, and factory witness testing is billed extra if your team travels to Chennai.
+
+Let me know if you need the GA drawings before Monday's technical review.
+
+Regards,
+Vikram Deshmukh
+Key Accounts - Pune

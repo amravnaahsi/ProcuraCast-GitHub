@@ -1,0 +1,15 @@
+[SCANNED TENDER LETTER - OCR TRANSCRIPT - SCHNEIDER ELECTRIC MV INDIA]
+Ref: SEMV/AMD/2026/319O                         Date: 10 Oct 2026
+To: Sabarmati Industrial Infrastructure Ltd., Sanand GIDC
+
+OFFER FOR l2 PANELS 11 kV, 1250 A, 26.3 kA VCB SWITCHGEAR (PIX-12)
+
+Unit Rate per Panel (FOR Sanand, ex-GST): INR 7,5O,000
+Promised Arrival Day: Day 84 from Purchase Order.
+Included: AFLR internal arc plenum ducting, CPRI witness test, full site erection, hi-pot
+and secondary injection testing.
+Terms: EMD 2% | PBG 10% | Warranty 18 months | Validity 45 days.
+
+Technical / Commercial Exception:
+Numerical relays quoted are non-IEC 61850 basic overcurrent relays; IEC 61850 compliant
+relays excluded.

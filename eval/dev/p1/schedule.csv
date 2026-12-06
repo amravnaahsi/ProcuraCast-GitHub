@@ -1,0 +1,8 @@
+activity,days,predecessors,needs_delivery,target_day,delay_cost_per_day
+Civil plinth & sump casting,25,,false,,
+Plantroom structural steel & louvres,30,Civil plinth & sump casting,false,,
+Primary chilled water header piping,35,Plantroom structural steel & louvres,false,,
+Chiller rigging & plinth placement,10,Primary chilled water header piping,true,95,85000
+Chilled & condenser water tie-in,18,Chiller rigging & plinth placement,false,,
+Electrical HT/LT termination & VFD sync,14,Chiller rigging & plinth placement,false,,
+Flushing balancing & BMS commissioning,12,Chilled & condenser water tie-in;Electrical HT/LT termination & VFD sync,false,,

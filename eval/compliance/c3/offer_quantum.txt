@@ -1,0 +1,10 @@
+From: Leena Kapoor <leena@quantumelectric.example>
+Subject: ACB offer - technical details
+
+Dear Sir,
+We offer Schneider Masterpact MTZ2 25 H1 breakers, 3P, rated 2000 A, Icu 50 kA at 415 V, Micrologic 2.0 X (LSI) trip unit, conforming to IEC 60947-2, supplied in IP54 enclosures.
+The breakers are manually operated; a motor mechanism can be supplied as an option at extra cost.
+
+Regards,
+Leena Kapoor
+Quantum Electric

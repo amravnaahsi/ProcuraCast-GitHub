@@ -1,0 +1,228 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 37.48,
+  "tokens_in": 2362,
+  "tokens_out": 2332,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "RFQ_AHU.md",
+   "quantity": 14,
+   "unit": "AHUs",
+   "quantity_quote": "Supply of fourteen (14) double-skin hygienic Air Handling Units, 15,000 CFM each, with EC/plug fans, for the oral solid dosage block.",
+   "items": [
+    {
+     "id": "S1",
+     "description": "Variable frequency drive (VFD) panel, one per AHU",
+     "adder": 85000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "| S1 | Variable frequency drive (VFD) panel, one per AHU | INR 85,000 per AHU |",
+     "line": 12
+    },
+    {
+     "id": "S2",
+     "description": "Factory performance test witnessing (2 KPPL engineers)",
+     "adder": 100000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "| S2 | Factory performance test witnessing (2 KPPL engineers) | INR 1,00,000 lump sum |",
+     "line": 13
+    },
+    {
+     "id": "S3",
+     "description": "Hoisting and shifting to 3rd-floor plant room",
+     "adder": 280000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "| S3 | Hoisting and shifting to 3rd-floor plant room | INR 2,80,000 lump sum |",
+     "line": 14
+    },
+    {
+     "id": "S4",
+     "description": "Site commissioning with testing, adjusting & balancing (TAB)",
+     "adder": 350000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "| S4 | Site commissioning with testing, adjusting & balancing (TAB) | INR 3,50,000 lump sum |",
+     "line": 15
+    }
+   ],
+   "target_day": 60,
+   "delay_cost_per_day": 30000,
+   "delay_quote": "AHU placement & ducting connection,15,Chilled water risers,true,60,30000",
+   "delay_file": "schedule.csv",
+   "currency": "INR",
+   "fx": {},
+   "unit_rate_governs": true,
+   "words_prevail": false
+  },
+  "suppliers": [
+   {
+    "name": "COOLBREEZE ENGINEERING CO.",
+    "files": [
+     "coolbreeze.txt"
+    ],
+    "price_total": 32060000,
+    "price_currency": "INR",
+    "price_quote": "| 1 | Hygienic AHU 15,000 CFM with VFD panel | 14 | 22,90,000 | 3,20,60,000 |",
+    "price_file": "coolbreeze.txt",
+    "price_line": 5,
+    "price_basis": "14 x 22,90,000",
+    "unit_price": 2290000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 64,
+    "arrival_quote": "Delivery: 64 days from PO",
+    "arrival_file": "coolbreeze.txt",
+    "arrival_line": 8,
+    "items": [
+     {
+      "id": "S1",
+      "status": "included",
+      "quote": "| 1 | Hygienic AHU 15,000 CFM with VFD panel | 14 | 22,90,000 | 3,20,60,000 |",
+      "file": "coolbreeze.txt",
+      "line": 5
+     },
+     {
+      "id": "S2",
+      "status": "excluded",
+      "quote": "* Factory performance test witnessing",
+      "file": "coolbreeze.txt",
+      "line": 12
+     },
+     {
+      "id": "S3",
+      "status": "included",
+      "quote": "| 2 | Hoisting & shifting to plant room | 1 Lot | Included | Included |",
+      "file": "coolbreeze.txt",
+      "line": 6
+     },
+     {
+      "id": "S4",
+      "status": "excluded",
+      "quote": "* TAB (we provide commissioning supervision only)",
+      "file": "coolbreeze.txt",
+      "line": 13
+     }
+    ],
+    "conditional_offers_ignored": [
+     "Special discount of 2% if PO is placed before 15 November 2026."
+    ],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Mistral HVAC Systems",
+    "files": [
+     "mistral_offer.txt",
+     "mistral_addendum.txt"
+    ],
+    "price_total": 33320000,
+    "price_currency": "INR",
+    "price_quote": "Our revised unit price is Rs 23,80,000 per AHU (Rs 3,33,20,000 for 14).",
+    "price_file": "mistral_addendum.txt",
+    "price_line": 8,
+    "price_basis": "14 x 23,80,000",
+    "unit_price": 2380000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 66,
+    "arrival_quote": "Delivery remains Day 66.",
+    "arrival_file": "mistral_addendum.txt",
+    "arrival_line": 8,
+    "items": [
+     {
+      "id": "S1",
+      "status": "included",
+      "quote": "we will supply a VFD panel with every AHU for an additional Rs 70,000 per AHU.",
+      "file": "mistral_addendum.txt",
+      "line": 8
+     },
+     {
+      "id": "S2",
+      "status": "included",
+      "quote": "witnessing of factory performance tests.",
+      "file": "mistral_offer.txt",
+      "line": 9
+     },
+     {
+      "id": "S3",
+      "status": "included",
+      "quote": "We include hoisting to the third-floor plant room",
+      "file": "mistral_offer.txt",
+      "line": 9
+     },
+     {
+      "id": "S4",
+      "status": "included",
+      "quote": "commissioning with full TAB",
+      "file": "mistral_offer.txt",
+      "line": 9
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "ZEPHYR AIRTECH INDIA PVT LTD",
+    "files": [
+     "zephyr.txt"
+    ],
+    "price_total": 33600000,
+    "price_currency": "INR",
+    "price_quote": "Lot price for 14 AHUs: INR 3.36 Cr (ex-GST, delivered Hosur).",
+    "price_file": "zephyr.txt",
+    "price_line": 7,
+    "price_basis": "stated lot price for 14 AHUs",
+    "unit_price": 2400000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 56,
+    "arrival_quote": "Delivery: 8 weeks from PO.",
+    "arrival_file": "zephyr.txt",
+    "arrival_line": 9,
+    "items": [
+     {
+      "id": "S1",
+      "status": "included",
+      "quote": "each with a factory-wired VFD panel.",
+      "file": "zephyr.txt",
+      "line": 6
+     },
+     {
+      "id": "S2",
+      "status": "included",
+      "quote": "Factory performance test witnessing for two KPPL engineers is part of our offer.",
+      "file": "zephyr.txt",
+      "line": 8
+     },
+     {
+      "id": "S3",
+      "status": "excluded",
+      "quote": "By others: hoisting to the plant room; testing, adjusting and balancing (TAB).",
+      "file": "zephyr.txt",
+      "line": 11
+     },
+     {
+      "id": "S4",
+      "status": "excluded",
+      "quote": "By others: hoisting to the plant room; testing, adjusting and balancing (TAB).",
+      "file": "zephyr.txt",
+      "line": 11
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

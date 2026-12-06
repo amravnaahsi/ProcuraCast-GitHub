@@ -1,0 +1,5 @@
+Buyer procurement circular P05
+Please quote for the supply of 1 inspection gantries for Saffron Jetty.
+Evaluate in INR before GST. Only unconditional prices qualify. All days run from purchase order to site arrival.
+Required scope: freight. If excluded, add INR 4,800 once per complete order; if expressly included add zero.
+Required site arrival: Day 19. Charge INR 700 per calendar day after Day 19. No charge for early arrival. No maintenance contract will be placed.

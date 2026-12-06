@@ -1,0 +1,4 @@
+activity,days,predecessors,needs_delivery,target_day,delay_cost_per_day
+Pump house civil,30,,false,,
+Pump erection,10,Pump house civil,true,40,20000
+Commissioning,5,Pump erection,false,,

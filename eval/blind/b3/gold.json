@@ -1,0 +1,5 @@
+{"winner":null,"status":"clarify",
+ "decisive":{"supplier":"Konark Electrotech","item":"FRTU"},
+ "landed":{"Sahyadri Switchgear":6720000,"Bharat Electro Controls":6690000,"Konark Electrotech":null},
+ "landed_range":{"Konark Electrotech":[6060000,6900000]},
+ "notes":"Konark FRTU wording is conditional. Included: 60,60,000 wins. Excluded: +8,40,000 = 69,00,000 and Bharat (65,40,000 + 50,000 + 5 x 20,000 = 66,90,000) wins."}

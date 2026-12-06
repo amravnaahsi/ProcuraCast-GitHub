@@ -1,0 +1,13 @@
+SABARMATI INDUSTRIAL INFRASTRUCTURE LTD.
+Ref: SIIL/GIDC/EL/2026/041-CORR1
+Date: 17 October 2026
+
+TO ALL BIDDERS — CORRIGENDUM 1 (TECHNICAL RATING REVISION FOR INCOMERS)
+With reference to Section 1 of RFQ-041 dated 04 October 2026, the rating of the 2 (Two)
+Incomer Panels is hereby revised from 1250 A to 1600 A with dual-coil tripping. The 9
+Outgoing Feeders and 1 Bus Coupler remain at 1250 A. All bidders are requested to confirm
+either zero price impact or submit their revised unit price for the two 1600 A Incomer
+panels by 22 October 2026.
+
+ABB, Siemens, and Schneider Electric confirmed via technical compliance minutes on 19 Oct
+that their quoted panel/board rates cover 1600 A incomers with zero price or delivery impact.

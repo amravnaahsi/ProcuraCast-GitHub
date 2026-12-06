@@ -1,0 +1,13 @@
+REQUEST FOR QUOTATION - RING MAIN UNITS
+Buyer: Godavari Smart City Infrastructure Ltd, Rajahmundry
+RFQ No: GSCIL/ELEC/RMU/26/014    Date: 05 Oct 2026
+
+1. Requirement: 6 (Six) Nos. 11 kV, 630 A SF6-insulated Ring Main Units (3-way, 2 load-break + 1 VCB), outdoor, SCADA compatible.
+
+2. Required items (if not included, the following buyer adder applies in leveling):
+   (a) FRTU (field remote terminal unit) with SCADA integration: INR 1,40,000 per RMU
+   (b) Earthing pits (chemical, 2 per RMU): INR 50,000 lump sum
+   (c) 11 kV cable termination kits: INR 30,000 per RMU
+   (d) Erection, testing & commissioning: INR 2,40,000 lump sum
+
+3. Evaluation: landed cost = quantity x unit price + adders for excluded items + delay_cost_per_day x max(0, promised arrival day - target day), using the delivery-gated row in schedule.csv. Conditional discounts are not considered.

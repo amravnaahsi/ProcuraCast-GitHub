@@ -1,0 +1,17 @@
+{
+ "winner": null,
+ "status": "clarify",
+ "landed": {
+  "abb_electrification": 9360000,
+  "siemens_energy_mv": 9130000,
+  "cg_power_switchgear": null,
+  "schneider_mv_india": 10140000
+ },
+ "reason": "Missing price on a decisive bidder: in superseding amendment 2026-10-21_cg_rev2.txt (responding to Corrigendum 1 upgrading the 2 Incomers to 1600 A), CG Power withdrew its unit price for the 2 Incomer panels ('TBA'). CG Power's partial landed cost for the other 10 panels + adders + delay is INR 70,90,000, which is INR 20,40,000 below the lowest complete bid (Siemens at INR 91,30,000). Because any revised Incomer price below INR 10,20,000/panel (their original 1250 A rate was INR 7,60,000/panel) would make CG Power the winner while anything above makes Siemens the winner, automated award is impossible until the missing price is obtained.",
+ "landed_range": {
+  "cg_power_switchgear": [
+   7090000,
+   null
+  ]
+ }
+}

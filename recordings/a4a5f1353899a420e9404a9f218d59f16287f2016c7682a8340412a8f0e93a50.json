@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 14.54,
+  "tokens_in": 998,
+  "tokens_out": 917,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "item_01.txt",
+   "quantity": 2,
+   "unit": "humidity cabinets",
+   "quantity_quote": "Quantity: 2 humidity cabinets.",
+   "items": [
+    {
+     "id": "freight",
+     "description": "freight",
+     "adder": 3800,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "Required scope: freight. If excluded, add INR 3,800 once per complete order; if expressly included add zero.",
+     "line": 4
+    }
+   ],
+   "target_day": 26,
+   "delay_cost_per_day": 1000,
+   "delay_quote": "Required site arrival: Day 26. Charge INR 1,000 per calendar day after Day 26.",
+   "delay_file": "item_01.txt",
+   "currency": "INR",
+   "fx": {
+    "USD": 84
+   },
+   "unit_rate_governs": null,
+   "words_prevail": null
+  },
+  "suppliers": [
+   {
+    "name": "COPPER MERE",
+    "files": [
+     "item_02.txt"
+    ],
+    "price_total": 184000,
+    "price_currency": "INR",
+    "price_quote": "Total price INR 1,84,000 for both cabinets.",
+    "price_file": "item_02.txt",
+    "price_line": 3,
+    "price_basis": "Total price INR 1,84,000 for both cabinets.",
+    "unit_price": 92000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 26,
+    "arrival_quote": "Arrival Day 26.",
+    "arrival_file": "item_02.txt",
+    "arrival_line": 3,
+    "items": [
+     {
+      "id": "freight",
+      "status": "included",
+      "quote": "Freight included.",
+      "file": "item_02.txt",
+      "line": 3
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "ALDER SPIRE",
+    "files": [
+     "item_03.txt"
+    ],
+    "price_total": 2130,
+    "price_currency": "USD",
+    "price_quote": "Total price USD 2,130 for both cabinets.",
+    "price_file": "item_03.txt",
+    "price_line": 3,
+    "price_basis": "Total price USD 2,130 for both cabinets.",
+    "unit_price": 1065,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 28,
+    "arrival_quote": "Arrival Day 28.",
+    "arrival_file": "item_03.txt",
+    "arrival_line": 3,
+    "items": [
+     {
+      "id": "freight",
+      "status": "included",
+      "quote": "Freight included.",
+      "file": "item_03.txt",
+      "line": 3
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

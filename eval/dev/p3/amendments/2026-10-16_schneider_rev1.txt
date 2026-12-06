@@ -1,0 +1,13 @@
+From: Nikhil Varma <nikhil.varma@se-critical.example>
+To: infra-proc@cloudcore.example
+Date: 16 October 2026 12:30 IST
+Subject: Revision 1 - Quote SEIT/HYD/2026/9182 (RFQ-103)
+
+Dear Suresh,
+Referring to Footnote (‡) of our modular buildup table dated 10 October 2026, we agree to
+include all DC interconnecting power cables (UPS frame to battery cabinets) free of cost.
+Additionally, by expediting module allocation from Bangalore, we pull our promised arrival
+from Day 82 to Day 80. External wall-mount MBS remains excluded.
+
+Regards,
+Nikhil Varma

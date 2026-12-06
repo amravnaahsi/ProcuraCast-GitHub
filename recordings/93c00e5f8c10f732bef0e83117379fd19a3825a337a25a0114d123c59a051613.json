@@ -1,0 +1,225 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 29.84,
+  "tokens_in": 1626,
+  "tokens_out": 2195,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "rfq.txt",
+   "quantity": 2,
+   "unit": "Nos.",
+   "quantity_quote": "Requirement: 2 (Two) Nos. ammonia screw compressor packages, 450 kW refrigeration each, for the Surat cold store.",
+   "items": [
+    {
+     "id": "a",
+     "description": "Oil separator and oil cooler",
+     "adder": 300000,
+     "count": 2,
+     "basis": "per_unit",
+     "quote": "(a) Oil separator and oil cooler: INR 3,00,000 per package",
+     "line": 7
+    },
+    {
+     "id": "b",
+     "description": "PLC control panel with remote monitoring",
+     "adder": 250000,
+     "count": 2,
+     "basis": "per_unit",
+     "quote": "(b) PLC control panel with remote monitoring: INR 2,50,000 per package",
+     "line": 8
+    },
+    {
+     "id": "c",
+     "description": "First charge of compressor oil",
+     "adder": 40000,
+     "count": 2,
+     "basis": "per_unit",
+     "quote": "(c) First charge of compressor oil: INR 40,000 per package",
+     "line": 9
+    },
+    {
+     "id": "d",
+     "description": "Site commissioning",
+     "adder": 100000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(d) Site commissioning: INR 1,00,000 lump sum",
+     "line": 10
+    }
+   ],
+   "target_day": 60,
+   "delay_cost_per_day": 30000,
+   "delay_quote": "Compressor setting,12,Machine room civil,true,60,30000",
+   "delay_file": "schedule.csv",
+   "currency": "INR",
+   "fx": {},
+   "unit_rate_governs": null,
+   "words_prevail": null
+  },
+  "suppliers": [
+   {
+    "name": "FROSTLINE REFRIGERATION LTD",
+    "files": [
+     "frostline.txt"
+    ],
+    "price_total": 7600000,
+    "price_currency": "INR",
+    "price_quote": "Unit price: INR 38,00,000 per compressor package (2 packages = INR 76,00,000), ex-GST.",
+    "price_file": "frostline.txt",
+    "price_line": 5,
+    "price_basis": "INR 38,00,000 per compressor package x 2 packages",
+    "unit_price": 3800000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 60,
+    "arrival_quote": "Promised arrival: Day 60 from PO.",
+    "arrival_file": "frostline.txt",
+    "arrival_line": 7,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Included: oil separator and oil cooler, PLC control panel with remote monitoring, first charge of compressor oil, and site commissioning.",
+      "file": "frostline.txt",
+      "line": 6
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "Included: oil separator and oil cooler, PLC control panel with remote monitoring, first charge of compressor oil, and site commissioning.",
+      "file": "frostline.txt",
+      "line": 6
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Included: oil separator and oil cooler, PLC control panel with remote monitoring, first charge of compressor oil, and site commissioning.",
+      "file": "frostline.txt",
+      "line": 6
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "Included: oil separator and oil cooler, PLC control panel with remote monitoring, first charge of compressor oil, and site commissioning.",
+      "file": "frostline.txt",
+      "line": 6
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "HIMGIRI COOLING SYSTEMS",
+    "files": [
+     "himgiri.txt"
+    ],
+    "price_total": 7440000,
+    "price_currency": "INR",
+    "price_quote": "Rate per package: Rs. 37,20,000/- (2 Nos = Rs. 74,40,000/-)",
+    "price_file": "himgiri.txt",
+    "price_line": 5,
+    "price_basis": "Rs. 37,20,000 per package x 2 Nos",
+    "unit_price": 3720000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 66,
+    "arrival_quote": "Delivery: Day 66 from PO.",
+    "arrival_file": "himgiri.txt",
+    "arrival_line": 8,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Includes oil separator and oil cooler, PLC control panel with remote monitoring, and first charge of compressor oil.",
+      "file": "himgiri.txt",
+      "line": 6
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "Includes oil separator and oil cooler, PLC control panel with remote monitoring, and first charge of compressor oil.",
+      "file": "himgiri.txt",
+      "line": 6
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Includes oil separator and oil cooler, PLC control panel with remote monitoring, and first charge of compressor oil.",
+      "file": "himgiri.txt",
+      "line": 6
+     },
+     {
+      "id": "d",
+      "status": "excluded",
+      "quote": "Commissioning by others.",
+      "file": "himgiri.txt",
+      "line": 7
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Polar Industrial",
+    "files": [
+     "polar.txt"
+    ],
+    "price_total": 7300000,
+    "price_currency": "INR",
+    "price_quote": "We offer two ammonia screw compressor packages at INR 36,50,000 each (INR 73,00,000 total), ex-GST.",
+    "price_file": "polar.txt",
+    "price_line": 7,
+    "price_basis": "INR 36,50,000 each x 2 packages",
+    "unit_price": 3650000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 58,
+    "arrival_quote": "Arrival at site: Day 58 from PO.",
+    "arrival_file": "polar.txt",
+    "arrival_line": 9,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Each package comes with oil separator and oil cooler, and the first charge of compressor oil.",
+      "file": "polar.txt",
+      "line": 8
+     },
+     {
+      "id": "b",
+      "status": "not_stated",
+      "quote": null,
+      "file": null,
+      "line": null
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Each package comes with oil separator and oil cooler, and the first charge of compressor oil.",
+      "file": "polar.txt",
+      "line": 8
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "Site commissioning by our engineers is included.",
+      "file": "polar.txt",
+      "line": 8
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

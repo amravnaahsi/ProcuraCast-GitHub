@@ -1,0 +1,5 @@
+{"requirements": {"flow": "flow", "head": "head", "motor": "motor", "efficiency": "efficiency", "casing": "casing", "seal": "seal", "speed": "speed", "test": "9906", "noise": "noise"},
+ "suppliers": {
+  "Aquaflow Pumps": {"flow": "complies", "head": "complies", "motor": "complies", "efficiency": "complies", "casing": "deviates", "seal": "complies", "speed": "complies", "test": "complies", "noise": "missing"},
+  "Hydrotech Engineers": {"flow": "deviates", "head": "complies", "motor": "deviates", "efficiency": "complies", "casing": "complies", "seal": "deviates", "speed": "deviates", "test": "deviates", "noise": "complies"}},
+ "notes": "40 HP = 29.8 kW complies with <= 30 kW. 1480 rpm is a different speed class than 1450 rpm. Grade 3B is a looser tolerance class than 2B."}

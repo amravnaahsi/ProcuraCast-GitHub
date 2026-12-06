@@ -1,0 +1,11 @@
+AQUAFLOW PUMPS PVT LTD
+Product Data Submittal APL/SUB/0442 - Process water pumps, model AF-125/46
+
+Duty flow: 125 m3/hr
+Total head: 46 m
+Motor: 40 HP, TEFC, IE3
+Pump efficiency at duty: 79%
+Casing: cast iron FG 260
+Shaft seal: single mechanical seal
+Speed: 1450 rpm
+Testing: performance test to ISO 9906 Grade 2B, customer witness accepted

@@ -1,0 +1,232 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 42.92,
+  "tokens_in": 2596,
+  "tokens_out": 2419,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "rfq.txt",
+   "quantity": 2,
+   "unit": "Nos",
+   "quantity_quote": "Enquiry for 2 Nos. 2500 kVA, 11/0.433 kV ONAN Distribution Transformers",
+   "items": [
+    {
+     "id": "1",
+     "description": "First filling of transformer oil conforming to IS 335",
+     "adder": 120000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "First filling of transformer oil conforming to IS 335 ........ Rs. 1,20,000 per transformer",
+     "line": 12
+    },
+    {
+     "id": "2",
+     "description": "Marshalling box with OTI & WTI and alarm/trip contacts",
+     "adder": 45000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "Marshalling box with OTI & WTI and alarm/trip contacts ........ Rs. 45,000 per transformer",
+     "line": 13
+    },
+    {
+     "id": "3",
+     "description": "Unloading and placement on plinth at our site",
+     "adder": 60000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "Unloading and placement on plinth at our site ................. Rs. 60,000 lump sum",
+     "line": 14
+    },
+    {
+     "id": "4",
+     "description": "Routine test witnessing at manufacturer's works by our engineer",
+     "adder": 150000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "Routine test witnessing at manufacturer's works by our engineer  Rs. 1,50,000 lump sum",
+     "line": 15
+    }
+   ],
+   "target_day": 75,
+   "delay_cost_per_day": 25000,
+   "delay_quote": "each day of promised site delivery beyond Day 75 from LOI is loaded at Rs. 25,000 per day.",
+   "delay_file": "rfq.txt",
+   "currency": "INR",
+   "fx": {
+    "USD": null
+   },
+   "unit_rate_governs": true,
+   "words_prevail": false
+  },
+  "suppliers": [
+   {
+    "name": "Shree Ganesh Transformers Pvt. Ltd.",
+    "files": [
+     "bids/offer_A.txt",
+     "amendments/SGT_revised_offer.txt"
+    ],
+    "price_total": 7680000,
+    "price_currency": "INR",
+    "price_quote": "38,40,000/- each  76,80,000/-",
+    "price_file": "bids/offer_A.txt",
+    "price_line": 15,
+    "price_basis": "38,40,000 x 2",
+    "unit_price": 3840000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 77,
+    "arrival_quote": "delivery is revised to 11 weeks from LOI.",
+    "arrival_file": "amendments/SGT_revised_offer.txt",
+    "arrival_line": 9,
+    "items": [
+     {
+      "id": "1",
+      "status": "included",
+      "quote": "first filling of oil (IS 335)",
+      "file": "bids/offer_A.txt",
+      "line": 18
+     },
+     {
+      "id": "2",
+      "status": "included",
+      "quote": "marshalling box with OTI/WTI.",
+      "file": "bids/offer_A.txt",
+      "line": 18
+     },
+     {
+      "id": "3",
+      "status": "included",
+      "quote": "we shall now also carry out unloading and placement on plinth at your site at no extra cost.",
+      "file": "amendments/SGT_revised_offer.txt",
+      "line": 8
+     },
+     {
+      "id": "4",
+      "status": "excluded",
+      "quote": "Inspection / witness charges of buyer's engineer",
+      "file": "bids/offer_A.txt",
+      "line": 26
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Kalinga Electricals & Transformers",
+    "files": [
+     "bids/kalinga.txt"
+    ],
+    "price_total": 7440000,
+    "price_currency": "INR",
+    "price_quote": "| 1 | 2500 kVA ONAN transformer, 11/0.433 kV      | 2   | 37,20,000      | 75,40,000   |",
+    "price_file": "bids/kalinga.txt",
+    "price_line": 6,
+    "price_basis": "37,20,000 x 2",
+    "unit_price": 3720000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 72,
+    "arrival_quote": "Promised delivery at site: Day 72 from LOI.",
+    "arrival_file": "bids/kalinga.txt",
+    "arrival_line": 10,
+    "items": [
+     {
+      "id": "1",
+      "status": "excluded",
+      "quote": "Oil for first filling shall be supplied in barrels at extra cost.",
+      "file": "bids/kalinga.txt",
+      "line": 14
+     },
+     {
+      "id": "2",
+      "status": "included",
+      "quote": "| 2 | Marshalling box with OTI, WTI               | 2   | Included       | Included    |",
+      "file": "bids/kalinga.txt",
+      "line": 7
+     },
+     {
+      "id": "3",
+      "status": "excluded",
+      "quote": "Freight & transit insurance to site included; unloading by purchaser.",
+      "file": "bids/kalinga.txt",
+      "line": 15
+     },
+     {
+      "id": "4",
+      "status": "included",
+      "quote": "| 3 | Routine tests witnessed by purchaser at works | 1 lot | Included     | Included    |",
+      "file": "bids/kalinga.txt",
+      "line": 8
+     }
+    ],
+    "conditional_offers_ignored": [
+     "1% cash discount for payment within 7 days of delivery."
+    ],
+    "arithmetic_notes": [
+     "Unit rate of Rs. 37,20,000 x 2 equals Rs. 74,40,000, which disagrees with stated amount of Rs. 75,40,000; unit rate governs per RFQ terms."
+    ]
+   },
+   {
+    "name": "Vidyut Power Equipments",
+    "files": [
+     "bids/vidyut_mail.txt"
+    ],
+    "price_total": 7900000,
+    "price_currency": "INR",
+    "price_quote": "Our price works out to INR 0.79 Cr for the pair (INR 39.5 lakh per unit), ex-GST.",
+    "price_file": "bids/vidyut_mail.txt",
+    "price_line": 8,
+    "price_basis": "39.5 lakh x 2",
+    "unit_price": 3950000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 80,
+    "arrival_quote": "Site delivery in 80 days from LOI.",
+    "arrival_file": "bids/vidyut_mail.txt",
+    "arrival_line": 12,
+    "items": [
+     {
+      "id": "1",
+      "status": "included",
+      "quote": "The price is inclusive of first oil filling",
+      "file": "bids/vidyut_mail.txt",
+      "line": 10
+     },
+     {
+      "id": "2",
+      "status": "included",
+      "quote": "marshalling box with OTI & WTI",
+      "file": "bids/vidyut_mail.txt",
+      "line": 10
+     },
+     {
+      "id": "3",
+      "status": "included",
+      "quote": "unloading and placement on plinth at site.",
+      "file": "bids/vidyut_mail.txt",
+      "line": 10
+     },
+     {
+      "id": "4",
+      "status": "included",
+      "quote": "routine tests witnessed by your engineer at our works",
+      "file": "bids/vidyut_mail.txt",
+      "line": 10
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

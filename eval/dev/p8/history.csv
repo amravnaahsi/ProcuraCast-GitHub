@@ -1,0 +1,6 @@
+configuration,promised_days,actual_days,completed
+16P-1.75mps-MRL-15S,115,134,true
+16P-1.75mps-MRL-15S,120,138,true
+13P-1.50mps-MRL-10S,95,101,true
+16P-1.75mps-MRL-15S,118,129,true
+16P-1.75mps-MRL-15S,122,145,false

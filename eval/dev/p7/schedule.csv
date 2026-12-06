@@ -1,0 +1,6 @@
+activity,days,predecessors,needs_delivery,target_day,delay_cost_per_day
+Pile caps & pedestal anchor bolts,30,,false,,
+Grade slab sub-base compaction,20,Pile caps & pedestal anchor bolts,false,,
+Portal frame steel arrival & bay erection,18,Grade slab sub-base compaction,true,60,55000
+Purlins roof sheeting & cladding,20,Portal frame steel arrival & bay erection,false,,
+FM2 floor slab & dock levellers,16,Purlins roof sheeting & cladding,false,,

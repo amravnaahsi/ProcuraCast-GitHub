@@ -1,0 +1,10 @@
+{
+ "winner": "Kestrel Nook",
+ "status": "award",
+ "landed": {
+  "Umber Quay": 88400,
+  "Kestrel Nook": 85600,
+  "Wicker Bluff": 91200
+ },
+ "landed_range": {}
+}

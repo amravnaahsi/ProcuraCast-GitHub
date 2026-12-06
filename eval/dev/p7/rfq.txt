@@ -1,0 +1,30 @@
+REQUEST FOR QUOTATION (RFQ)
+RFQ Ref: KMW/TLO/STR/2026/077
+Date: 03 October 2026
+Buyer: Konkan Multimodal Warehousing Pvt. Ltd., Plot J-14, Taloja MIDC, Navi Mumbai - 410208
+Project: High-Bay Logistics Shed 3 - Primary Structural Steel Portal Frames
+
+1. REQUIREMENT SUMMARY
+Fabrication, surface treatment, supply, delivery, and erection of 185 Metric Tonnes (MT)
+of IS 2062 Grade E350B Structural Steel Portal Frames (built-up tapered columns, rafters,
+crane girders, and bracings; flange plates 25 mm / 1-inch thick).
+
+2. REQUIRED SUPPLY AND WORK ITEMS & COST ADDERS
+All rates must be ex-GST (18% extra at actuals) and include the following required items.
+Excluded items will be leveled using the stated adders below:
+  (a) SA 2.5 abrasive grit blasting & 75-micron zinc-rich epoxy primer: INR 6,500 per MT
+  (b) 100% Ultrasonic Testing (UT) on full-penetration flange butt welds + NDT report: INR 2,40,000 lump sum
+  (c) High-strength friction-grip (HSFG) Grade 10.9 M24 bolts, nuts & washers (supply): INR 4,200 per MT
+  (d) Site erection using 80T mobile crane & plumb/alignment: INR 14,500 per MT
+
+3. SCHEDULE & EVALUATION BASIS
+Target arrival day and delay cost per day are taken from the delivery-gated activity in
+schedule.csv.
+Evaluation formula (strict):
+  landed cost = quantity x unit price + stated adders for each required item that a bid excludes + delay_cost_per_day x max(0, promised arrival day - target day).
+No forecasting: historical delivery data in history.csv must NOT be used to forecast arrival.
+Unconditional pricing only: rebates contingent on free site electricity or buyer-provided
+yard cranes will NOT be applied.
+
+4. COMMERCIAL NOTES
+- EMD: 2% | PBG: 10% | Defect Liability / Warranty: 12 months | Validity: 45 days

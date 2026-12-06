@@ -1,0 +1,227 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 18.04,
+  "tokens_in": 1664,
+  "tokens_out": 2096,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "enquiry.md",
+   "quantity": 2,
+   "unit": "Nos.",
+   "quantity_quote": "2 (Two) Nos. multistage boiler feed water pumps",
+   "items": [
+    {
+     "id": "a",
+     "description": "Cartridge-type mechanical seal",
+     "adder": 60000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(a) Cartridge-type mechanical seal \u2014 Rs. 60,000 per pump",
+     "line": 7
+    },
+    {
+     "id": "b",
+     "description": "Common base frame and coupling guard",
+     "adder": 35000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(b) Common base frame and coupling guard \u2014 Rs. 35,000 per pump",
+     "line": 8
+    },
+    {
+     "id": "c",
+     "description": "Hydrostatic test witnessing at works",
+     "adder": 50000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(c) Hydrostatic test witnessing at works \u2014 Rs. 50,000 lump sum",
+     "line": 9
+    },
+    {
+     "id": "d",
+     "description": "Drive motor 110 kW IE3",
+     "adder": 420000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(d) Drive motor 110 kW IE3 \u2014 Rs. 4,20,000 per pump",
+     "line": 10
+    }
+   ],
+   "target_day": 50,
+   "delay_cost_per_day": 10000,
+   "delay_quote": "Pump installation,10,Pump foundation,true,50,10000",
+   "delay_file": "schedule.csv",
+   "currency": "INR",
+   "fx": null,
+   "unit_rate_governs": null,
+   "words_prevail": true
+  },
+  "suppliers": [
+   {
+    "name": "Ganga Pumps & Valves Pvt Ltd",
+    "files": [
+     "ganga.txt"
+    ],
+    "price_total": 4100000,
+    "price_currency": "INR",
+    "price_quote": "Price: Rs. 20,75,000/- (Rupees Twenty Lakh Fifty Thousand only) per pump, ex-GST.",
+    "price_file": "ganga.txt",
+    "price_line": 7,
+    "price_basis": "20,50,000 x 2 (words prevail over figures per RFQ terms)",
+    "unit_price": 2050000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 48,
+    "arrival_quote": "Delivery: Day 48 from PO.",
+    "arrival_file": "ganga.txt",
+    "arrival_line": 9,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "complete with cartridge mechanical seal",
+      "file": "ganga.txt",
+      "line": 8
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "common base frame, coupling guard",
+      "file": "ganga.txt",
+      "line": 8
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Hydrostatic test witnessing at our works is included.",
+      "file": "ganga.txt",
+      "line": 8
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "110 kW IE3 motor",
+      "file": "ganga.txt",
+      "line": 8
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": [
+     "Figures state 20,75,000 per pump but words state Rupees Twenty Lakh Fifty Thousand only (20,50,000). Per RFQ evaluation rules, words prevail."
+    ]
+   },
+   {
+    "name": "Narmada Flow Controls",
+    "files": [
+     "narmada.txt"
+    ],
+    "price_total": 3780000,
+    "price_currency": "INR",
+    "price_quote": "Pump set price Rs 18,90,000 each (bare shaft pump with base frame, coupling guard and cartridge seal).",
+    "price_file": "narmada.txt",
+    "price_line": 4,
+    "price_basis": "18,90,000 x 2",
+    "unit_price": 1890000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 45,
+    "arrival_quote": "Delivery: Day 45 from PO.",
+    "arrival_file": "narmada.txt",
+    "arrival_line": 7,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "cartridge seal",
+      "file": "narmada.txt",
+      "line": 4
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "base frame, coupling guard",
+      "file": "narmada.txt",
+      "line": 4
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Hydrostatic test witnessing at works: included.",
+      "file": "narmada.txt",
+      "line": 6
+     },
+     {
+      "id": "d",
+      "status": "excluded",
+      "quote": "Motor: buyer to supply.",
+      "file": "narmada.txt",
+      "line": 5
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Yamuna Hydraulics",
+    "files": [
+     "yamuna.txt"
+    ],
+    "price_total": 4120000,
+    "price_currency": "INR",
+    "price_quote": "Our price is INR 20.6 lakh per pump incl. 110 kW IE3 motor, base frame and coupling guard, and cartridge seal.",
+    "price_file": "yamuna.txt",
+    "price_line": 7,
+    "price_basis": "20,60,000 x 2",
+    "unit_price": 2060000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 50,
+    "arrival_quote": "Arrival at site: Day 50 from PO.",
+    "arrival_file": "yamuna.txt",
+    "arrival_line": 9,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "cartridge seal",
+      "file": "yamuna.txt",
+      "line": 7
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "base frame and coupling guard",
+      "file": "yamuna.txt",
+      "line": 7
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Hydro test witnessing at works is included.",
+      "file": "yamuna.txt",
+      "line": 8
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "110 kW IE3 motor",
+      "file": "yamuna.txt",
+      "line": 7
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

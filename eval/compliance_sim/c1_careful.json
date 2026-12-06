@@ -1,0 +1,350 @@
+{
+ "requirements": [
+  {
+   "id": "R1",
+   "parameter": "flow",
+   "text": "flow not less than 120 m3/h",
+   "operator": ">=",
+   "value": 120,
+   "value_max": null,
+   "unit": "m3/h",
+   "options": [],
+   "mandatory": true,
+   "quote": "not less than 120 m3/h",
+   "file": "spec_section.txt",
+   "line": 4
+  },
+  {
+   "id": "R2",
+   "parameter": "head",
+   "text": "total head of at least 45 m",
+   "operator": ">=",
+   "value": 45,
+   "value_max": null,
+   "unit": "m",
+   "options": [],
+   "mandatory": true,
+   "quote": "total head of at least 45 m",
+   "file": "spec_section.txt",
+   "line": 4
+  },
+  {
+   "id": "R3",
+   "parameter": "motor rated output",
+   "text": "motor output not exceeding 30 kW",
+   "operator": "<=",
+   "value": 30,
+   "value_max": null,
+   "unit": "kW",
+   "options": [],
+   "mandatory": true,
+   "quote": "Motor rated output shall not exceed 30 kW",
+   "file": "spec_section.txt",
+   "line": 5
+  },
+  {
+   "id": "R4",
+   "parameter": "pump efficiency",
+   "text": "efficiency minimum 78%",
+   "operator": ">=",
+   "value": 78,
+   "value_max": null,
+   "unit": "%",
+   "options": [],
+   "mandatory": true,
+   "quote": "Pump efficiency at duty point: minimum 78%",
+   "file": "spec_section.txt",
+   "line": 6
+  },
+  {
+   "id": "R5",
+   "parameter": "casing material",
+   "text": "ductile iron or cast steel",
+   "operator": "one_of",
+   "value": null,
+   "value_max": null,
+   "unit": null,
+   "options": [
+    "ductile iron",
+    "cast steel"
+   ],
+   "mandatory": true,
+   "quote": "Casing material: ductile iron or cast steel",
+   "file": "spec_section.txt",
+   "line": 7
+  },
+  {
+   "id": "R6",
+   "parameter": "shaft seal",
+   "text": "mechanical seal",
+   "operator": "text",
+   "value": null,
+   "value_max": null,
+   "unit": null,
+   "options": [],
+   "mandatory": true,
+   "quote": "Shaft sealing: mechanical seal",
+   "file": "spec_section.txt",
+   "line": 8
+  },
+  {
+   "id": "R7",
+   "parameter": "speed",
+   "text": "1450 rpm",
+   "operator": "=",
+   "value": 1450,
+   "value_max": null,
+   "unit": "rpm",
+   "options": [],
+   "mandatory": true,
+   "quote": "Synchronous-class speed: 1450 rpm",
+   "file": "spec_section.txt",
+   "line": 9
+  },
+  {
+   "id": "R8",
+   "parameter": "performance test ISO 9906",
+   "text": "ISO 9906 Grade 2B witnessed",
+   "operator": "text",
+   "value": null,
+   "value_max": null,
+   "unit": null,
+   "options": [],
+   "mandatory": true,
+   "quote": "Performance test at works per ISO 9906 Grade 2B, witnessed",
+   "file": "spec_section.txt",
+   "line": 10
+  },
+  {
+   "id": "R9",
+   "parameter": "noise level",
+   "text": "noise not exceeding 85 dBA",
+   "operator": "<=",
+   "value": 85,
+   "value_max": null,
+   "unit": "dBA",
+   "options": [],
+   "mandatory": true,
+   "quote": "Noise level not exceeding 85 dBA at 1 m",
+   "file": "spec_section.txt",
+   "line": 11
+  }
+ ],
+ "suppliers": [
+  {
+   "name": "Aquaflow Pumps Pvt Ltd",
+   "files": [
+    "submittal_aquaflow.txt"
+   ],
+   "responses": [
+    {
+     "id": "R1",
+     "status": "complies",
+     "offered": "125 m3/hr",
+     "offered_value": 125,
+     "offered_unit": "m3/h",
+     "quote": "Duty flow: 125 m3/hr",
+     "file": "submittal_aquaflow.txt",
+     "line": 4,
+     "reason": ""
+    },
+    {
+     "id": "R2",
+     "status": "complies",
+     "offered": "46 m",
+     "offered_value": 46,
+     "offered_unit": "m",
+     "quote": "Total head: 46 m",
+     "file": "submittal_aquaflow.txt",
+     "line": 5,
+     "reason": ""
+    },
+    {
+     "id": "R3",
+     "status": "complies",
+     "offered": "40 HP",
+     "offered_value": 40,
+     "offered_unit": "HP",
+     "quote": "Motor: 40 HP, TEFC, IE3",
+     "file": "submittal_aquaflow.txt",
+     "line": 6,
+     "reason": ""
+    },
+    {
+     "id": "R4",
+     "status": "complies",
+     "offered": "79%",
+     "offered_value": 79,
+     "offered_unit": "%",
+     "quote": "Pump efficiency at duty: 79%",
+     "file": "submittal_aquaflow.txt",
+     "line": 7,
+     "reason": ""
+    },
+    {
+     "id": "R5",
+     "status": "deviates",
+     "offered": "cast iron FG 260",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "Casing: cast iron FG 260",
+     "file": "submittal_aquaflow.txt",
+     "line": 8,
+     "reason": "cast iron is neither ductile iron nor cast steel"
+    },
+    {
+     "id": "R6",
+     "status": "complies",
+     "offered": "single mechanical seal",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "Shaft seal: single mechanical seal",
+     "file": "submittal_aquaflow.txt",
+     "line": 9,
+     "reason": ""
+    },
+    {
+     "id": "R7",
+     "status": "complies",
+     "offered": "1450 rpm",
+     "offered_value": 1450,
+     "offered_unit": "rpm",
+     "quote": "Speed: 1450 rpm",
+     "file": "submittal_aquaflow.txt",
+     "line": 10,
+     "reason": ""
+    },
+    {
+     "id": "R8",
+     "status": "complies",
+     "offered": "ISO 9906 Grade 2B witnessed",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "Testing: performance test to ISO 9906 Grade 2B, customer witness accepted",
+     "file": "submittal_aquaflow.txt",
+     "line": 11,
+     "reason": ""
+    },
+    {
+     "id": "R9",
+     "status": "missing",
+     "offered": "",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "",
+     "file": "",
+     "line": 0,
+     "reason": ""
+    }
+   ]
+  },
+  {
+   "name": "Hydrotech Engineers",
+   "files": [
+    "submittal_hydrotech.txt"
+   ],
+   "responses": [
+    {
+     "id": "R1",
+     "status": "deviates",
+     "offered": "118 m3/h",
+     "offered_value": 118,
+     "offered_unit": "m3/h",
+     "quote": "| Rated flow           | 118 m3/h",
+     "file": "submittal_hydrotech.txt",
+     "line": 6,
+     "reason": ""
+    },
+    {
+     "id": "R2",
+     "status": "complies",
+     "offered": "48 m",
+     "offered_value": 48,
+     "offered_unit": "m",
+     "quote": "| Head                 | 48 m",
+     "file": "submittal_hydrotech.txt",
+     "line": 7,
+     "reason": ""
+    },
+    {
+     "id": "R3",
+     "status": "deviates",
+     "offered": "37 kW",
+     "offered_value": 37,
+     "offered_unit": "kW",
+     "quote": "| Motor rating         | 37 kW TEFC IE3",
+     "file": "submittal_hydrotech.txt",
+     "line": 8,
+     "reason": ""
+    },
+    {
+     "id": "R4",
+     "status": "complies",
+     "offered": "80 %",
+     "offered_value": 80,
+     "offered_unit": "%",
+     "quote": "| Efficiency           | 80 %",
+     "file": "submittal_hydrotech.txt",
+     "line": 9,
+     "reason": ""
+    },
+    {
+     "id": "R5",
+     "status": "complies",
+     "offered": "Ductile iron",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "| Casing               | Ductile iron EN-GJS-400",
+     "file": "submittal_hydrotech.txt",
+     "line": 10,
+     "reason": ""
+    },
+    {
+     "id": "R6",
+     "status": "deviates",
+     "offered": "Gland packing",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "| Sealing              | Gland packing",
+     "file": "submittal_hydrotech.txt",
+     "line": 11,
+     "reason": ""
+    },
+    {
+     "id": "R7",
+     "status": "deviates",
+     "offered": "1480 rpm",
+     "offered_value": 1480,
+     "offered_unit": "rpm",
+     "quote": "| Speed                | 1480 rpm",
+     "file": "submittal_hydrotech.txt",
+     "line": 12,
+     "reason": ""
+    },
+    {
+     "id": "R8",
+     "status": "deviates",
+     "offered": "ISO 9906 Grade 3B",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "| Works test           | ISO 9906 Grade 3B",
+     "file": "submittal_hydrotech.txt",
+     "line": 13,
+     "reason": "Grade 3B is looser than 2B"
+    },
+    {
+     "id": "R9",
+     "status": "complies",
+     "offered": "82 dBA",
+     "offered_value": 82,
+     "offered_unit": "dBA",
+     "quote": "| Sound pressure level | 82 dBA @ 1 m",
+     "file": "submittal_hydrotech.txt",
+     "line": 14,
+     "reason": ""
+    }
+   ]
+  }
+ ],
+ "_note": "SIMULATED model reply written by Claude for pipeline testing. Not Gemini output."
+}

@@ -1,0 +1,14 @@
+case,scenario,expected,status,winner,decision_correct,question_count,extra_bids
+P01,Control: three complete lot bids,Kestrel Nook,review,,False,0,0
+P02,Freight exclusion reverses the headline ranking,Linden Shoal,review,,False,0,0
+P03,Late delivery outweighs cheaper equipment,Opal Fen,review,,False,0,0
+P04,Delivery-only revision preserves earlier commercial terms,Russet Haven,review,,False,0,0
+P05,Conditional discount and quoted old email,Silver Rill,review,,False,0,1
+P06,Foreign currency at contract exchange rate,Alder Spire,review,,False,0,0
+P07,Decisive scope uncertainty,clarify,review,,False,0,0
+P08,Uncertain scope cannot affect the winner,Sable Inlet,review,,False,0,0
+P09,Contradictory extension with explicit evaluation precedence,Pearl Cairn,review,,False,0,1
+P10,One price explicitly withdrawn; another remains,clarify,review,,False,0,0
+P11,Per-kilometre versus whole-lot offer,Clover Mesa,review,,False,0,1
+P12,Two changes in reverse chronology,Elm Shingle,review,,False,0,0
+P13,Counterfactual of P03: later target flips award,Thistle Wharf,review,,False,0,0

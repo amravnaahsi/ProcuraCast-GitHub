@@ -1,0 +1,6 @@
+configuration,promised_days,actual_days,completed
+process-water-pump-120m3h,35,41,true
+process-water-pump-120m3h,40,43,true
+process-water-pump-150m3h,38,52,true
+process-water-pump-120m3h,36,36,true
+process-water-pump-120m3h,42,49,false

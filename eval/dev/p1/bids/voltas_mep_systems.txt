@@ -1,0 +1,16 @@
+VOLTAS LIMITED - COMMERCIAL HVAC PROJECTS
+Quote Ref: VLT/WEST/26-27/4412 | Date: 10 October 2026 | RFQ-014
+
+| Line | Description                                    | Qty | Unit Rate (INR) | Line Total (INR) |
+| ---- | ---------------------------------------------- | --- | --------------- | ---------------- |
+| 1    | 500 TR Centrifugal Chiller VFD (310 kW)†       | 2   | 1,16,80,000     | 2,33,60,000      |
+| 2    | AHRI 550/590 Witness Test (2 Buyer Engineers)  | 1   | Included        | Included         |
+| 3    | First Charge R-134a + Oil + Site Commissioning | 2   | Included        | Included         |
+| 4    | Site Crane Unloading & Plinth Rigging          | 1   | Included        | Included         |
+
+Delivery: Day 94 from PO (FOR Hinjewadi site).
+Commercial Terms: GST 18% extra | EMD 2% | Validity 45 days | Warranty 18/12 mos | Retention 5%.
+
+Footnotes:
+* Electrical starter panel & VFD harmonic filter (IEEE 519) integrated on chiller skid.
+† Spring isolators and concrete inertia base pads not part of supply; anchor bolts only.

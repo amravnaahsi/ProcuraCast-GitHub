@@ -1,0 +1,229 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 48.82,
+  "tokens_in": 2039,
+  "tokens_out": 2279,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "enquiry.txt",
+   "quantity": 2400,
+   "unit": "rmt",
+   "quantity_quote": "Required: 2,400 rmt (400 pipes of 6 m) Ductile Iron K9 pipes, 300 mm dia, with cement mortar lining, to IS 8329.",
+   "items": [
+    {
+     "id": "a",
+     "description": "EPDM rubber gaskets, one per joint (400 joints)",
+     "adder": 450,
+     "count": 400,
+     "basis": "per_other",
+     "quote": "(i)   EPDM rubber gaskets, one per joint (400 joints) - Rs. 450 per joint",
+     "line": 8
+    },
+    {
+     "id": "b",
+     "description": "Third-party inspection (TPI) at works",
+     "adder": 75000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(ii)  Third-party inspection (TPI) at works - Rs. 75,000 lump sum",
+     "line": 9
+    },
+    {
+     "id": "c",
+     "description": "Freight up to Satara site stores",
+     "adder": 220000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(iii) Freight up to Satara site stores - Rs. 2,20,000 lump sum",
+     "line": 10
+    },
+    {
+     "id": "d",
+     "description": "Unloading at site by crane",
+     "adder": 60000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(iv)  Unloading at site by crane - Rs. 60,000 lump sum",
+     "line": 11
+    }
+   ],
+   "target_day": 40,
+   "delay_cost_per_day": 15000,
+   "delay_quote": "Rs. 15,000 per day for every day the promised arrival at site falls after Day 40 from PO",
+   "delay_file": "enquiry.txt",
+   "currency": "INR",
+   "fx": {},
+   "unit_rate_governs": null,
+   "words_prevail": null
+  },
+  "suppliers": [
+   {
+    "name": "Coastal Iron Pipes Pvt Ltd",
+    "files": [
+     "coastal.txt"
+    ],
+    "price_total": 11200000,
+    "price_currency": "INR",
+    "price_quote": "Total lot value for 2,400 rmt DI K9 300 mm CML pipes: Rs. 1.12 Cr, ex-works Kolhapur.",
+    "price_file": "coastal.txt",
+    "price_line": 4,
+    "price_basis": "stated lot price of Rs. 1.12 Cr",
+    "unit_price": null,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 35,
+    "arrival_quote": "Dispatch Day 30; arrival at site Day 35 from PO.",
+    "arrival_file": "coastal.txt",
+    "arrival_line": 6,
+    "items": [
+     {
+      "id": "a",
+      "status": "excluded",
+      "quote": "Gaskets to be procured separately by the client.",
+      "file": "coastal.txt",
+      "line": 7
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "Third-party inspection by buyer-nominated agency included.",
+      "file": "coastal.txt",
+      "line": 5
+     },
+     {
+      "id": "c",
+      "status": "excluded",
+      "quote": "ex-works Kolhapur.",
+      "file": "coastal.txt",
+      "line": 4
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "Unloading with our crane at site included.",
+      "file": "coastal.txt",
+      "line": 5
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Deccan Ductile Castings Ltd.",
+    "files": [
+     "deccan_ductile.txt",
+     "deccan_rev1.txt",
+     "deccan_rev2.txt"
+    ],
+    "price_total": 11496000,
+    "price_currency": "INR",
+    "price_quote": "We now offer a reduced rate of Rs. 4,790/- per rmt.",
+    "price_file": "deccan_rev2.txt",
+    "price_line": 7,
+    "price_basis": "2,400 rmt x Rs. 4,790 per rmt",
+    "unit_price": 4790,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 38,
+    "arrival_quote": "Delivery: arrival at site by Day 38 from PO.",
+    "arrival_file": "deccan_ductile.txt",
+    "arrival_line": 9,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "We quote for 2,400 rmt DI K9 300 mm pipes with CML and EPDM rubber gaskets:",
+      "file": "deccan_ductile.txt",
+      "line": 7
+     },
+     {
+      "id": "b",
+      "status": "excluded",
+      "quote": "TPI charges extra at actuals.",
+      "file": "deccan_ductile.txt",
+      "line": 10
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Rate: Rs. 4,850/- per rmt, FOR Satara site stores.",
+      "file": "deccan_ductile.txt",
+      "line": 8
+     },
+     {
+      "id": "d",
+      "status": "excluded",
+      "quote": "Unloading at site by purchaser.",
+      "file": "deccan_ductile.txt",
+      "line": 11
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": [
+     "Revision 2 (19.10.2026) superseded Revision 1 in its entirety, reduced the rate to Rs. 4,790/rmt, and reinstated original delivery terms of Day 38 from PO."
+    ]
+   },
+   {
+    "name": "Malwa Pipe Industries",
+    "files": [
+     "kumar_email.txt"
+    ],
+    "price_total": 11760000,
+    "price_currency": "INR",
+    "price_quote": "Rate: Rs 29,400 per pipe of 6 m length (400 pipes), including EPDM gaskets and freight to your Satara stores.",
+    "price_file": "kumar_email.txt",
+    "price_line": 7,
+    "price_basis": "400 pipes x Rs 29,400 per pipe",
+    "unit_price": 29400,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 36,
+    "arrival_quote": "Arrival: Day 36 from PO.",
+    "arrival_file": "kumar_email.txt",
+    "arrival_line": 9,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "including EPDM gaskets and freight to your Satara stores.",
+      "file": "kumar_email.txt",
+      "line": 7
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "TPI at our works is included.",
+      "file": "kumar_email.txt",
+      "line": 8
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "including EPDM gaskets and freight to your Satara stores.",
+      "file": "kumar_email.txt",
+      "line": 7
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "We will also arrange crane unloading at site.",
+      "file": "kumar_email.txt",
+      "line": 8
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

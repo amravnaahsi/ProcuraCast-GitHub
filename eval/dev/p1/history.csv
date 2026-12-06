@@ -1,0 +1,7 @@
+configuration,promised_days,actual_days,completed
+500TR-WCC-VFD-R134a,90,104,true
+500TR-WCC-VFD-R134a,95,112,true
+500TR-WCC-VFD-R1234ze,88,91,true
+500TR-WCC-VFD-R134a,92,109,true
+450TR-WCC-Fixed,80,86,true
+500TR-WCC-VFD-R134a,94,118,false

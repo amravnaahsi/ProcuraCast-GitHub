@@ -1,0 +1,29 @@
+REQUEST FOR QUOTATION (RFQ)
+RFQ Ref: TCDC/HYD/UPS/2026-103
+Date: 05 October 2026
+Buyer: Telangana CloudCore Data Centres Pvt. Ltd., Financial District, Gachibowli, Hyderabad
+Project: HYD-2 Tier-III Data Hall - Critical Power Train A & B
+
+1. REQUIREMENT SUMMARY
+Supply, delivery, and commissioning of 4 (Four) Nos. 400 kVA Modular Online Double-Conversion
+UPS Systems (unity/0.9 pf, >=96% efficiency), each complete with a 15-minute Lithium-Ion
+battery bank at full load.
+
+2. REQUIRED SUPPLY AND WORK ITEMS & COST ADDERS
+All offers must be ex-GST (18% extra at actuals). Any required item excluded from a vendor's
+offer will attract the following stated buyer adder during commercial comparison:
+  (a) External Maintenance Bypass Switchboard (MBS, 800 A, 4P): INR 2,40,000 per UPS
+  (b) Seismic Zone-II/III battery racks & BMS Modbus/SNMP integration: INR 1,85,000 per UPS
+  (c) Load bank rental (400 kVA resistive/reactive) for 4-hour Integrated System Test (IST): INR 4,50,000 lump sum
+  (d) Interconnecting DC power cables (UPS frame to battery racks): INR 1,10,000 per UPS
+
+3. SCHEDULE & EVALUATION BASIS
+Target arrival day and delay cost per day are specified in schedule.csv for the delivery-gated
+activity.
+Evaluation formula (strict):
+  landed cost = quantity x unit price + stated adders for each required item that a bid excludes + delay_cost_per_day x max(0, promised arrival day - target day).
+No forecasting: historical logs in history.csv must NOT be used to forecast arrival days.
+Unconditional pricing only: AMC-bundled discounts or contingent rebates will not be counted.
+
+4. COMMERCIAL INFORMATION
+- EMD: 2% | Warranty: 24 months on UPS, 60 months on Li-ion cells | Validity: 45 days | PBG: 10%

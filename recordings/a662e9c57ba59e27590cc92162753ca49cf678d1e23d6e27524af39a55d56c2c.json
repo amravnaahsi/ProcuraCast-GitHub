@@ -1,0 +1,282 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 53.21,
+  "tokens_in": 4481,
+  "tokens_out": 3140,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "rfq.txt",
+   "quantity": 12,
+   "unit": "Panels",
+   "quantity_quote": "12 (Twelve) Panels of 11 kV, 1250 A,",
+   "items": [
+    {
+     "id": "a",
+     "description": "Numerical protection relays (IEC 61850 compliant, 1 per panel)",
+     "adder": 95000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(a) Numerical protection relays (IEC 61850 compliant, 1 per panel): INR 95,000 per panel",
+     "line": 18
+    },
+    {
+     "id": "b",
+     "description": "Internal arc-fault containment (AFLR 26.3 kA for 1s) & exhaust plenum ducting",
+     "adder": 420000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(b) Internal arc-fault containment (AFLR 26.3 kA for 1s) & exhaust plenum ducting: INR 4,20,000 lump sum",
+     "line": 19
+    },
+    {
+     "id": "c",
+     "description": "Type-test certificates / CPRI routine witness test",
+     "adder": 180000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(c) Type-test certificates / CPRI routine witness test: INR 1,80,000 lump sum",
+     "line": 20
+    },
+    {
+     "id": "d",
+     "description": "Site erection, busbar torqueing, hi-pot & secondary relay injection testing",
+     "adder": 310000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(d) Site erection, busbar torqueing, hi-pot & secondary relay injection testing: INR 3,10,000 lump sum",
+     "line": 21
+    }
+   ],
+   "target_day": 85,
+   "delay_cost_per_day": 60000,
+   "delay_quote": "11 kV VCB panel placement & busbar coupling,12,Substation earthing grid & flooring,true,85,60000",
+   "delay_file": "schedule.csv",
+   "currency": "INR",
+   "fx": null,
+   "unit_rate_governs": false,
+   "words_prevail": false
+  },
+  "suppliers": [
+   {
+    "name": "ABB India Limited",
+    "files": [
+     "bids\\abb_electrification.txt"
+    ],
+    "price_total": 8940000,
+    "price_currency": "INR",
+    "price_quote": "INR 7,45,000 per panel (Total for 12 panels: INR 89,40,000)",
+    "price_file": "bids\\abb_electrification.txt",
+    "price_line": 14,
+    "price_basis": "7,45,000 x 12",
+    "unit_price": 745000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 85,
+    "arrival_quote": "Promised arrival at Sanand site: Day 85 from PO date.",
+    "arrival_file": "bids\\abb_electrification.txt",
+    "arrival_line": 17,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "REF615 IEC 61850 numerical relays (12 nos.)",
+      "file": "bids\\abb_electrification.txt",
+      "line": 21
+     },
+     {
+      "id": "b",
+      "status": "excluded",
+      "quote": "Internal arc exhaust plenum ducting to exterior wall is civil/HVAC agency work and excluded.",
+      "file": "bids\\abb_electrification.txt",
+      "line": 23
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "CPRI routine witness testing",
+      "file": "bids\\abb_electrification.txt",
+      "line": 21
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "complete site erection, busbar torqueing, hi-pot, and relay injection testing.",
+      "file": "bids\\abb_electrification.txt",
+      "line": 21
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "CG Power and Industrial Solutions Limited",
+    "files": [
+     "bids\\cg_power_switchgear.txt",
+     "amendments\\2026-10-14_cg_rev1.txt",
+     "amendments\\2026-10-21_cg_rev2.txt"
+    ],
+    "price_total": null,
+    "price_currency": "INR",
+    "price_quote": "our 10 panels (9 Outgoing + 1 Bus Coupler) remain firm at INR 6,85,000 per panel",
+    "price_file": "amendments\\2026-10-21_cg_rev2.txt",
+    "price_line": 9,
+    "price_basis": "10 panels at INR 6,85,000 per panel; 2 incomer panels withdrawn",
+    "unit_price": null,
+    "price_withdrawn": true,
+    "known_part": 6850000,
+    "withdrawn_units": 2,
+    "withdrawn_quote": "price for the two revised 1600 A Incomer panels is withdrawn and will be submitted after sub-vendor breaker quote is finalized (TBA).",
+    "arrival_day": 86,
+    "arrival_quote": "delivery Day 86",
+    "arrival_file": "amendments\\2026-10-21_cg_rev2.txt",
+    "arrival_line": 10,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "all 12 panels carry IEC 61850 Edition 2 numerical relays at no additional charge over the quoted rates",
+      "file": "amendments\\2026-10-14_cg_rev1.txt",
+      "line": 7
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "AFLR internal arc exhaust plenum ducting",
+      "file": "bids\\cg_power_switchgear.txt",
+      "line": 17
+     },
+     {
+      "id": "c",
+      "status": "excluded",
+      "quote": "CPRI witness test remains extra at actuals.",
+      "file": "amendments\\2026-10-21_cg_rev2.txt",
+      "line": 10
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "full site erection, busbar torqueing, hi-pot & relay injection testing.",
+      "file": "bids\\cg_power_switchgear.txt",
+      "line": 17
+     }
+    ],
+    "conditional_offers_ignored": [
+     "2% cash discount if LC is opened at sight without retention."
+    ],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Schneider Electric",
+    "files": [
+     "bids\\schneider_mv_india.txt"
+    ],
+    "price_total": 9000000,
+    "price_currency": "INR",
+    "price_quote": "Unit Rate per Panel (FOR Sanand, ex-GST): INR 7,5O,000",
+    "price_file": "bids\\schneider_mv_india.txt",
+    "price_line": 7,
+    "price_basis": "7,50,000 x 12",
+    "unit_price": 750000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 84,
+    "arrival_quote": "Promised Arrival Day: Day 84 from Purchase Order.",
+    "arrival_file": "bids\\schneider_mv_india.txt",
+    "arrival_line": 8,
+    "items": [
+     {
+      "id": "a",
+      "status": "excluded",
+      "quote": "Numerical relays quoted are non-IEC 61850 basic overcurrent relays; IEC 61850 compliant relays excluded.",
+      "file": "bids\\schneider_mv_india.txt",
+      "line": 14
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "AFLR internal arc plenum ducting",
+      "file": "bids\\schneider_mv_india.txt",
+      "line": 9
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "CPRI witness test",
+      "file": "bids\\schneider_mv_india.txt",
+      "line": 9
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "full site erection, hi-pot and secondary injection testing.",
+      "file": "bids\\schneider_mv_india.txt",
+      "line": 9
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Siemens Limited",
+    "files": [
+     "bids\\siemens_energy_mv.txt"
+    ],
+    "price_total": 8640000,
+    "price_currency": "INR",
+    "price_quote": "| 1    | 11 kV 1250A 26.3kA 12-Panel VCB Board (NXAIR)*      | 1 Board | 86.40 lakh  | 86,40,000    |",
+    "price_file": "bids\\siemens_energy_mv.txt",
+    "price_line": 7,
+    "price_basis": "stated lot price of 86,40,000 for 1 Board (12 panels)",
+    "unit_price": 720000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 88,
+    "arrival_quote": "Promised Site Arrival: Day 88 from PO.",
+    "arrival_file": "bids\\siemens_energy_mv.txt",
+    "arrival_line": 13,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "SIPROTEC 5 IEC 61850 Numerical Relays (12 Nos.)",
+      "file": "bids\\siemens_energy_mv.txt",
+      "line": 8
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "AFLR 26.3 kA Internal Arc Containment + Exhaust Duct",
+      "file": "bids\\siemens_energy_mv.txt",
+      "line": 9
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "CPRI Routine Witness Test",
+      "file": "bids\\siemens_energy_mv.txt",
+      "line": 10
+     },
+     {
+      "id": "d",
+      "status": "excluded",
+      "quote": "Site erection, hi-pot testing and secondary relay injection excluded; supervision only.",
+      "file": "bids\\siemens_energy_mv.txt",
+      "line": 17
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+From: Pranav Shah <pranav.shah@cgpower-mv.example>
+To: elec.proc@sabarmatiinfra.example
+Date: 21 October 2026 17:55 IST
+Subject: Superseding Revision 2 - Response to Corrigendum 1 (RFQ-041)
+
+Dear Ketan,
+This email supersedes our confirmation email dated 14 October 2026 with respect to the two
+Incomer panels. Because Corrigendum 1 (17 October 2026) upgrades both Incomers to 1600 A
+with dual-coil tripping, our 10 panels (9 Outgoing + 1 Bus Coupler) remain firm at
+INR 6,85,000 per panel, delivery Day 86, and CPRI witness test remains extra at actuals.
+However, price for the two revised 1600 A Incomer panels is withdrawn and will be submitted
+after sub-vendor breaker quote is finalized (TBA).
+
+Regards,
+Pranav Shah

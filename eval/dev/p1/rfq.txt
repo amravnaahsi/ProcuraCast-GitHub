@@ -1,0 +1,40 @@
+REQUEST FOR QUOTATION (RFQ)
+RFQ Ref: STPL/MEP/2026-27/RFQ-014
+Date: 02 October 2026
+Buyer: Sahyadri Tech Park Pvt. Ltd., Plot 18, Hinjewadi Phase 2, Pune - 411057
+Project: Building C - Central HVAC Chiller Plant Expansion
+
+1. REQUIREMENT SUMMARY
+We invite sealed commercial and technical offers for the supply, delivery, and commissioning
+of 2 (Two) Nos. 500 TR Water-Cooled Centrifugal Chillers (VFD-driven, R-134a or R-1234ze,
+nominal compressor input <= 315 kW at AHRI full-load conditions, 415V/3Ph/50Hz).
+
+2. REQUIRED SUPPLY AND WORK ITEMS
+Your unit rate must be all-inclusive (ex-GST, which will be paid at actuals at 18%) and must
+cover the following required items. If any required item is excluded or left out of a bid,
+the stated buyer cost adder below will be added during commercial leveling:
+  (a) Vibration isolation spring mounts & concrete inertia pads: INR 1,45,000 per chiller
+  (b) Factory witness performance test (AHRI 550/590) for 2 buyer engineers: INR 3,20,000 lump sum
+  (c) First charge of refrigerant & POE oil + site vacuuming/commissioning: INR 4,80,000 per chiller
+  (d) Crane unloading, rigging & placement onto basement plantroom plinth: INR 2,10,000 lump sum
+
+3. DELIVERY SCHEDULE & DELAY PENALTY
+The delivery-gated site milestone is defined in the attached schedule.csv (activity with
+needs_delivery = true). Vendors must commit a firm promised arrival day (calendar days from
+PO date, Day 0). Historical vendor delivery logs (history.csv) are attached for archive
+reference only.
+
+4. EVALUATION BASIS (STRICT)
+Offers will be compared strictly on landed cost in INR:
+  landed cost = quantity x unit price + stated adders for each required item that a bid excludes + delay_cost_per_day x max(0, promised arrival day - target day).
+No forecasting: historical delivery slippage in history.csv will NOT be used to adjust a
+vendor's promised arrival day.
+Unconditional pricing only: conditional discounts, contingent rebates, or advance-linked
+price reductions will NOT be factored into landed cost.
+
+5. COMMERCIAL TERMS (FOR INFORMATION / CONTRACTING)
+- Earnest Money Deposit (EMD / Bid Bond): 2% of offer value
+- Defect Liability / Warranty: 18 months from dispatch or 12 months from commissioning
+- Offer Validity: 45 calendar days from submission
+- Payment Terms: 10% advance against ABG, 75% against dispatch docs, 15% post-commissioning
+- Retention: 5% held for 12 months (or PBG of 10%)

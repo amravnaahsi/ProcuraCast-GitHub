@@ -1,0 +1,282 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 51.77,
+  "tokens_in": 4184,
+  "tokens_out": 3274,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "rfq.txt",
+   "quantity": 6,
+   "unit": "Nos.",
+   "quantity_quote": "6 (Six) Nos. 16-Passenger",
+   "items": [
+    {
+     "id": "a",
+     "description": "Automatic Rescue Device (ARD) with Li-ion backup & Firefighter's Operation (IS 17900)",
+     "adder": 165000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(a) Automatic Rescue Device (ARD) with Li-ion backup & Firefighter's Operation (IS 17900): INR 1,65,000 per lift",
+     "line": 16
+    },
+    {
+     "id": "b",
+     "description": "Full hoistway scaffolding & galvanized steel shaft fascia plates (all 15 floors)",
+     "adder": 420000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(b) Full hoistway scaffolding & galvanized steel shaft fascia plates (all 15 floors): INR 4,20,000 per lift",
+     "line": 17
+    },
+    {
+     "id": "c",
+     "description": "Stainless-steel hairline (SS-304) architraves & landing door frames (15 floors)",
+     "adder": 210000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(c) Stainless-steel hairline (SS-304) architraves & landing door frames (15 floors): INR 2,10,000 per lift",
+     "line": 18
+    },
+    {
+     "id": "d",
+     "description": "Maharashtra PWD Lift Inspectorate statutory approval & NOC",
+     "adder": 150000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(d) Maharashtra PWD Lift Inspectorate statutory approval & NOC: INR 1,50,000 lump sum",
+     "line": 19
+    }
+   ],
+   "target_day": 120,
+   "delay_cost_per_day": 90000,
+   "delay_quote": "Lift equipment delivery & shaft erection,30,Shaft plumb verification & pit waterproofing,true,120,90000",
+   "delay_file": "schedule.csv",
+   "currency": "INR",
+   "fx": null,
+   "unit_rate_governs": null,
+   "words_prevail": null
+  },
+  "suppliers": [
+   {
+    "name": "KONE ELEVATOR INDIA PVT. LTD.",
+    "files": [
+     "bids\\kone_elevator_india.txt",
+     "amendments\\2026-10-15_kone_rev1.txt",
+     "amendments\\2026-10-22_kone_rev2.txt"
+    ],
+    "price_total": 22020000,
+    "price_currency": "INR",
+    "price_quote": "revising our per-lift price to INR 36,70,000 (INR 2,20,20,000 for 6 lifts).",
+    "price_file": "amendments\\2026-10-15_kone_rev1.txt",
+    "price_line": 11,
+    "price_basis": "INR 36,70,000 per lift x 6 lifts",
+    "unit_price": 3670000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 121,
+    "arrival_quote": "we improve our promised site arrival from Day 123 to Day 121.",
+    "arrival_file": "amendments\\2026-10-22_kone_rev2.txt",
+    "arrival_line": 11,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Confirming our revised price of INR 36,70,000 per lift (inclusive of Li-ion ARD, SS-304 architraves, and PWD NOC)",
+      "file": "amendments\\2026-10-22_kone_rev2.txt",
+      "line": 10
+     },
+     {
+      "id": "b",
+      "status": "ambiguous",
+      "quote": "material supply and erection of bamboo/tubular hoistway scaffolding remain subject to civil interface split finalized at kick-off.",
+      "file": "amendments\\2026-10-22_kone_rev2.txt",
+      "line": 16
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Confirming our revised price of INR 36,70,000 per lift (inclusive of Li-ion ARD, SS-304 architraves, and PWD NOC)",
+      "file": "amendments\\2026-10-22_kone_rev2.txt",
+      "line": 10
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "Confirming our revised price of INR 36,70,000 per lift (inclusive of Li-ion ARD, SS-304 architraves, and PWD NOC)",
+      "file": "amendments\\2026-10-22_kone_rev2.txt",
+      "line": 10
+     }
+    ],
+    "conditional_offers_ignored": [
+     "Additional 2% loyalty rebate if Worli Commercial signs a 3-year Platinum maintenance contract at handover."
+    ],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "MITSUBISHI ELEVATOR INDIA",
+    "files": [
+     "bids\\mitsubishi_elevator.txt"
+    ],
+    "price_total": 23520000,
+    "price_currency": "INR",
+    "price_quote": "Unit Rate per Lift (FOR Mumbai, ex-GST): INR 39,2O,000",
+    "price_file": "bids\\mitsubishi_elevator.txt",
+    "price_line": 7,
+    "price_basis": "INR 39,20,000 per lift x 6 lifts",
+    "unit_price": 3920000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 120,
+    "arrival_quote": "Promised Arrival Day: Day 120 from PO date.",
+    "arrival_file": "bids\\mitsubishi_elevator.txt",
+    "arrival_line": 8,
+    "items": [
+     {
+      "id": "a",
+      "status": "excluded",
+      "quote": "ARD with Li-ion backup excluded; lead-acid UPS ARD only.",
+      "file": "bids\\mitsubishi_elevator.txt",
+      "line": 14
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "Full hoistway scaffolding & galvanized shaft fascia plates (15 floors)",
+      "file": "bids\\mitsubishi_elevator.txt",
+      "line": 9
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "SS-304 hairline architraves",
+      "file": "bids\\mitsubishi_elevator.txt",
+      "line": 9
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "Maharashtra PWD Lift Inspectorate NOC.",
+      "file": "bids\\mitsubishi_elevator.txt",
+      "line": 10
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "OTIS ELEVATOR COMPANY (INDIA) LIMITED",
+    "files": [
+     "bids\\otis_elevator_india.txt"
+    ],
+    "price_total": 23100000,
+    "price_currency": "INR",
+    "price_quote": "Unit Rate per Lift (15 stops): INR 38.50 lakh per lift (Total for 6 lifts: INR 2,31,00,000)",
+    "price_file": "bids\\otis_elevator_india.txt",
+    "price_line": 13,
+    "price_basis": "INR 38.50 lakh per lift x 6 lifts = INR 2,31,00,000",
+    "unit_price": 3850000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 118,
+    "arrival_quote": "Promised arrival at Lower Parel site: Day 118 from PO issuance.",
+    "arrival_file": "bids\\otis_elevator_india.txt",
+    "arrival_line": 16,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "IS 17900 ARD with Li-ion backup",
+      "file": "bids\\otis_elevator_india.txt",
+      "line": 20
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "full hoistway scaffolding & galvanized steel shaft fascia plates for all 15 floors",
+      "file": "bids\\otis_elevator_india.txt",
+      "line": 20
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "SS-304 hairline architraves/landing frames.",
+      "file": "bids\\otis_elevator_india.txt",
+      "line": 21
+     },
+     {
+      "id": "d",
+      "status": "excluded",
+      "quote": "Maharashtra PWD Lift Inspector filing fees and statutory NOC liaison are to be borne by the building owner.",
+      "file": "bids\\otis_elevator_india.txt",
+      "line": 22
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Schindler India",
+    "files": [
+     "bids\\schindler_india.txt"
+    ],
+    "price_total": 22320000,
+    "price_currency": "INR",
+    "price_quote": "Unit price: INR 37.20 lakh per lift (Total INR 2,23,20,000 for 6 lifts, ex-GST).",
+    "price_file": "bids\\schindler_india.txt",
+    "price_line": 11,
+    "price_basis": "INR 37.20 lakh per lift x 6 lifts = INR 2,23,20,000",
+    "unit_price": 3720000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 122,
+    "arrival_quote": "Promised site arrival: Day 122 from PO.",
+    "arrival_file": "bids\\schindler_india.txt",
+    "arrival_line": 12,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Li-ion ARD (IS 17900)",
+      "file": "bids\\schindler_india.txt",
+      "line": 13
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "full hoistway scaffolding with galvanized shaft fascia plates across all 15 floors.",
+      "file": "bids\\schindler_india.txt",
+      "line": 13
+     },
+     {
+      "id": "c",
+      "status": "excluded",
+      "quote": "SS-304 architraves and jambs are billed separately (painted MS frames only in base offer)",
+      "file": "bids\\schindler_india.txt",
+      "line": 17
+     },
+     {
+      "id": "d",
+      "status": "excluded",
+      "quote": "PWD NOC liaison excluded.",
+      "file": "bids\\schindler_india.txt",
+      "line": 18
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

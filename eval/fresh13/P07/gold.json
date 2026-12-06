@@ -1,0 +1,18 @@
+{
+ "winner": null,
+ "status": "clarify",
+ "landed": {
+  "Garnet Vale": null,
+  "Birch Sound": 279000
+ },
+ "landed_range": {
+  "Garnet Vale": [
+   271000,
+   287000
+  ]
+ },
+ "decisive": {
+  "supplier": "Garnet Vale",
+  "item": "rigging"
+ }
+}

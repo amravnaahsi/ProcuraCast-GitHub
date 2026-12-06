@@ -1,0 +1,17 @@
+SIEMENS LIMITED - MEDIUM VOLTAGE SYSTEMS
+Quote: SIEM/GJ/2026/8823 | Date: 09 October 2026 | Ref: SIIL/GIDC/EL/2026/041
+
+BOARD-LEVEL COMMERCIAL SCHEDULE (FOR SANAND SITE, EX-GST)
+| Item | Description                                         | Qty     | Rate (INR)  | Amount (INR) |
+| ---- | --------------------------------------------------- | ------- | ----------- | ------------ |
+| 1    | 11 kV 1250A 26.3kA 12-Panel VCB Board (NXAIR)*      | 1 Board | 86.40 lakh  | 86,40,000    |
+| 2    | SIPROTEC 5 IEC 61850 Numerical Relays (12 Nos.)     | 1 Lot   | Included    | Included     |
+| 3    | AFLR 26.3 kA Internal Arc Containment + Exhaust Duct| 1 Lot   | Included    | Included     |
+| 4    | CPRI Routine Witness Test                           | 1 Lot   | Included    | Included     |
+
+Note: 1 Board = 12 panels (effective INR 7,20,000 per panel).
+Promised Site Arrival: Day 88 from PO.
+Terms: EMD 2% | PBG 10% | Warranty 18 mos | Validity 60 days | GST 18% extra.
+
+Footnotes:
+* Site erection, hi-pot testing and secondary relay injection excluded; supervision only.

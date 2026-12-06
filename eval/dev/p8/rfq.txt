@@ -1,0 +1,29 @@
+REQUEST FOR QUOTATION (RFQ)
+RFQ Ref: WCR/MUM/VT/2026/095
+Date: 04 October 2026
+Buyer: Worli Commercial Realty Pvt. Ltd., Senapati Bapat Marg, Lower Parel, Mumbai - 400013
+Project: One Worli Crest - Core A Passenger Elevator Bank
+
+1. REQUIREMENT SUMMARY
+Design, supply, installation, testing, and commissioning of 6 (Six) Nos. 16-Passenger
+(1,088 kg), 1.75 m/s Machine-Room-Less (MRL) Gearless Passenger Lifts serving G+14
+(15 stops / 15 openings; pit depth 1,600 mm / 63 inches).
+
+2. REQUIRED SUPPLY AND WORK ITEMS & COST ADDERS
+All quoted prices must be ex-GST (18% at actuals) and include the following required items.
+If a bid excludes any required item, the stated buyer adder below will be applied during
+bid leveling:
+  (a) Automatic Rescue Device (ARD) with Li-ion backup & Firefighter's Operation (IS 17900): INR 1,65,000 per lift
+  (b) Full hoistway scaffolding & galvanized steel shaft fascia plates (all 15 floors): INR 4,20,000 per lift
+  (c) Stainless-steel hairline (SS-304) architraves & landing door frames (15 floors): INR 2,10,000 per lift
+  (d) Maharashtra PWD Lift Inspectorate statutory approval & NOC: INR 1,50,000 lump sum
+
+3. SCHEDULE & EVALUATION BASIS
+Target arrival day and daily delay cost are governed by the delivery-gated line in schedule.csv.
+Evaluation formula (strict):
+  landed cost = quantity x unit price + stated adders for each required item that a bid excludes + delay_cost_per_day x max(0, promised arrival day - target day).
+No forecasting: historical delivery data in history.csv must NOT be used to forecast arrival.
+Unconditional pricing only: AMC-linked loyalty rebates are NOT factored into landed cost.
+
+4. COMMERCIAL NOTES
+- EMD: 2% | PBG: 10% | Warranty: 12 months free maintenance | Offer Validity: 60 days

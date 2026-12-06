@@ -1,0 +1,15 @@
+# Blind set 2, first run — packets written and hashed before this run
+2026-12-04T20:13:20+05:30
+XX b5   expected=Coolex Engineers             got=award   Hydrotherm Process Equipment F bids 1/3 q=0 conf=0.8 
+      Arctic Cooling Towers        -> Arctic Cooling Towers PVT LTD      expected 5780000 got None
+      Hydrotherm Process Equipment -> Hydrotherm Process Equipment Fze   expected 6008000 got 654500
+XX b6   expected=Raman Electricals            got=review  Volta Switchboards PVT. LTD    bids 2/4 q=0 conf=0.4 
+      Volta Switchboards           -> Volta Switchboards PVT. LTD        expected 10360000 got 760098
+      Kerala Electro Panels        -> Kerala Electro Panels              expected 10040000 got 10140000
+XX b7   expected=Ganga Pumps & Valves         got=clarify None                           bids 1/3 q=4 conf=0.8 
+      Ganga Pumps & Valves         -> Ganga Pumps & Valves PVT LTD       expected 4100000 got 4150000
+      Yamuna Hydraulics            -> Yamunahydraulics                   expected 4120000 got 5150000
+OK b8   expected=clarify                      got=clarify None                           bids 2/3 q=1 conf=0.8  decisive=yes
+      Polar Industrial             -> Polarindustrial                    expected None got 7800000
+
+Decisions 1/4 | landed costs 6/13

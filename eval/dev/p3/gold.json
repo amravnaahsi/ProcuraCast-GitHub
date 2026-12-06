@@ -1,0 +1,11 @@
+{
+ "winner": "schneider_apc_critical",
+ "status": "award",
+ "landed": {
+  "vertiv_energy_india": 19050000,
+  "schneider_apc_critical": 18400000,
+  "eaton_power_quality": 19390000,
+  "delta_power_solutions": 19810000
+ },
+ "reason": null
+}

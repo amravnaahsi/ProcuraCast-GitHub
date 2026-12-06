@@ -1,0 +1,228 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 40.51,
+  "tokens_in": 1922,
+  "tokens_out": 2289,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "rfq.txt",
+   "quantity": 3,
+   "unit": "Nos.",
+   "quantity_quote": "3 (Three) Nos. induced-draft counterflow FRP cooling towers",
+   "items": [
+    {
+     "id": "A",
+     "description": "Motor vibration switch with trip contact",
+     "adder": 18000,
+     "count": 3,
+     "basis": "per_unit",
+     "quote": "(A) Motor vibration switch with trip contact - Rs. 18,000 per tower",
+     "line": 7
+    },
+    {
+     "id": "B",
+     "description": "Structural erection of tower at site",
+     "adder": 150000,
+     "count": 3,
+     "basis": "per_unit",
+     "quote": "(B) Structural erection of tower at site - Rs. 1,50,000 per tower",
+     "line": 8
+    },
+    {
+     "id": "C",
+     "description": "SS-304 fasteners and hardware throughout",
+     "adder": 40000,
+     "count": 3,
+     "basis": "per_unit",
+     "quote": "(C) SS-304 fasteners and hardware throughout - Rs. 40,000 per tower",
+     "line": 9
+    },
+    {
+     "id": "D",
+     "description": "Thermal performance test as per CTI ATC-105",
+     "adder": 200000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(D) Thermal performance test as per CTI ATC-105 - Rs. 2,00,000 lump sum",
+     "line": 10
+    }
+   ],
+   "target_day": 45,
+   "delay_cost_per_day": 20000,
+   "delay_quote": "Delivery beyond Day 45 from PO will be loaded at Rs 20,000 per day for comparison.",
+   "delay_file": "rfq.txt",
+   "currency": "INR",
+   "fx": {
+    "USD": 84.0
+   },
+   "unit_rate_governs": null,
+   "words_prevail": null
+  },
+  "suppliers": [
+   {
+    "name": "Arctic Cooling Towers Pvt Ltd",
+    "files": [
+     "arctic_quote.txt"
+    ],
+    "price_total": 5580000,
+    "price_currency": "INR",
+    "price_quote": "We offer 3 nos. AC-800 FRP counterflow cooling towers at \u20b918.60 L per tower, ex-GST, delivered Baddi.",
+    "price_file": "arctic_quote.txt",
+    "price_line": 5,
+    "price_basis": "18,60,000 per tower x 3 towers",
+    "unit_price": 1860000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 42,
+    "arrival_quote": "Delivery: 4 to 6 weeks from PO.",
+    "arrival_file": "arctic_quote.txt",
+    "arrival_line": 8,
+    "items": [
+     {
+      "id": "A",
+      "status": "included",
+      "quote": "Scope: tower with motor vibration switch, complete SS-304 hardware, and structural erection at your site by our team.",
+      "file": "arctic_quote.txt",
+      "line": 6
+     },
+     {
+      "id": "B",
+      "status": "included",
+      "quote": "Scope: tower with motor vibration switch, complete SS-304 hardware, and structural erection at your site by our team.",
+      "file": "arctic_quote.txt",
+      "line": 6
+     },
+     {
+      "id": "C",
+      "status": "included",
+      "quote": "Scope: tower with motor vibration switch, complete SS-304 hardware, and structural erection at your site by our team.",
+      "file": "arctic_quote.txt",
+      "line": 6
+     },
+     {
+      "id": "D",
+      "status": "excluded",
+      "quote": "Performance testing per CTI ATC-105 can be arranged at extra cost.",
+      "file": "arctic_quote.txt",
+      "line": 7
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Coolex Engineers",
+    "files": [
+     "coolex_offer.txt",
+     "coolex_reply.txt"
+    ],
+    "price_total": 5385000,
+    "price_currency": "INR",
+    "price_quote": "Rate: Rs. 17,95,000/- per tower, ex-GST, FOR Baddi.",
+    "price_file": "coolex_offer.txt",
+    "price_line": 7,
+    "price_basis": "17,95,000 per tower x 3 towers",
+    "unit_price": 1795000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 40,
+    "arrival_quote": "Delivery: Day 40 from PO.",
+    "arrival_file": "coolex_offer.txt",
+    "arrival_line": 10,
+    "items": [
+     {
+      "id": "A",
+      "status": "excluded",
+      "quote": "Vibration switch and SS-304 hardware are not included (MS galvanised hardware supplied).",
+      "file": "coolex_offer.txt",
+      "line": 9
+     },
+     {
+      "id": "B",
+      "status": "included",
+      "quote": "Our price includes structural erection at site.",
+      "file": "coolex_offer.txt",
+      "line": 8
+     },
+     {
+      "id": "C",
+      "status": "excluded",
+      "quote": "Vibration switch and SS-304 hardware are not included (MS galvanised hardware supplied).",
+      "file": "coolex_offer.txt",
+      "line": 9
+     },
+     {
+      "id": "D",
+      "status": "included",
+      "quote": "Yes, the CTI ATC-105 thermal performance test is included in our price.",
+      "file": "coolex_reply.txt",
+      "line": 7
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Hydrotherm Process Equipment FZE",
+    "files": [
+     "hydrotherm.txt"
+    ],
+    "price_total": 64500,
+    "price_currency": "USD",
+    "price_quote": "Price: USD 21,500 per tower, CIF Nhava Sheva, for 3 towers (USD 64,500 total).",
+    "price_file": "hydrotherm.txt",
+    "price_line": 5,
+    "price_basis": "USD 21,500 per tower x 3 towers",
+    "unit_price": 21500,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 52,
+    "arrival_quote": "Arrival at site: Day 52 from PO.",
+    "arrival_file": "hydrotherm.txt",
+    "arrival_line": 8,
+    "items": [
+     {
+      "id": "A",
+      "status": "included",
+      "quote": "Included: motor vibration switch, SS-304 fasteners and hardware, thermal performance test to CTI ATC-105.",
+      "file": "hydrotherm.txt",
+      "line": 6
+     },
+     {
+      "id": "B",
+      "status": "excluded",
+      "quote": "Erection supervision only; erection labour and cranes by the buyer.",
+      "file": "hydrotherm.txt",
+      "line": 7
+     },
+     {
+      "id": "C",
+      "status": "included",
+      "quote": "Included: motor vibration switch, SS-304 fasteners and hardware, thermal performance test to CTI ATC-105.",
+      "file": "hydrotherm.txt",
+      "line": 6
+     },
+     {
+      "id": "D",
+      "status": "included",
+      "quote": "Included: motor vibration switch, SS-304 fasteners and hardware, thermal performance test to CTI ATC-105.",
+      "file": "hydrotherm.txt",
+      "line": 6
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

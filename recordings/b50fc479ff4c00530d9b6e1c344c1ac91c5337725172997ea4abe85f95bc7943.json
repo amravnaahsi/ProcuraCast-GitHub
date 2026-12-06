@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 15.3,
+  "tokens_in": 983,
+  "tokens_out": 871,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "item_03.txt",
+   "quantity": 5,
+   "unit": "access ladders",
+   "quantity_quote": "Quantity: 5 access ladders.",
+   "items": [
+    {
+     "id": "unloading",
+     "description": "unloading",
+     "adder": 7500,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "If excluded, add INR 7,500 once per complete order; if expressly included add zero.",
+     "line": 4
+    }
+   ],
+   "target_day": 18,
+   "delay_cost_per_day": 600,
+   "delay_quote": "Required site arrival: Day 18. Charge INR 600 per calendar day after Day 18.",
+   "delay_file": "item_03.txt",
+   "currency": "INR",
+   "fx": null,
+   "unit_rate_governs": null,
+   "words_prevail": null
+  },
+  "suppliers": [
+   {
+    "name": "SABLE INLET",
+    "files": [
+     "item_01.txt"
+    ],
+    "price_total": 64000,
+    "price_currency": "INR",
+    "price_quote": "Total price INR 64,000.",
+    "price_file": "item_01.txt",
+    "price_line": 3,
+    "price_basis": "stated lot price",
+    "unit_price": null,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 18,
+    "arrival_quote": "Site arrival Day 18.",
+    "arrival_file": "item_01.txt",
+    "arrival_line": 3,
+    "items": [
+     {
+      "id": "unloading",
+      "status": "included",
+      "quote": "Unloading included.",
+      "file": "item_01.txt",
+      "line": 3
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "OCHRE TOR",
+    "files": [
+     "item_02.txt"
+    ],
+    "price_total": 76500,
+    "price_currency": "INR",
+    "price_quote": "Total price INR 76,500.",
+    "price_file": "item_02.txt",
+    "price_line": 3,
+    "price_basis": "stated lot price",
+    "unit_price": null,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 18,
+    "arrival_quote": "Site arrival Day 18.",
+    "arrival_file": "item_02.txt",
+    "arrival_line": 3,
+    "items": [
+     {
+      "id": "unloading",
+      "status": "ambiguous",
+      "quote": "Unloading responsibility remains subject to site coordination.",
+      "file": "item_02.txt",
+      "line": 3
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

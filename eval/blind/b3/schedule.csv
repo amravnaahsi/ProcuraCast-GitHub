@@ -1,0 +1,4 @@
+activity,days,predecessors,needs_delivery,target_day,delay_cost_per_day
+RMU plinth casting,20,,false,,
+RMU installation,10,RMU plinth casting,true,50,20000
+Energisation,5,RMU installation,false,,

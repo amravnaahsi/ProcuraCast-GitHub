@@ -1,0 +1,22 @@
+From: Deepika Sharma <deepika.sharma@sterlingwilson-dg.example>
+To: mep.procurement@aravalliplaza.example
+Date: 09 October 2026 17:10 IST
+Subject: Quote for 2 x 1000 kVA CPCB IV+ DG Sets - Tower 4, Gurugram
+
+Hi Amit,
+
+Please find our commercial quote for the 2 x 1000 kVA CPCB IV+ DG sets (Perkins/MTU series):
+
+- Rate per DG set: INR 101.50 lakh (INR 2,03,00,000 for 2 sets, FOR Gurugram, ex-GST).
+- Promised arrival: Day 69 from PO.
+- EMD 2%, Warranty 24 mos, Validity 60 days, PBG 10%.
+
+We can shave off INR 2,00,000 lump sum if Aravalli waives the 10% Performance Bank Guarantee.
+
+Please note: AMF/synchronising panel is quoted separately on request and is not included in
+the above per-DG figure; acoustic canopy, 18m insulated 12-inch exhaust stack, and CEIG/HSPCB
+liaison with 1,200 L trial HSD are included.
+
+Best regards,
+Deepika Sharma
+Key Account Lead - NCR

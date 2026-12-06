@@ -1,0 +1,13 @@
+[SCANNED QUOTATION - OCR TRANSCRIPT - DELTA POWER SOLUTIONS INDIA]
+Ref: DPSI/HYD/2026/4O72                         Date: 11 Oct 2026
+To: Telangana CloudCore Data Centres Pvt. Ltd.
+
+OFFER FOR 4 NOS. 4OO kVA MODULAR UPS WITH 15-MIN LI-ION BATTERY BANK
+
+Unit Rate (FOR Hyderabad, ex-GST): INR 44,8O,OOO per UPS
+Promised Delivery to Site: Day 84 from Purchase Order.
+Inclusions: Seismic battery racks, BMS Modbus/SNMP interface, DC power cables.
+Commercials: Bid bond 2% | Warranty 24 mos | Validity 45 days | PBG 10%.
+
+Exclusions / Notes:
+External MBS (800A) and site load bank for IST are outside our commercial offer.

@@ -1,0 +1,6 @@
+activity,days,predecessors,needs_delivery,target_day,delay_cost_per_day
+Underground static fire water tank,30,,false,,
+Pump room civil & ventilation,25,Underground static fire water tank,false,,
+Fire pump skid grouting & alignment,12,Pump room civil & ventilation,true,70,45000
+Ring main tie-in & hydrotest,15,Fire pump skid grouting & alignment,false,,
+Fire NOC inspection & mock drill,10,Ring main tie-in & hydrotest,false,,

@@ -1,0 +1,14 @@
+HYDROTECH ENGINEERS
+Datasheet HT-DS-77 | Pump HT 100-250
+
+| Parameter            | Offered                     |
+|----------------------|-----------------------------|
+| Rated flow           | 118 m3/h                    |
+| Head                 | 48 m                        |
+| Motor rating         | 37 kW TEFC IE3              |
+| Efficiency           | 80 %                        |
+| Casing               | Ductile iron EN-GJS-400     |
+| Sealing              | Gland packing               |
+| Speed                | 1480 rpm                    |
+| Works test           | ISO 9906 Grade 3B           |
+| Sound pressure level | 82 dBA @ 1 m                |

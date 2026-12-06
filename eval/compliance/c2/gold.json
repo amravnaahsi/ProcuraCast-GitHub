@@ -1,0 +1,5 @@
+{"requirements": {"rating": "kva", "ratio": "voltage", "impedance": "impedance", "nll": "no-load", "ll": "load loss", "vector": "vector", "winding": "winding", "oil": "oil", "tap": "tap", "standard": "1180"},
+ "suppliers": {
+  "Bharat Transformers": {"rating": "complies", "ratio": "complies", "impedance": "complies", "nll": "complies", "ll": "deviates", "vector": "complies", "winding": "deviates", "oil": "complies", "tap": "deviates", "standard": "complies"},
+  "Suraj Power Equipment": {"rating": "complies", "ratio": "missing", "impedance": "deviates", "nll": "complies", "ll": "complies", "vector": "complies", "winding": "complies", "oil": "complies", "tap": "complies", "standard": "complies"}},
+ "notes": "Impedance window 5.625-6.875 %. 2.4 kW = 2,400 W. 18.5 kW exceeds 18,000 W. 433 V = 0.433 kV."}

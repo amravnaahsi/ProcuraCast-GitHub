@@ -1,0 +1,5 @@
+{"requirements": {"current": "rated current", "icu": "breaking", "poles": "pole", "release": "release", "ip": "ip", "standard": "60947", "make": "make", "operation": "motor", "aux": "auxiliary"},
+ "suppliers": {
+  "Pioneer Switchgear": {"current": "complies", "icu": "complies", "poles": "complies", "release": "complies", "ip": "deviates", "standard": "complies", "make": "unverifiable", "operation": "complies", "aux": "complies"},
+  "Quantum Electric": {"current": "deviates", "icu": "complies", "poles": "deviates", "release": "deviates", "ip": "complies", "standard": "complies", "make": "complies", "operation": "deviates", "aux": "missing"}},
+ "notes": "An 'approved equal' needs the engineer's approval, so the tool must not decide it: unverifiable. LSI lacks the G (earth fault) function."}

@@ -1,0 +1,15 @@
+{
+ "winner": "Palani Engineering Works",
+ "status": "award",
+ "landed": {
+  "Kaveri Fluid Systems": 1140000,
+  "Nilgiri Pumps": 1290000,
+  "Palani Engineering Works": 1275000
+ },
+ "eligible": {
+  "Kaveri Fluid Systems": false,
+  "Nilgiri Pumps": true,
+  "Palani Engineering Works": true
+ },
+ "notes": "Kaveri is cheapest but its 118 m3/h and 37 kW motor fail the spec: excluded. Palani 12,75,000 beats Nilgiri 12,30,000 + 60,000 = 12,90,000."
+}

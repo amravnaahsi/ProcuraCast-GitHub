@@ -1,0 +1,27 @@
+From: Pranav Shah <pranav.shah@cgpower-mv.example>
+To: elec.proc@sabarmatiinfra.example
+Date: 10 October 2026 15:40 IST
+Subject: Commercial Offer - 12 Panel 11 kV VCB Switchgear (SIIL/GIDC/EL/2026/041)
+
+Dear Ketan,
+
+Sharing our panel-wise pricing for the 12-panel 11 kV, 1250 A VCB switchgear board for
+Sanand GIDC (FOR site, ex-GST):
+
+- Outgoing Feeder Panels (9 Nos.) & Bus Coupler Panel (1 No.): INR 6,85,000 per panel
+  (10 panels = INR 68,50,000)
+- Incomer Panels 1250 A (2 Nos.): INR 7,60,000 per panel (2 panels = INR 15,20,000)
+- Combined 12-panel total: INR 83,70,000.
+
+Promised site arrival: Day 86 from PO.
+Included: IEC 61850 numerical relays, AFLR internal arc exhaust plenum ducting, and full
+site erection, busbar torqueing, hi-pot & relay injection testing.
+
+Commercial terms: EMD 2%, PBG 10%, Warranty 18 months, Validity 60 days.
+Cash discount option: 2% cash discount if LC is opened at sight without retention.
+
+Please note: CPRI routine witness test charges are extra at actuals.
+
+Regards,
+Pranav Shah
+Territory Sales Manager - West

@@ -1,0 +1,12 @@
+SURAJ POWER EQUIPMENT
+Guaranteed technical particulars, offer SPE/2026/118
+
+1. Rating: 2000 kVA ONAN
+2. Impedance: 7.2 %
+3. No-load loss: 2,300 W
+4. Load loss at 75 deg C: 17,800 W
+5. Vector group Dyn11
+6. Windings: electrolytic copper
+7. Oil temperature rise: 50 deg C
+8. On-load tap changer, +/-10 % in 1.25 % steps
+9. Conforming to IS 1180 (Part 1)

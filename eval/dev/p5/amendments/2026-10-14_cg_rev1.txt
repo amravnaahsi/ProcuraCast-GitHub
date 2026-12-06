@@ -1,0 +1,13 @@
+From: Pranav Shah <pranav.shah@cgpower-mv.example>
+To: elec.proc@sabarmatiinfra.example
+Date: 14 October 2026 10:15 IST
+Subject: Technical Confirmation - 12 Panel 11 kV VCB Offer (RFQ-041)
+
+Dear Ketan,
+Further to our offer email dated 10 October 2026, we confirm that all 12 panels carry
+IEC 61850 Edition 2 numerical relays at no additional charge over the quoted rates
+(INR 6,85,000 for outgoing/bus-coupler and INR 7,60,000 for 1250 A incomers). Delivery
+remains Day 86 and CPRI witness test remains extra at actuals.
+
+Regards,
+Pranav Shah

@@ -1,0 +1,104 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 14.4,
+  "tokens_in": 1072,
+  "tokens_out": 887,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "item_02.txt",
+   "quantity": 2,
+   "unit": "oil separators",
+   "quantity_quote": "Quantity: 2 oil separators.",
+   "items": [
+    {
+     "id": "a",
+     "description": "commissioning",
+     "adder": 8200,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "Required scope: commissioning. If excluded, add INR 8,200 once per complete order; if expressly included add zero.",
+     "line": 4
+    }
+   ],
+   "target_day": 36,
+   "delay_cost_per_day": 1700,
+   "delay_quote": "Required site arrival: Day 36. Charge INR 1,700 per calendar day after Day 36.",
+   "delay_file": "item_02.txt",
+   "currency": "INR",
+   "fx": {},
+   "unit_rate_governs": null,
+   "words_prevail": null
+  },
+  "suppliers": [
+   {
+    "name": "Mallow Crest",
+    "files": [
+     "item_04.txt",
+     "item_01.txt"
+    ],
+    "price_total": 232000,
+    "price_currency": "INR",
+    "price_quote": "Total price INR 2,32,000.",
+    "price_file": "item_04.txt",
+    "price_line": 3,
+    "price_basis": "stated lot price",
+    "unit_price": null,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 42,
+    "arrival_quote": "The revised site arrival is Day 42.",
+    "arrival_file": "item_01.txt",
+    "arrival_line": 3,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Commissioning included.",
+      "file": "item_04.txt",
+      "line": 3
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Russet Haven",
+    "files": [
+     "item_03.txt"
+    ],
+    "price_total": 239500,
+    "price_currency": "INR",
+    "price_quote": "Total price INR 2,39,500.",
+    "price_file": "item_03.txt",
+    "price_line": 3,
+    "price_basis": "stated lot price",
+    "unit_price": null,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 36,
+    "arrival_quote": "Arrival Day 36.",
+    "arrival_file": "item_03.txt",
+    "arrival_line": 3,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Commissioning included.",
+      "file": "item_03.txt",
+      "line": 3
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

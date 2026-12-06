@@ -1,0 +1,12 @@
+TAPTI COLD CHAIN PVT LTD
+Request for Quotation TCC/REF/2026/12    Date 07 October 2026
+
+Requirement: 2 (Two) Nos. ammonia screw compressor packages, 450 kW refrigeration each, for the Surat cold store.
+
+Required items and leveling adders (applied where a bid does not include the item):
+(a) Oil separator and oil cooler: INR 3,00,000 per package
+(b) PLC control panel with remote monitoring: INR 2,50,000 per package
+(c) First charge of compressor oil: INR 40,000 per package
+(d) Site commissioning: INR 1,00,000 lump sum
+
+Evaluation: landed cost = quantity x unit price + adders for excluded items + delay_cost_per_day x max(0, promised arrival day - target day) using the delivery-gated line of schedule.csv. Conditional discounts are not considered.

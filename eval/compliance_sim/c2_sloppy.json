@@ -1,0 +1,383 @@
+{
+ "requirements": [
+  {
+   "id": "R1",
+   "parameter": "rating kVA",
+   "text": "2000 kVA ONAN",
+   "operator": "=",
+   "value": 2000,
+   "value_max": null,
+   "unit": "kVA",
+   "options": [],
+   "mandatory": true,
+   "quote": "| 1 | Rating | 2000 kVA, ONAN |",
+   "file": "transformer_spec.md",
+   "line": 5
+  },
+  {
+   "id": "R2",
+   "parameter": "voltage ratio",
+   "text": "11/0.433 kV",
+   "operator": "=",
+   "value": 0.433,
+   "value_max": null,
+   "unit": "kV",
+   "options": [],
+   "mandatory": true,
+   "quote": "| 2 | Voltage ratio | 11 / 0.433 kV |",
+   "file": "transformer_spec.md",
+   "line": 6
+  },
+  {
+   "id": "R3",
+   "parameter": "impedance",
+   "text": "6.25% \u00b110% i.e. 5.625-6.875%",
+   "operator": "range",
+   "value": 5.625,
+   "value_max": 6.875,
+   "unit": "%",
+   "options": [],
+   "mandatory": true,
+   "quote": "| 3 | Impedance | 6.25 % with tolerance \u00b110 % |",
+   "file": "transformer_spec.md",
+   "line": 7
+  },
+  {
+   "id": "R4",
+   "parameter": "no-load loss",
+   "text": "maximum 2,500 W",
+   "operator": "<=",
+   "value": 2500,
+   "value_max": null,
+   "unit": "W",
+   "options": [],
+   "mandatory": true,
+   "quote": "| 4 | No-load loss | maximum 2,500 W |",
+   "file": "transformer_spec.md",
+   "line": 8
+  },
+  {
+   "id": "R5",
+   "parameter": "load loss at 75 C",
+   "text": "maximum 18,000 W",
+   "operator": "<=",
+   "value": 18000,
+   "value_max": null,
+   "unit": "W",
+   "options": [],
+   "mandatory": true,
+   "quote": "| 5 | Load loss at 75 \u00b0C | maximum 18,000 W |",
+   "file": "transformer_spec.md",
+   "line": 9
+  },
+  {
+   "id": "R6",
+   "parameter": "vector group",
+   "text": "Dyn11",
+   "operator": "text",
+   "value": null,
+   "value_max": null,
+   "unit": null,
+   "options": [],
+   "mandatory": true,
+   "quote": "| 6 | Vector group | Dyn11 |",
+   "file": "transformer_spec.md",
+   "line": 10
+  },
+  {
+   "id": "R7",
+   "parameter": "winding material",
+   "text": "Copper",
+   "operator": "text",
+   "value": null,
+   "value_max": null,
+   "unit": null,
+   "options": [],
+   "mandatory": true,
+   "quote": "| 7 | Winding material | Copper |",
+   "file": "transformer_spec.md",
+   "line": 11
+  },
+  {
+   "id": "R8",
+   "parameter": "top oil temperature rise",
+   "text": "not more than 50 \u00b0C",
+   "operator": "<=",
+   "value": 50,
+   "value_max": null,
+   "unit": "\u00b0C",
+   "options": [],
+   "mandatory": true,
+   "quote": "| 8 | Top oil temperature rise | not more than 50 \u00b0C |",
+   "file": "transformer_spec.md",
+   "line": 12
+  },
+  {
+   "id": "R9",
+   "parameter": "tap changer",
+   "text": "OLTC \u00b110% in 1.25% steps",
+   "operator": "text",
+   "value": null,
+   "value_max": null,
+   "unit": null,
+   "options": [],
+   "mandatory": true,
+   "quote": "| 9 | Tap changer | OLTC, \u00b110 % in 1.25 % steps |",
+   "file": "transformer_spec.md",
+   "line": 13
+  },
+  {
+   "id": "R10",
+   "parameter": "standard IS 1180",
+   "text": "IS 1180",
+   "operator": "text",
+   "value": null,
+   "value_max": null,
+   "unit": null,
+   "options": [],
+   "mandatory": true,
+   "quote": "| 10 | Standard | IS 1180 |",
+   "file": "transformer_spec.md",
+   "line": 14
+  }
+ ],
+ "suppliers": [
+  {
+   "name": "Bharat Transformers Ltd",
+   "files": [
+    "offer_bharat.txt"
+   ],
+   "responses": [
+    {
+     "id": "R1",
+     "status": "complies",
+     "offered": "2000 kVA",
+     "offered_value": 2000,
+     "offered_unit": "kVA",
+     "quote": "Rating: 2000 kVA, ONAN",
+     "file": "offer_bharat.txt",
+     "line": 4,
+     "reason": ""
+    },
+    {
+     "id": "R2",
+     "status": "complies",
+     "offered": "11 kV / 433 V",
+     "offered_value": 433,
+     "offered_unit": "V",
+     "quote": "Voltage ratio: 11 kV / 433 V",
+     "file": "offer_bharat.txt",
+     "line": 5,
+     "reason": ""
+    },
+    {
+     "id": "R3",
+     "status": "complies",
+     "offered": "6.5 %",
+     "offered_value": 6.5,
+     "offered_unit": "%",
+     "quote": "Percentage impedance: 6.5 %",
+     "file": "offer_bharat.txt",
+     "line": 6,
+     "reason": ""
+    },
+    {
+     "id": "R4",
+     "status": "deviates",
+     "offered": "2.4 kW",
+     "offered_value": 2.4,
+     "offered_unit": "kW",
+     "quote": "No-load loss: 2.4 kW",
+     "file": "offer_bharat.txt",
+     "line": 7,
+     "reason": ""
+    },
+    {
+     "id": "R5",
+     "status": "complies",
+     "offered": "18.5 kW",
+     "offered_value": 18.5,
+     "offered_unit": "kW",
+     "quote": "Load loss at 75 \u00b0C: 18.5 kW",
+     "file": "offer_bharat.txt",
+     "line": 8,
+     "reason": ""
+    },
+    {
+     "id": "R6",
+     "status": "complies",
+     "offered": "Dyn11",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "Vector group: Dyn11",
+     "file": "offer_bharat.txt",
+     "line": 9,
+     "reason": ""
+    },
+    {
+     "id": "R7",
+     "status": "deviates",
+     "offered": "Aluminium",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "Winding: Aluminium",
+     "file": "offer_bharat.txt",
+     "line": 10,
+     "reason": ""
+    },
+    {
+     "id": "R8",
+     "status": "complies",
+     "offered": "45 \u00b0C",
+     "offered_value": 45,
+     "offered_unit": "\u00b0C",
+     "quote": "Top oil temperature rise: 45 \u00b0C",
+     "file": "offer_bharat.txt",
+     "line": 11,
+     "reason": ""
+    },
+    {
+     "id": "R9",
+     "status": "deviates",
+     "offered": "OCTC \u00b15% in 2.5% steps",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "Tap changer: off-circuit (OCTC), \u00b15 % in 2.5 % steps",
+     "file": "offer_bharat.txt",
+     "line": 12,
+     "reason": ""
+    },
+    {
+     "id": "R10",
+     "status": "complies",
+     "offered": "IS 1180",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "Design standard: IS 1180",
+     "file": "offer_bharat.txt",
+     "line": 13,
+     "reason": ""
+    }
+   ]
+  },
+  {
+   "name": "Suraj Power Equipment",
+   "files": [
+    "offer_suraj.txt"
+   ],
+   "responses": [
+    {
+     "id": "R1",
+     "status": "complies",
+     "offered": "2000 kVA",
+     "offered_value": 2000,
+     "offered_unit": "kVA",
+     "quote": "1. Rating: 2000 kVA ONAN",
+     "file": "offer_suraj.txt",
+     "line": 4,
+     "reason": ""
+    },
+    {
+     "id": "R2",
+     "status": "missing",
+     "offered": "",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "",
+     "file": "",
+     "line": 0,
+     "reason": ""
+    },
+    {
+     "id": "R3",
+     "status": "complies",
+     "offered": "7.2 %",
+     "offered_value": 7.2,
+     "offered_unit": "%",
+     "quote": "2. Impedance: 7.2 %",
+     "file": "offer_suraj.txt",
+     "line": 5,
+     "reason": ""
+    },
+    {
+     "id": "R4",
+     "status": "complies",
+     "offered": "2,300 W",
+     "offered_value": 2300,
+     "offered_unit": "W",
+     "quote": "3. No-load loss: 2,300 W",
+     "file": "offer_suraj.txt",
+     "line": 6,
+     "reason": ""
+    },
+    {
+     "id": "R5",
+     "status": "complies",
+     "offered": "17,800 W",
+     "offered_value": 17800,
+     "offered_unit": "W",
+     "quote": "4. Load loss at 75 deg C: 17,800 W",
+     "file": "offer_suraj.txt",
+     "line": 7,
+     "reason": ""
+    },
+    {
+     "id": "R6",
+     "status": "complies",
+     "offered": "Dyn11",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "5. Vector group Dyn11",
+     "file": "offer_suraj.txt",
+     "line": 8,
+     "reason": ""
+    },
+    {
+     "id": "R7",
+     "status": "complies",
+     "offered": "electrolytic copper",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "6. Windings: electrolytic copper",
+     "file": "offer_suraj.txt",
+     "line": 9,
+     "reason": ""
+    },
+    {
+     "id": "R8",
+     "status": "complies",
+     "offered": "50 \u00b0C",
+     "offered_value": 50,
+     "offered_unit": "\u00b0C",
+     "quote": "7. Oil temperature rise: 50 deg C",
+     "file": "offer_suraj.txt",
+     "line": 10,
+     "reason": ""
+    },
+    {
+     "id": "R9",
+     "status": "complies",
+     "offered": "OLTC \u00b110% in 1.25% steps",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "8. On-load tap changer, +/-10 % in 1.25 % steps",
+     "file": "offer_suraj.txt",
+     "line": 11,
+     "reason": ""
+    },
+    {
+     "id": "R10",
+     "status": "complies",
+     "offered": "IS 1180 (Part 1)",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "9. Conforming to IS 1180 (Part 1)",
+     "file": "offer_suraj.txt",
+     "line": 12,
+     "reason": ""
+    }
+   ]
+  }
+ ],
+ "_note": "SIMULATED model reply written by Claude for pipeline testing. Not Gemini output."
+}

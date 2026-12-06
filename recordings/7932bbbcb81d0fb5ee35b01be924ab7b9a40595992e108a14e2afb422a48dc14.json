@@ -1,0 +1,284 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 52.11,
+  "tokens_in": 3805,
+  "tokens_out": 3457,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "rfq.txt",
+   "quantity": 2,
+   "unit": "Nos.",
+   "quantity_quote": "Supply and delivery of 2 (Two) Nos. 1000 kVA (800 kW at 0.8 pf, 415V, 3Ph, 50Hz) Prime-Rated",
+   "items": [
+    {
+     "id": "a",
+     "description": "CPCB IV+ acoustic enclosure (<75 dBA @ 1m)",
+     "adder": 650000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(a) CPCB IV+ acoustic enclosure (<75 dBA @ 1m): INR 6,50,000 per DG",
+     "line": 14
+    },
+    {
+     "id": "b",
+     "description": "Exhaust piping (300 mm / 12-inch NB) with residential silencer & 18 m insulated stack",
+     "adder": 380000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(b) Exhaust piping (300 mm / 12-inch NB) with residential silencer & 18 m insulated stack: INR 3,80,000 per DG",
+     "line": 15
+    },
+    {
+     "id": "c",
+     "description": "Common AMF & Auto-Synchronising Panel (2000 A ACB, PLC-based)",
+     "adder": 540000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(c) Common AMF & Auto-Synchronising Panel (2000 A ACB, PLC-based): INR 5,40,000 lump sum",
+     "line": 16
+    },
+    {
+     "id": "d",
+     "description": "Statutory CEIG / HSPCB approval liaison & load trial fuel (1,200 L HSD)",
+     "adder": 210000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(d) Statutory CEIG / HSPCB approval liaison & load trial fuel (1,200 L HSD): INR 2,10,000 lump sum",
+     "line": 17
+    }
+   ],
+   "target_day": 65,
+   "delay_cost_per_day": 75000,
+   "delay_quote": "DG set unloading & foundation placement,8,Exhaust shaft steel support erection,true,65,75000",
+   "delay_file": "schedule.csv",
+   "currency": "INR",
+   "fx": {},
+   "unit_rate_governs": null,
+   "words_prevail": null
+  },
+  "suppliers": [
+   {
+    "name": "Powerica Limited",
+    "files": [
+     "bids\\cummins_powerica.txt"
+    ],
+    "price_total": 20800000,
+    "price_currency": "INR",
+    "price_quote": "1000 kVA CPCB IV+ Silent DG Set: INR 1.04 Crore per DG set (Total INR 2,08,00,000 for 2).",
+    "price_file": "bids\\cummins_powerica.txt",
+    "price_line": 13,
+    "price_basis": "1.04 Crore per DG set x 2",
+    "unit_price": 10400000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 63,
+    "arrival_quote": "Promised arrival at Cyber City site: Day 63 from PO issuance.",
+    "arrival_file": "bids\\cummins_powerica.txt",
+    "arrival_line": 16,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "CPCB IV+ acoustic canopy (<75 dBA) and common 2000A PLC AMF/Auto-Synchronising Panel are included.",
+      "file": "bids\\cummins_powerica.txt",
+      "line": 20
+     },
+     {
+      "id": "b",
+      "status": "excluded",
+      "quote": "Exhaust stack work beyond the flexible bellow (300 mm NB piping, cladding, and supporting structure)",
+      "file": "bids\\cummins_powerica.txt",
+      "line": 22
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "common 2000A PLC AMF/Auto-Synchronising Panel are included.",
+      "file": "bids\\cummins_powerica.txt",
+      "line": 20
+     },
+     {
+      "id": "d",
+      "status": "excluded",
+      "quote": "HSPCB/CEIG statutory liaison + trial diesel are in buyer's account.",
+      "file": "bids\\cummins_powerica.txt",
+      "line": 23
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "KOEL Green Power Solutions",
+    "files": [
+     "bids\\kirloskar_koel_green.txt"
+    ],
+    "price_total": 19960000,
+    "price_currency": "INR",
+    "price_quote": "Unit Price (FOR Gurugram, ex-GST): INR 99,8O,000 per DG set.",
+    "price_file": "bids\\kirloskar_koel_green.txt",
+    "price_line": 7,
+    "price_basis": "99,80,000 per DG set x 2",
+    "unit_price": 9980000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 68,
+    "arrival_quote": "Promised Site Arrival: Day 68 from PO date.",
+    "arrival_file": "bids\\kirloskar_koel_green.txt",
+    "arrival_line": 8,
+    "items": [
+     {
+      "id": "a",
+      "status": "excluded",
+      "quote": "Canopy is weather-proof only (85 dBA); CPCB IV+ acoustic enclosure (<75 dBA) excluded.",
+      "file": "bids\\kirloskar_koel_green.txt",
+      "line": 13
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "18m insulated 300 mm exhaust piping with silencer, common 2000A AMF/Auto-Sync Panel.",
+      "file": "bids\\kirloskar_koel_green.txt",
+      "line": 9
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "common 2000A AMF/Auto-Sync Panel.",
+      "file": "bids\\kirloskar_koel_green.txt",
+      "line": 9
+     },
+     {
+      "id": "d",
+      "status": "excluded",
+      "quote": "CEIG/HSPCB liaison & trial fuel excluded.",
+      "file": "bids\\kirloskar_koel_green.txt",
+      "line": 13
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": [
+     "OCR character 'O' in '99,8O,000' interpreted as digit '0' (INR 99,80,000 unit price)."
+    ]
+   },
+   {
+    "name": "Mahindra Powerol",
+    "files": [
+     "bids\\mahindra_powerol_dg.txt"
+    ],
+    "price_total": 20760000,
+    "price_currency": "INR",
+    "price_quote": "| 1    | 1000 kVA CPCB IV+ Silent DG Set (<75 dBA canopy)   | 2   | 1,03,80,000 | 2,07,60,000 |",
+    "price_file": "bids\\mahindra_powerol_dg.txt",
+    "price_line": 6,
+    "price_basis": "1,03,80,000 x 2",
+    "unit_price": 10380000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 67,
+    "arrival_quote": "Delivery: Day 67 from PO (FOR Gurugram).",
+    "arrival_file": "bids\\mahindra_powerol_dg.txt",
+    "arrival_line": 10,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "1000 kVA CPCB IV+ Silent DG Set (<75 dBA canopy)",
+      "file": "bids\\mahindra_powerol_dg.txt",
+      "line": 6
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "300 mm Exhaust Stack (18 m insulated)*",
+      "file": "bids\\mahindra_powerol_dg.txt",
+      "line": 8
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Common 2000A AMF & Auto-Sync Panel",
+      "file": "bids\\mahindra_powerol_dg.txt",
+      "line": 7
+     },
+     {
+      "id": "d",
+      "status": "excluded",
+      "quote": "* CEIG & HSPCB statutory approval liaison and 1,200 L HSD for site load trial are excluded.",
+      "file": "bids\\mahindra_powerol_dg.txt",
+      "line": 14
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Sterling & Wilson",
+    "files": [
+     "bids\\sterling_wilson_dg.txt",
+     "amendments\\2026-10-12_sterling_rev1.txt",
+     "amendments\\2026-10-20_sterling_rev2.txt"
+    ],
+    "price_total": 20620000,
+    "price_currency": "INR",
+    "price_quote": "now including the common 2000A AMF & Auto-Synchronising Panel within a revised firm unit price of INR 103.10 lakh per DG set (INR 2,06,20,000 for 2 sets, all required items included).",
+    "price_file": "amendments\\2026-10-20_sterling_rev2.txt",
+    "price_line": 10,
+    "price_basis": "103.10 lakh per DG set x 2",
+    "unit_price": 10310000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 65,
+    "arrival_quote": "allowing us to commit a revised promised arrival of Day 65 at Cyber City.",
+    "arrival_file": "amendments\\2026-10-20_sterling_rev2.txt",
+    "arrival_line": 9,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "acoustic canopy, 18m insulated 12-inch exhaust stack, and CEIG/HSPCB liaison with 1,200 L trial HSD are included.",
+      "file": "bids\\sterling_wilson_dg.txt",
+      "line": 17
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "acoustic canopy, 18m insulated 12-inch exhaust stack, and CEIG/HSPCB liaison with 1,200 L trial HSD are included.",
+      "file": "bids\\sterling_wilson_dg.txt",
+      "line": 17
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "now including the common 2000A AMF & Auto-Synchronising Panel within a revised firm unit price",
+      "file": "amendments\\2026-10-20_sterling_rev2.txt",
+      "line": 10
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "acoustic canopy, 18m insulated 12-inch exhaust stack, and CEIG/HSPCB liaison with 1,200 L trial HSD are included.",
+      "file": "bids\\sterling_wilson_dg.txt",
+      "line": 17
+     }
+    ],
+    "conditional_offers_ignored": [
+     "We can shave off INR 2,00,000 lump sum if Aravalli waives the 10% Performance Bank Guarantee."
+    ],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+REQUEST FOR QUOTATION (RFQ)
+RFQ Ref: DBL/ENG/FP/2026/089
+Date: 04 October 2026
+Buyer: Deccan Biopharma Ltd., Bommasandra Industrial Area, Bengaluru - 560099
+Project: Formulation Block B - Fire Hydrant & Sprinkler Pump House
+
+1. REQUIREMENT SUMMARY
+Supply, testing, and delivery of 2 (Two) Complete UL/FM Listed Fire Pump Sets.
+Each complete set comprises:
+  - 1 No. Main Electric Motor Driven Fire Pump (2850 LPM @ 88 m head, 110 kW electric motor)
+  - 1 No. Diesel Engine Driven Standby Fire Pump (2850 LPM @ 88 m head)
+  - 1 No. Electric Jockey Pump (180 LPM @ 88 m head)
+
+2. REQUIRED SUPPLY AND WORK ITEMS & COST ADDERS
+Quoted rates must be ex-GST (18% payable at actuals) and include the following required items.
+If a bid excludes any item, the buyer adder below will be applied during bid leveling:
+  (a) UL/FM listed automatic fire pump controllers (electric + diesel + jockey): INR 3,60,000 per set
+  (b) 990-litre double-walled diesel day tank with fuel piping & level gauge: INR 1,25,000 per set
+  (c) Suction & discharge header manifold (150 mm / 6-inch NB Sch 40) with OS&Y gate valves: INR 2,80,000 per set
+  (d) Third-party hydrostatic witness testing & NFPA-20 site acceptance commissioning: INR 1,40,000 lump sum
+
+3. DELIVERY SCHEDULE & EVALUATION BASIS
+Target arrival day and daily delay cost are governed by the delivery-gated line in schedule.csv.
+Evaluation formula (strict):
+  landed cost = quantity x unit price + stated adders for each required item that a bid excludes + delay_cost_per_day x max(0, promised arrival day - target day).
+No forecasting: do NOT adjust promised arrival days using history.csv.
+Unconditional offers only: conditional discounts tied to advance payment or zero retention
+will not be applied.
+
+4. GENERAL COMMERCIAL TERMS (INFO ONLY)
+- Bid Security (EMD): 2.5% | Performance Bank Guarantee: 10% | Warranty: 18 months | Validity: 60 days

@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 14.08,
+  "tokens_in": 936,
+  "tokens_out": 631,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "a",
+   "quantity": 5,
+   "unit": "instruments",
+   "quantity_quote": "We request 5 instruments.",
+   "items": [],
+   "target_day": 11,
+   "delay_cost_per_day": 75,
+   "delay_quote": "For arrival after day 11 from purchase order charge INR 75 per day late, without grace or cap.",
+   "delay_file": "a",
+   "currency": "INR",
+   "fx": {},
+   "unit_rate_governs": null,
+   "words_prevail": null
+  },
+  "suppliers": [
+   {
+    "name": "Copper Finch",
+    "files": [
+     "0"
+    ],
+    "price_total": 2265,
+    "price_currency": "INR",
+    "price_quote": "We offer the full lot at INR 2265.",
+    "price_file": "0",
+    "price_line": 2,
+    "price_basis": "stated lot price",
+    "unit_price": 453,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 13,
+    "arrival_quote": "Firm arrival on day 13 from purchase order.",
+    "arrival_file": "0",
+    "arrival_line": 3,
+    "items": [],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Mango Field",
+    "files": [
+     "1"
+    ],
+    "price_total": 2350,
+    "price_currency": "INR",
+    "price_quote": "We offer the full lot at INR 2350.",
+    "price_file": "1",
+    "price_line": 2,
+    "price_basis": "stated lot price",
+    "unit_price": 470,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 11,
+    "arrival_quote": "Firm arrival on day 11 from purchase order.",
+    "arrival_file": "1",
+    "arrival_line": 3,
+    "items": [],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

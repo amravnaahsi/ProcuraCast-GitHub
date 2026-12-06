@@ -1,0 +1,360 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 35.11,
+  "tokens_in": 1109,
+  "tokens_out": 4099,
+  "error": null
+ },
+ "response": {
+  "requirements": [
+   {
+    "id": "R1",
+    "parameter": "Rated current",
+    "text": "Clause 4.1  Rated current: 2500 A",
+    "operator": "=",
+    "value": 2500,
+    "value_max": null,
+    "unit": "A",
+    "options": [],
+    "mandatory": true,
+    "quote": "Clause 4.1  Rated current: 2500 A",
+    "file": "acb_spec.txt",
+    "line": 2
+   },
+   {
+    "id": "R2",
+    "parameter": "Ultimate breaking capacity Icu",
+    "text": "Clause 4.2  Ultimate breaking capacity Icu: 50 kA minimum at 415 V",
+    "operator": ">=",
+    "value": 50,
+    "value_max": null,
+    "unit": "kA",
+    "options": [],
+    "mandatory": true,
+    "quote": "Clause 4.2  Ultimate breaking capacity Icu: 50 kA minimum at 415 V",
+    "file": "acb_spec.txt",
+    "line": 3
+   },
+   {
+    "id": "R3",
+    "parameter": "Poles",
+    "text": "Clause 4.3  Poles: 4P",
+    "operator": "one_of",
+    "value": null,
+    "value_max": null,
+    "unit": null,
+    "options": [
+     "4P"
+    ],
+    "mandatory": true,
+    "quote": "Clause 4.3  Poles: 4P",
+    "file": "acb_spec.txt",
+    "line": 4
+   },
+   {
+    "id": "R4",
+    "parameter": "Release",
+    "text": "Clause 4.4  Release: microprocessor based with LSIG protection",
+    "operator": "text",
+    "value": null,
+    "value_max": null,
+    "unit": null,
+    "options": [],
+    "mandatory": true,
+    "quote": "Clause 4.4  Release: microprocessor based with LSIG protection",
+    "file": "acb_spec.txt",
+    "line": 5
+   },
+   {
+    "id": "R5",
+    "parameter": "Enclosure degree of protection",
+    "text": "Clause 4.5  Enclosure degree of protection: IP54",
+    "operator": "one_of",
+    "value": null,
+    "value_max": null,
+    "unit": null,
+    "options": [
+     "IP54"
+    ],
+    "mandatory": true,
+    "quote": "Clause 4.5  Enclosure degree of protection: IP54",
+    "file": "acb_spec.txt",
+    "line": 6
+   },
+   {
+    "id": "R6",
+    "parameter": "Standard",
+    "text": "Clause 4.6  Standard: IEC 60947-2",
+    "operator": "text",
+    "value": null,
+    "value_max": null,
+    "unit": null,
+    "options": [],
+    "mandatory": true,
+    "quote": "Clause 4.6  Standard: IEC 60947-2",
+    "file": "acb_spec.txt",
+    "line": 7
+   },
+   {
+    "id": "R7",
+    "parameter": "Make",
+    "text": "Clause 4.7  Make: Schneider Masterpact MTZ or approved equal",
+    "operator": "text",
+    "value": null,
+    "value_max": null,
+    "unit": null,
+    "options": [],
+    "mandatory": true,
+    "quote": "Clause 4.7  Make: Schneider Masterpact MTZ or approved equal",
+    "file": "acb_spec.txt",
+    "line": 8
+   },
+   {
+    "id": "R8",
+    "parameter": "Operation",
+    "text": "Clause 4.8  Operation: motorised, 240 V AC",
+    "operator": "text",
+    "value": null,
+    "value_max": null,
+    "unit": null,
+    "options": [],
+    "mandatory": true,
+    "quote": "Clause 4.8  Operation: motorised, 240 V AC",
+    "file": "acb_spec.txt",
+    "line": 9
+   },
+   {
+    "id": "R9",
+    "parameter": "Auxiliary contacts",
+    "text": "Clause 4.9  Auxiliary contacts: minimum 4NO + 4NC",
+    "operator": "text",
+    "value": null,
+    "value_max": null,
+    "unit": null,
+    "options": [],
+    "mandatory": true,
+    "quote": "Clause 4.9  Auxiliary contacts: minimum 4NO + 4NC",
+    "file": "acb_spec.txt",
+    "line": 10
+   }
+  ],
+  "suppliers": [
+   {
+    "name": "Pioneer Switchgear",
+    "files": [
+     "compliance_statement_pioneer.txt"
+    ],
+    "responses": [
+     {
+      "id": "R1",
+      "status": "complies",
+      "offered": "2500 A",
+      "offered_value": 2500,
+      "offered_unit": "A",
+      "quote": "| 4.1 | 2500 A | 2500 A | Complied |",
+      "file": "compliance_statement_pioneer.txt",
+      "line": 4,
+      "reason": "Offered 2500 A which complies with the specified rating."
+     },
+     {
+      "id": "R2",
+      "status": "complies",
+      "offered": "65 kA at 415 V",
+      "offered_value": 65,
+      "offered_unit": "kA",
+      "quote": "| 4.2 | 50 kA min | 65 kA at 415 V | Complied (higher) |",
+      "file": "compliance_statement_pioneer.txt",
+      "line": 5,
+      "reason": "Offered 65 kA breaking capacity which exceeds the specified minimum of 50 kA."
+     },
+     {
+      "id": "R3",
+      "status": "complies",
+      "offered": "4P",
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "| 4.3 | 4P | 4P | Complied |",
+      "file": "compliance_statement_pioneer.txt",
+      "line": 6,
+      "reason": "Offered 4-pole configuration as required."
+     },
+     {
+      "id": "R4",
+      "status": "complies",
+      "offered": "Micrologic 5.0 X LSIG",
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "| 4.4 | LSIG | Micrologic 5.0 X LSIG | Complied |",
+      "file": "compliance_statement_pioneer.txt",
+      "line": 7,
+      "reason": "Offered Micrologic 5.0 X with LSIG protection."
+     },
+     {
+      "id": "R5",
+      "status": "deviates",
+      "offered": "IP42",
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "| 4.5 | IP54 | IP42 | Deviation - IP54 panel door kit not offered |",
+      "file": "compliance_statement_pioneer.txt",
+      "line": 8,
+      "reason": "Offered IP42 instead of the specified IP54 protection degree."
+     },
+     {
+      "id": "R6",
+      "status": "complies",
+      "offered": "IEC 60947-2",
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "| 4.6 | IEC 60947-2 | IEC 60947-2 | Complied |",
+      "file": "compliance_statement_pioneer.txt",
+      "line": 9,
+      "reason": "Offered standard IEC 60947-2 compliance."
+     },
+     {
+      "id": "R7",
+      "status": "unverifiable",
+      "offered": "ABB Emax 2 E2.2",
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "| 4.7 | Masterpact MTZ or equal | ABB Emax 2 E2.2 | Equivalent offered |",
+      "file": "compliance_statement_pioneer.txt",
+      "line": 10,
+      "reason": "Offered ABB Emax 2 E2.2 as an equivalent substitute, which requires technical approval."
+     },
+     {
+      "id": "R8",
+      "status": "complies",
+      "offered": "Motor operator 240 V AC",
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "| 4.8 | Motorised 240 V AC | Motor operator 240 V AC | Complied |",
+      "file": "compliance_statement_pioneer.txt",
+      "line": 11,
+      "reason": "Offered motor operator operating at 240 V AC."
+     },
+     {
+      "id": "R9",
+      "status": "complies",
+      "offered": "4NO+4NC",
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "| 4.9 | 4NO+4NC min | 4NO+4NC | Complied |",
+      "file": "compliance_statement_pioneer.txt",
+      "line": 12,
+      "reason": "Offered 4NO+4NC auxiliary contacts."
+     }
+    ]
+   },
+   {
+    "name": "Quantum Electric",
+    "files": [
+     "offer_quantum.txt"
+    ],
+    "responses": [
+     {
+      "id": "R1",
+      "status": "deviates",
+      "offered": "2000 A",
+      "offered_value": 2000,
+      "offered_unit": "A",
+      "quote": "We offer Schneider Masterpact MTZ2 25 H1 breakers, 3P, rated 2000 A, Icu 50 kA at 415 V, Micrologic 2.0 X (LSI) trip unit, conforming to IEC 60947-2, supplied in IP54 enclosures.",
+      "file": "offer_quantum.txt",
+      "line": 5,
+      "reason": "Offered 2000 A current rating which is below the required 2500 A."
+     },
+     {
+      "id": "R2",
+      "status": "complies",
+      "offered": "50 kA at 415 V",
+      "offered_value": 50,
+      "offered_unit": "kA",
+      "quote": "We offer Schneider Masterpact MTZ2 25 H1 breakers, 3P, rated 2000 A, Icu 50 kA at 415 V, Micrologic 2.0 X (LSI) trip unit, conforming to IEC 60947-2, supplied in IP54 enclosures.",
+      "file": "offer_quantum.txt",
+      "line": 5,
+      "reason": "Offered 50 kA at 415 V which meets the 50 kA minimum requirement."
+     },
+     {
+      "id": "R3",
+      "status": "deviates",
+      "offered": "3P",
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "We offer Schneider Masterpact MTZ2 25 H1 breakers, 3P, rated 2000 A, Icu 50 kA at 415 V, Micrologic 2.0 X (LSI) trip unit, conforming to IEC 60947-2, supplied in IP54 enclosures.",
+      "file": "offer_quantum.txt",
+      "line": 5,
+      "reason": "Offered 3P instead of the specified 4P configuration."
+     },
+     {
+      "id": "R4",
+      "status": "deviates",
+      "offered": "Micrologic 2.0 X (LSI)",
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "We offer Schneider Masterpact MTZ2 25 H1 breakers, 3P, rated 2000 A, Icu 50 kA at 415 V, Micrologic 2.0 X (LSI) trip unit, conforming to IEC 60947-2, supplied in IP54 enclosures.",
+      "file": "offer_quantum.txt",
+      "line": 5,
+      "reason": "Offered LSI trip unit instead of required LSIG protection (missing Ground fault protection)."
+     },
+     {
+      "id": "R5",
+      "status": "complies",
+      "offered": "IP54 enclosures",
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "We offer Schneider Masterpact MTZ2 25 H1 breakers, 3P, rated 2000 A, Icu 50 kA at 415 V, Micrologic 2.0 X (LSI) trip unit, conforming to IEC 60947-2, supplied in IP54 enclosures.",
+      "file": "offer_quantum.txt",
+      "line": 5,
+      "reason": "Offered breakers in IP54 enclosures."
+     },
+     {
+      "id": "R6",
+      "status": "complies",
+      "offered": "IEC 60947-2",
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "We offer Schneider Masterpact MTZ2 25 H1 breakers, 3P, rated 2000 A, Icu 50 kA at 415 V, Micrologic 2.0 X (LSI) trip unit, conforming to IEC 60947-2, supplied in IP54 enclosures.",
+      "file": "offer_quantum.txt",
+      "line": 5,
+      "reason": "Conforms to standard IEC 60947-2."
+     },
+     {
+      "id": "R7",
+      "status": "complies",
+      "offered": "Schneider Masterpact MTZ2 25 H1",
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "We offer Schneider Masterpact MTZ2 25 H1 breakers, 3P, rated 2000 A, Icu 50 kA at 415 V, Micrologic 2.0 X (LSI) trip unit, conforming to IEC 60947-2, supplied in IP54 enclosures.",
+      "file": "offer_quantum.txt",
+      "line": 5,
+      "reason": "Offered specified make Schneider Masterpact MTZ series."
+     },
+     {
+      "id": "R8",
+      "status": "deviates",
+      "offered": "manually operated; motor mechanism optional at extra cost",
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "The breakers are manually operated; a motor mechanism can be supplied as an option at extra cost.",
+      "file": "offer_quantum.txt",
+      "line": 6,
+      "reason": "Offered manual operation as standard, with motor mechanism only as an unpriced optional adder."
+     },
+     {
+      "id": "R9",
+      "status": "missing",
+      "offered": null,
+      "offered_value": null,
+      "offered_unit": null,
+      "quote": "The breakers are manually operated; a motor mechanism can be supplied as an option at extra cost.",
+      "file": "offer_quantum.txt",
+      "line": 6,
+      "reason": "Supplier is silent on the provision of auxiliary contacts."
+     }
+    ]
+   }
+  ]
+ }
+}

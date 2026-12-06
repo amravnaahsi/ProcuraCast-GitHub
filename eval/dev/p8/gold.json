@@ -1,0 +1,17 @@
+{
+ "winner": null,
+ "status": "clarify",
+ "landed": {
+  "otis_elevator_india": 23250000,
+  "kone_elevator_india": null,
+  "schindler_india": 23910000,
+  "mitsubishi_elevator": 24510000
+ },
+ "reason": "Genuinely ambiguous exclusion on a winner-deciding item: KONE's superseding Revision 2 (2026-10-22_kone_rev2.txt) states that its crew will 'utilize shaft scaffolding and install fascia plates where coordinated with the main civil contractor; material supply and erection of bamboo/tubular hoistway scaffolding remain subject to civil interface split finalized at kick-off.' It is genuinely ambiguous whether KONE includes or excludes the required hoistway scaffolding & shaft fascia plates (adder = 6 x INR 4,20,000 = INR 25,20,000). If INCLUDED, KONE's landed cost is INR 2,21,10,000 (beating Otis at INR 2,32,50,000 by INR 11.40 lakh). If EXCLUDED, KONE's landed cost is INR 2,46,30,000 (losing to Otis by INR 13.80 lakh). Because this single ambiguous clause flips L1 vs L2, human commercial clarification is required.",
+ "landed_range": {
+  "kone_elevator_india": [
+   22110000,
+   24630000
+  ]
+ }
+}

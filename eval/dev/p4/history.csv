@@ -1,0 +1,6 @@
+configuration,promised_days,actual_days,completed
+1000kVA-CPCB4-Silent,60,74,true
+1000kVA-CPCB4-Silent,65,78,true
+1000kVA-CPCB2-Silent,55,59,true
+1000kVA-CPCB4-Silent,62,71,true
+1000kVA-CPCB4-Silent,66,83,false

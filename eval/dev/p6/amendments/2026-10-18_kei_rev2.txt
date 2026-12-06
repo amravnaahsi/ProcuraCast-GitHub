@@ -1,0 +1,14 @@
+From: Deepak Agarwal <deepak.agarwal@kei-cables.example>
+To: procurement@coromandellogistics.example
+Date: 18 October 2026 14:45 IST
+Subject: Superseding Revision 2 - Final FOR Site Rate & Day 45 Delivery (RFQ-058)
+
+Dear Murali,
+This email supersedes our Revision 1 email dated 13 October 2026. We have secured a direct
+full-truckload backhaul to Chennai and are revising our FOR Sriperumbudur rate (freight and
+transit insurance fully included) down to INR 10,50,000 per 500 m drum (INR 94,50,000 for 9
+drums), and pulling our promised site arrival to Day 45 from PO. Non-returnable steel drums
+and factory witness testing remain included; 11 kV termination kits remain excluded.
+
+Regards,
+Deepak Agarwal

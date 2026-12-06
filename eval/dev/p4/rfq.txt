@@ -1,0 +1,28 @@
+REQUEST FOR QUOTATION (RFQ)
+RFQ Ref: ACP/GGN/DG/2026/022
+Date: 03 October 2026
+Buyer: Aravalli Corporate Plaza LLP, DLF Cyber City Phase 3, Gurugram - 122002
+Project: Tower 4 - Standby Power Plant (CPCB IV+)
+
+1. REQUIREMENT SUMMARY
+Supply and delivery of 2 (Two) Nos. 1000 kVA (800 kW at 0.8 pf, 415V, 3Ph, 50Hz) Prime-Rated
+CPCB IV+ Silent Diesel Generator Sets.
+
+2. REQUIRED SUPPLY AND WORK ITEMS & COST ADDERS
+Unit prices must be ex-GST (18% at actuals) and include the following required items. Any
+excluded item will be leveled using the stated buyer adders below:
+  (a) CPCB IV+ acoustic enclosure (<75 dBA @ 1m): INR 6,50,000 per DG
+  (b) Exhaust piping (300 mm / 12-inch NB) with residential silencer & 18 m insulated stack: INR 3,80,000 per DG
+  (c) Common AMF & Auto-Synchronising Panel (2000 A ACB, PLC-based): INR 5,40,000 lump sum
+  (d) Statutory CEIG / HSPCB approval liaison & load trial fuel (1,200 L HSD): INR 2,10,000 lump sum
+
+3. SCHEDULE & EVALUATION BASIS
+Target arrival day and delay cost per day are defined by the delivery-gated activity in
+schedule.csv.
+Evaluation formula (strict):
+  landed cost = quantity x unit price + stated adders for each required item that a bid excludes + delay_cost_per_day x max(0, promised arrival day - target day).
+No forecasting: do NOT adjust promised arrival days using history.csv.
+Unconditional pricing only: rebates conditional on PBG waivers or advance hikes are excluded.
+
+4. GENERAL TERMS
+- EMD: 2% | PBG: 10% | Warranty: 24 months / 5000 running hours | Validity: 45 days

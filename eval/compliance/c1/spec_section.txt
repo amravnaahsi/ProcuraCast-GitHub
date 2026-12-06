@@ -1,0 +1,11 @@
+VAIGAI TEXTILE PARK - TECHNICAL SPECIFICATION
+Section 22 11 23 - Process Water Transfer Pumps (3 Nos.)
+
+2.1 Each pump shall deliver not less than 120 m3/h at a total head of at least 45 m.
+2.2 Motor rated output shall not exceed 30 kW, TEFC, IE3.
+2.3 Pump efficiency at duty point: minimum 78%.
+2.4 Casing material: ductile iron or cast steel.
+2.5 Shaft sealing: mechanical seal.
+2.6 Synchronous-class speed: 1450 rpm.
+2.7 Performance test at works per ISO 9906 Grade 2B, witnessed.
+2.8 Noise level not exceeding 85 dBA at 1 m.

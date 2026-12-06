@@ -1,0 +1,15 @@
+MALABAR HOSPITALS LIMITED
+Projects Division, Kozhikode
+RFQ: MHL/PRJ/ELEC/2026/77        Date: 06-10-2026
+
+Subject: LT Power Control Centre panels for new oncology block
+
+1. Requirement: Design, manufacture and supply of 4 (Four) Nos. LT Power Control Centre (PCC) panels, 3200 A, 50 kA, form 4b.
+
+2. Mandatory inclusions (adder applied if a bid does not include the item):
+   (a) Type-tested design certificate per IEC 61439 - INR 1,00,000 lump sum
+   (b) Busbar sleeves and shrouding - INR 25,000 per panel
+   (c) Transportation and unloading at site - INR 80,000 lump sum
+   (d) Site erection, testing and commissioning - INR 1,20,000 per panel
+
+3. Evaluation: landed cost = quantity x unit price + adders for excluded items + delay_cost_per_day x max(0, promised arrival day - target day), per schedule.csv. Conditional discounts are not applied.

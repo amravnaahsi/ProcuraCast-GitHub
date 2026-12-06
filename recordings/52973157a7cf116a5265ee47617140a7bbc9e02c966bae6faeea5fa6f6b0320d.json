@@ -1,0 +1,282 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 57.05,
+  "tokens_in": 4176,
+  "tokens_out": 3560,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "rfq.txt",
+   "quantity": 2,
+   "unit": "set",
+   "quantity_quote": "Supply, testing, and delivery of 2 (Two) Complete UL/FM Listed Fire Pump Sets.",
+   "items": [
+    {
+     "id": "a",
+     "description": "UL/FM listed automatic fire pump controllers (electric + diesel + jockey)",
+     "adder": 360000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(a) UL/FM listed automatic fire pump controllers (electric + diesel + jockey): INR 3,60,000 per set",
+     "line": 17
+    },
+    {
+     "id": "b",
+     "description": "990-litre double-walled diesel day tank with fuel piping & level gauge",
+     "adder": 125000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(b) 990-litre double-walled diesel day tank with fuel piping & level gauge: INR 1,25,000 per set",
+     "line": 18
+    },
+    {
+     "id": "c",
+     "description": "Suction & discharge header manifold (150 mm / 6-inch NB Sch 40) with OS&Y gate valves",
+     "adder": 280000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(c) Suction & discharge header manifold (150 mm / 6-inch NB Sch 40) with OS&Y gate valves: INR 2,80,000 per set",
+     "line": 19
+    },
+    {
+     "id": "d",
+     "description": "Third-party hydrostatic witness testing & NFPA-20 site acceptance commissioning",
+     "adder": 140000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(d) Third-party hydrostatic witness testing & NFPA-20 site acceptance commissioning: INR 1,40,000 lump sum",
+     "line": 20
+    }
+   ],
+   "target_day": 70,
+   "delay_cost_per_day": 45000,
+   "delay_quote": "Fire pump skid grouting & alignment,12,Pump room civil & ventilation,true,70,45000",
+   "delay_file": "schedule.csv",
+   "currency": "INR",
+   "fx": null,
+   "unit_rate_governs": null,
+   "words_prevail": null
+  },
+  "suppliers": [
+   {
+    "name": "Armstrong Fluid Technology",
+    "files": [
+     "bids\\armstrong_fluid_tech.txt"
+    ],
+    "price_total": 6700000,
+    "price_currency": "INR",
+    "price_quote": "Price per Complete Set: INR 33,5O,000 (Excl. GST, FOR Bengaluru)",
+    "price_file": "bids\\armstrong_fluid_tech.txt",
+    "price_line": 7,
+    "price_basis": "33,50,000 per set x 2 sets",
+    "unit_price": 3350000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 75,
+    "arrival_quote": "Promised Arrival Day: Day 75 from Purchase Order.",
+    "arrival_file": "bids\\armstrong_fluid_tech.txt",
+    "arrival_line": 8,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Includes: UL/FM controllers, l50 mm NB Sch 40 header manifold with OS&Y valves, third-party hydrostatic witness test and NFPA-20 commissioning.",
+      "file": "bids\\armstrong_fluid_tech.txt",
+      "line": 9
+     },
+     {
+      "id": "b",
+      "status": "excluded",
+      "quote": "Double-wall diesel fuel tank (990 L) excluded due to local PESO fabrication norms.",
+      "file": "bids\\armstrong_fluid_tech.txt",
+      "line": 14
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Includes: UL/FM controllers, l50 mm NB Sch 40 header manifold with OS&Y valves, third-party hydrostatic witness test and NFPA-20 commissioning.",
+      "file": "bids\\armstrong_fluid_tech.txt",
+      "line": 9
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "Includes: UL/FM controllers, l50 mm NB Sch 40 header manifold with OS&Y valves, third-party hydrostatic witness test and NFPA-20 commissioning.",
+      "file": "bids\\armstrong_fluid_tech.txt",
+      "line": 9
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Grundfos Fire India",
+    "files": [
+     "bids\\grundfos_fire_india.txt"
+    ],
+    "price_total": 6560000,
+    "price_currency": "INR",
+    "price_quote": "- Price per complete set: INR 32.80 lakh (Total INR 65,60,000 for 2 sets, FOR site, ex-GST).",
+    "price_file": "bids\\grundfos_fire_india.txt",
+    "price_line": 10,
+    "price_basis": "32.80 lakh per set x 2 sets",
+    "unit_price": 3280000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 72,
+    "arrival_quote": "- Promised site arrival: Day 72 from PO release.",
+    "arrival_file": "bids\\grundfos_fire_india.txt",
+    "arrival_line": 11,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Includes UL/FM controllers (electric, diesel, jockey), 990 L double-walled diesel day tanks with fuel lines, and 6-inch (150 mm) NB Sch 40 suction/discharge header manifolds with OS&Y gate valves.",
+      "file": "bids\\grundfos_fire_india.txt",
+      "line": 12
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "Includes UL/FM controllers (electric, diesel, jockey), 990 L double-walled diesel day tanks with fuel lines, and 6-inch (150 mm) NB Sch 40 suction/discharge header manifolds with OS&Y gate valves.",
+      "file": "bids\\grundfos_fire_india.txt",
+      "line": 12
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Includes UL/FM controllers (electric, diesel, jockey), 990 L double-walled diesel day tanks with fuel lines, and 6-inch (150 mm) NB Sch 40 suction/discharge header manifolds with OS&Y gate valves.",
+      "file": "bids\\grundfos_fire_india.txt",
+      "line": 12
+     },
+     {
+      "id": "d",
+      "status": "excluded",
+      "quote": "NFPA-20 site acceptance testing and third-party hydro witnessing will be billed on man-day basis if needed, as our offer covers factory routine test only.",
+      "file": "bids\\grundfos_fire_india.txt",
+      "line": 20
+     }
+    ],
+    "conditional_offers_ignored": [
+     "If Deccan Biopharma releases a 30% mobilisation advance with zero retention, we can knock off INR 1.80 lakh per set."
+    ],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Kirloskar Fire Systems",
+    "files": [
+     "bids\\kirloskar_fire_systems.txt"
+    ],
+    "price_total": 6840000,
+    "price_currency": "INR",
+    "price_quote": "Total for 2 Sets: INR 68,40,000 (FOR Bommasandra site)",
+    "price_file": "bids\\kirloskar_fire_systems.txt",
+    "price_line": 15,
+    "price_basis": "34,20,000 per set x 2 sets",
+    "unit_price": 3420000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 68,
+    "arrival_quote": "Promised arrival at site: Day 68 from PO date.",
+    "arrival_file": "bids\\kirloskar_fire_systems.txt",
+    "arrival_line": 18,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "UL/FM listed Tornatech controllers, 150 mm NB Sch 40 suction/discharge header manifolds with OS&Y valves, and third-party hydro witnessing plus NFPA-20 site acceptance testing are included in our unit price.",
+      "file": "bids\\kirloskar_fire_systems.txt",
+      "line": 22
+     },
+     {
+      "id": "b",
+      "status": "excluded",
+      "quote": "Fuel System Condition: Fuel storage day tank and associated fuel transfer tubing are to be arranged by site mechanical contractor.",
+      "file": "bids\\kirloskar_fire_systems.txt",
+      "line": 25
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "UL/FM listed Tornatech controllers, 150 mm NB Sch 40 suction/discharge header manifolds with OS&Y valves, and third-party hydro witnessing plus NFPA-20 site acceptance testing are included in our unit price.",
+      "file": "bids\\kirloskar_fire_systems.txt",
+      "line": 22
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "UL/FM listed Tornatech controllers, 150 mm NB Sch 40 suction/discharge header manifolds with OS&Y valves, and third-party hydro witnessing plus NFPA-20 site acceptance testing are included in our unit price.",
+      "file": "bids\\kirloskar_fire_systems.txt",
+      "line": 22
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Mather + Platt Pumps India",
+    "files": [
+     "bids\\mather_platt_pumps.txt",
+     "amendments\\2026-10-15_mather_platt_add1.txt",
+     "amendments\\2026-10-22_mather_platt_add2.txt"
+    ],
+    "price_total": 6340000,
+    "price_currency": "INR",
+    "price_quote": "bringing our per-set price to INR 31,70,000 (INR 63,40,000 for 2 sets).",
+    "price_file": "amendments\\2026-10-15_mather_platt_add1.txt",
+    "price_line": 11,
+    "price_basis": "31,70,000 per set x 2 sets",
+    "unit_price": 3170000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 78,
+    "arrival_quote": "Our revised promised arrival at Bommasandra site is Day 78 from PO date.",
+    "arrival_file": "amendments\\2026-10-22_mather_platt_add2.txt",
+    "arrival_line": 12,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "we hereby upgrade all controllers to UL/FM listed automatic fire pump controllers for an addition of INR 2,40,000 per complete set",
+      "file": "amendments\\2026-10-15_mather_platt_add1.txt",
+      "line": 10
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "| 4    | 990 L Double-Wall Diesel Day Tank + Piping | 2           | Included        | Included       |",
+      "file": "bids\\mather_platt_pumps.txt",
+      "line": 10
+     },
+     {
+      "id": "c",
+      "status": "excluded",
+      "quote": "Footnote (**) exclusion on the 6-inch header manifold remain as stated in Addendum 1",
+      "file": "amendments\\2026-10-22_mather_platt_add2.txt",
+      "line": 11
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "| 5    | 3rd-Party Hydro Witness & NFPA-20 SAT      | 1 Lot       | Included        | Included       |",
+      "file": "bids\\mather_platt_pumps.txt",
+      "line": 11
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

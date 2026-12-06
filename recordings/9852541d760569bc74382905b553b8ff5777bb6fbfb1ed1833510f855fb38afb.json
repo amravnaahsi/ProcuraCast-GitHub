@@ -1,0 +1,279 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 39.73,
+  "tokens_in": 2051,
+  "tokens_out": 2887,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "RFQ.txt",
+   "quantity": 4,
+   "unit": "Nos.",
+   "quantity_quote": "supply of 4 (Four) Nos. LT Power Control Centre (PCC) panels",
+   "items": [
+    {
+     "id": "a",
+     "description": "Type-tested design certificate per IEC 61439",
+     "adder": 100000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "Type-tested design certificate per IEC 61439 - INR 1,00,000 lump sum",
+     "line": 10
+    },
+    {
+     "id": "b",
+     "description": "Busbar sleeves and shrouding",
+     "adder": 25000,
+     "count": 4,
+     "basis": "per_unit",
+     "quote": "Busbar sleeves and shrouding - INR 25,000 per panel",
+     "line": 11
+    },
+    {
+     "id": "c",
+     "description": "Transportation and unloading at site",
+     "adder": 80000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "Transportation and unloading at site - INR 80,000 lump sum",
+     "line": 12
+    },
+    {
+     "id": "d",
+     "description": "Site erection, testing and commissioning",
+     "adder": 120000,
+     "count": 4,
+     "basis": "per_unit",
+     "quote": "Site erection, testing and commissioning - INR 1,20,000 per panel",
+     "line": 13
+    }
+   ],
+   "target_day": 70,
+   "delay_cost_per_day": 25000,
+   "delay_quote": "PCC installation,15,Electrical room civil,true,70,25000",
+   "delay_file": "schedule.csv",
+   "currency": "INR",
+   "fx": {},
+   "unit_rate_governs": true,
+   "words_prevail": true
+  },
+  "suppliers": [
+   {
+    "name": "Kerala Electro Panels",
+    "files": [
+     "kerala.txt"
+    ],
+    "price_total": 10040000,
+    "price_currency": "INR",
+    "price_quote": "| 1 | PCC 3200 A, 50 kA, form 4b | 4 | 25,10,000 | 1,00,40,000 |",
+    "price_file": "kerala.txt",
+    "price_line": 6,
+    "price_basis": "4 x 25,10,000",
+    "unit_price": 2510000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 66,
+    "arrival_quote": "Arrival at site: Day 66 from PO.",
+    "arrival_file": "kerala.txt",
+    "arrival_line": 10,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Type-tested design certificate per IEC 61439 will be submitted after order.",
+      "file": "kerala.txt",
+      "line": 9
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "Included: transportation and unloading at site; erection, testing and commissioning; busbar sleeves and shrouding.",
+      "file": "kerala.txt",
+      "line": 8
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Included: transportation and unloading at site; erection, testing and commissioning; busbar sleeves and shrouding.",
+      "file": "kerala.txt",
+      "line": 8
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "Included: transportation and unloading at site; erection, testing and commissioning; busbar sleeves and shrouding.",
+      "file": "kerala.txt",
+      "line": 8
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Raman Electricals",
+    "files": [
+     "raman_offer.txt",
+     "raman_clarification.txt"
+    ],
+    "price_total": 9600000,
+    "price_currency": "INR",
+    "price_quote": "Rate: Rs 24,00,000 per PCC panel (4 Nos = Rs 96,00,000), ex-GST.",
+    "price_file": "raman_offer.txt",
+    "price_line": 5,
+    "price_basis": "4 x 24,00,000",
+    "unit_price": 2400000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 70,
+    "arrival_quote": "Delivery: Day 70 from PO.",
+    "arrival_file": "raman_offer.txt",
+    "arrival_line": 7,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Our offer includes all required items listed in your RFQ: IEC 61439 type-test certificate, busbar sleeves and shrouding, transportation and unloading at site, and site erection, testing and commissioning.",
+      "file": "raman_offer.txt",
+      "line": 6
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "Our offer includes all required items listed in your RFQ: IEC 61439 type-test certificate, busbar sleeves and shrouding, transportation and unloading at site, and site erection, testing and commissioning.",
+      "file": "raman_offer.txt",
+      "line": 6
+     },
+     {
+      "id": "c",
+      "status": "excluded",
+      "quote": "please note that transportation and unloading at site will be in your account.",
+      "file": "raman_clarification.txt",
+      "line": 5
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "Our offer includes all required items listed in your RFQ: IEC 61439 type-test certificate, busbar sleeves and shrouding, transportation and unloading at site, and site erection, testing and commissioning.",
+      "file": "raman_offer.txt",
+      "line": 6
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Southern Power Systems",
+    "files": [
+     "southern.txt"
+    ],
+    "price_total": 9560000,
+    "price_currency": "INR",
+    "price_quote": "We are pleased to quote Rs.23,90,000.00 each for 4 Nos 3200 A PCC panels, inclusive of type-test certificate (IEC 61439), transportation and unloading at site.",
+    "price_file": "southern.txt",
+    "price_line": 5,
+    "price_basis": "4 x 23,90,000.00",
+    "unit_price": 2390000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 78,
+    "arrival_quote": "Promised arrival: Day 78 from PO.",
+    "arrival_file": "southern.txt",
+    "arrival_line": 8,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "We are pleased to quote Rs.23,90,000.00 each for 4 Nos 3200 A PCC panels, inclusive of type-test certificate (IEC 61439), transportation and unloading at site.",
+      "file": "southern.txt",
+      "line": 5
+     },
+     {
+      "id": "b",
+      "status": "excluded",
+      "quote": "Busbar shrouding: not offered.",
+      "file": "southern.txt",
+      "line": 6
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "We are pleased to quote Rs.23,90,000.00 each for 4 Nos 3200 A PCC panels, inclusive of type-test certificate (IEC 61439), transportation and unloading at site.",
+      "file": "southern.txt",
+      "line": 5
+     },
+     {
+      "id": "d",
+      "status": "excluded",
+      "quote": "Erection, testing and commissioning in client's scope.",
+      "file": "southern.txt",
+      "line": 7
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Volta Switchboards Pvt. Ltd.",
+    "files": [
+     "volta.txt"
+    ],
+    "price_total": 9800000,
+    "price_currency": "INR",
+    "price_quote": "Price per PCC panel: INR 24.5L (ex-GST)",
+    "price_file": "volta.txt",
+    "price_line": 5,
+    "price_basis": "4 x 24,50,000",
+    "unit_price": 2450000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 70,
+    "arrival_quote": "Delivery: 8-10 weeks from approved drawings and PO.",
+    "arrival_file": "volta.txt",
+    "arrival_line": 7,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Type-test certificate per IEC 61439 enclosed. Busbar sleeves & shrouding provided.",
+      "file": "volta.txt",
+      "line": 6
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "Type-test certificate per IEC 61439 enclosed. Busbar sleeves & shrouding provided.",
+      "file": "volta.txt",
+      "line": 6
+     },
+     {
+      "id": "c",
+      "status": "excluded",
+      "quote": "Note: Any item not explicitly mentioned above is excluded.",
+      "file": "volta.txt",
+      "line": 9
+     },
+     {
+      "id": "d",
+      "status": "excluded",
+      "quote": "Note: Any item not explicitly mentioned above is excluded.",
+      "file": "volta.txt",
+      "line": 9
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

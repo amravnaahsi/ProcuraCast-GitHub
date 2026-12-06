@@ -1,0 +1,12 @@
+REQUEST FOR QUOTATION
+RFQ No: CTP/MECH/PMP/2026/07     Date: 12 October 2026
+Buyer: Cauvery Textile Park Ltd, Erode
+
+1. Requirement: 3 (Three) Nos. process water transfer pumps.
+   Technical requirements: flow not less than 120 m3/h; total head at least 45 m; motor rated output not exceeding 30 kW; casing ductile iron or cast steel.
+
+2. Required items (adder applied if excluded):
+   (a) Base frame and coupling guard: INR 40,000 per pump
+   (b) Site commissioning: INR 60,000 lump sum
+
+3. Evaluation: landed cost = quantity x unit price + adders for excluded items + delay_cost_per_day x max(0, promised arrival day - target day), per schedule.csv. Only technically compliant offers are eligible for award.

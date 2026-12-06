@@ -1,0 +1,19 @@
+MATHER + PLATT PUMPS INDIA (WIL-FIRE)
+Quote: MP/BLR/2026/1148 | Date: 09 October 2026 | Ref: DBL/ENG/FP/2026/089
+
+COMPONENT-WISE PRICE TABLE (FOR BOMMASANDRA, EX-GST)
+| Item | Description                                | Qty (Pumps) | Unit Rate (INR) | Subtotal (INR) |
+| ---- | ------------------------------------------ | ----------- | --------------- | -------------- |
+| 1    | Main Electric Fire Pump 2850 LPM (110 kW)* | 2           | 10,80,000       | 21,60,000      |
+| 2    | Diesel Standby Fire Pump 2850 LPM*         | 2           | 16,40,000       | 32,80,000      |
+| 3    | Electric Jockey Pump 180 LPM*              | 2           | 2,10,000        | 4,20,000       |
+| 4    | 990 L Double-Wall Diesel Day Tank + Piping | 2           | Included        | Included       |
+| 5    | 3rd-Party Hydro Witness & NFPA-20 SAT      | 1 Lot       | Included        | Included       |
+TOTAL FOR 2 SETS (6 PUMPS): INR 58,60,000 (equivalent to INR 29,30,000 per complete set)
+
+Delivery: Day 74 from PO.
+Terms: EMD 2.5% | Warranty 18 mos | Validity 45 days | PBG 10% | GST 18% extra.
+
+Footnotes:
+* Controllers quoted are non-UL local CPRI panels; UL/FM listed controllers excluded.
+** Header manifold beyond pump flanges (6" NB) not in supply.

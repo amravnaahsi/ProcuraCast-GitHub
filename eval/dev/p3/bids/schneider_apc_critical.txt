@@ -1,0 +1,17 @@
+SCHNEIDER ELECTRIC IT BUSINESS INDIA (APC)
+Ref: SEIT/HYD/2026/9182 | Date: 10 October 2026 | RFQ: TCDC/HYD/UPS/2026-103
+
+PER-UPS MODULAR BUILDUP TABLE (4 COMPLETE 400 kVA SYSTEMS REQUIRED; EX-GST)
+| Component                                    | Qty per UPS | Unit Rate (INR) | Per-UPS Cost (INR) |
+| -------------------------------------------- | ----------- | --------------- | ------------------ |
+| Galaxy VX/VL 400 kVA Frame & Static Switch‡  | 1           | 12,40,000       | 12,40,000          |
+| 50 kVA Hot-Swap Power Modules                | 8           | 2,35,000        | 18,80,000          |
+| 15-min Li-ion Battery Cabinet (Seismic+BMS)  | 1           | 13,20,000       | 13,20,000          |
+| Load Bank Hire (400 kVA) for 4-hr Site IST   | Lump Sum    | Included        | Included           |
+PER-UPS SUBTOTAL: INR 44,40,000 | TOTAL FOR 4 UPS: INR 1,77,60,000
+
+Promised Site Arrival: Day 82 from PO.
+Terms: EMD 2% | Warranty 24/60 mos | Validity 45 days | Retention 5%.
+
+Footnotes:
+‡ External wall-mount MBS and DC interconnecting cabling between UPS frame and battery cabinets excluded.

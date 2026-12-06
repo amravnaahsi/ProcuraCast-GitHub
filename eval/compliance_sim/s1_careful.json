@@ -1,0 +1,219 @@
+{
+ "_note": "SIMULATED model reply written by Claude for pipeline testing. Not Gemini output.",
+ "requirements": [
+  {
+   "id": "R1",
+   "parameter": "flow",
+   "text": "flow not less than 120 m3/h",
+   "operator": ">=",
+   "value": 120,
+   "value_max": null,
+   "unit": "m3/h",
+   "options": [],
+   "mandatory": true,
+   "quote": "flow not less than 120 m3/h",
+   "file": "rfq.txt",
+   "line": 6
+  },
+  {
+   "id": "R2",
+   "parameter": "head",
+   "text": "total head at least 45 m",
+   "operator": ">=",
+   "value": 45,
+   "value_max": null,
+   "unit": "m",
+   "options": [],
+   "mandatory": true,
+   "quote": "total head at least 45 m",
+   "file": "rfq.txt",
+   "line": 6
+  },
+  {
+   "id": "R3",
+   "parameter": "motor rated output",
+   "text": "not exceeding 30 kW",
+   "operator": "<=",
+   "value": 30,
+   "value_max": null,
+   "unit": "kW",
+   "options": [],
+   "mandatory": true,
+   "quote": "motor rated output not exceeding 30 kW",
+   "file": "rfq.txt",
+   "line": 6
+  },
+  {
+   "id": "R4",
+   "parameter": "casing",
+   "text": "ductile iron or cast steel",
+   "operator": "one_of",
+   "value": null,
+   "value_max": null,
+   "unit": null,
+   "options": [],
+   "mandatory": true,
+   "quote": "casing ductile iron or cast steel",
+   "file": "rfq.txt",
+   "line": 6
+  }
+ ],
+ "suppliers": [
+  {
+   "name": "Kaveri Fluid Systems",
+   "files": [
+    "bid_kaveri.txt"
+   ],
+   "responses": [
+    {
+     "id": "R1",
+     "status": "deviates",
+     "offered": "118 m3/h",
+     "offered_value": 118,
+     "offered_unit": "m3/h",
+     "quote": "118 m3/h at 48 m",
+     "file": "bid_kaveri.txt",
+     "line": 4,
+     "reason": ""
+    },
+    {
+     "id": "R2",
+     "status": "complies",
+     "offered": "48 m",
+     "offered_value": 48,
+     "offered_unit": "m",
+     "quote": "118 m3/h at 48 m",
+     "file": "bid_kaveri.txt",
+     "line": 4,
+     "reason": ""
+    },
+    {
+     "id": "R3",
+     "status": "deviates",
+     "offered": "37 kW",
+     "offered_value": 37,
+     "offered_unit": "kW",
+     "quote": "motor 37 kW TEFC IE3",
+     "file": "bid_kaveri.txt",
+     "line": 4,
+     "reason": ""
+    },
+    {
+     "id": "R4",
+     "status": "complies",
+     "offered": "ductile iron",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "ductile iron casing",
+     "file": "bid_kaveri.txt",
+     "line": 4,
+     "reason": ""
+    }
+   ]
+  },
+  {
+   "name": "Nilgiri Pumps Ltd",
+   "files": [
+    "bid_nilgiri.txt"
+   ],
+   "responses": [
+    {
+     "id": "R1",
+     "status": "complies",
+     "offered": "125 m3/h",
+     "offered_value": 125,
+     "offered_unit": "m3/h",
+     "quote": "Duty: 125 m3/h at 46 m head",
+     "file": "bid_nilgiri.txt",
+     "line": 4,
+     "reason": ""
+    },
+    {
+     "id": "R2",
+     "status": "complies",
+     "offered": "46 m",
+     "offered_value": 46,
+     "offered_unit": "m",
+     "quote": "Duty: 125 m3/h at 46 m head",
+     "file": "bid_nilgiri.txt",
+     "line": 4,
+     "reason": ""
+    },
+    {
+     "id": "R3",
+     "status": "complies",
+     "offered": "40 HP (29.8 kW)",
+     "offered_value": 40,
+     "offered_unit": "HP",
+     "quote": "motor 40 HP (29.8 kW) IE3",
+     "file": "bid_nilgiri.txt",
+     "line": 4,
+     "reason": ""
+    },
+    {
+     "id": "R4",
+     "status": "complies",
+     "offered": "cast steel",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "casing cast steel",
+     "file": "bid_nilgiri.txt",
+     "line": 4,
+     "reason": ""
+    }
+   ]
+  },
+  {
+   "name": "Palani Engineering Works",
+   "files": [
+    "bid_palani.txt"
+   ],
+   "responses": [
+    {
+     "id": "R1",
+     "status": "complies",
+     "offered": "122 m3/h",
+     "offered_value": 122,
+     "offered_unit": "m3/h",
+     "quote": "Performance: 122 m3/h, 47 m head",
+     "file": "bid_palani.txt",
+     "line": 4,
+     "reason": ""
+    },
+    {
+     "id": "R2",
+     "status": "complies",
+     "offered": "47 m",
+     "offered_value": 47,
+     "offered_unit": "m",
+     "quote": "122 m3/h, 47 m head",
+     "file": "bid_palani.txt",
+     "line": 4,
+     "reason": ""
+    },
+    {
+     "id": "R3",
+     "status": "complies",
+     "offered": "30 kW",
+     "offered_value": 30,
+     "offered_unit": "kW",
+     "quote": "30 kW motor",
+     "file": "bid_palani.txt",
+     "line": 4,
+     "reason": ""
+    },
+    {
+     "id": "R4",
+     "status": "complies",
+     "offered": "ductile iron",
+     "offered_value": null,
+     "offered_unit": null,
+     "quote": "ductile iron casing",
+     "file": "bid_palani.txt",
+     "line": 4,
+     "reason": ""
+    }
+   ]
+  }
+ ]
+}

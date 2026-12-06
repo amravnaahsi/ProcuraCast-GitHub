@@ -1,0 +1,23 @@
+From: Meera Krishnan <meera.krishnan@eaton-pq.example>
+To: infra-proc@cloudcore.example
+Date: 10 October 2026 18:20 IST
+Subject: Eaton 93PM 400 kVA UPS Offer - HYD-2 (RFQ-103)
+
+Hi Suresh,
+
+Please find Eaton's quote for 4 nos. 400 kVA Modular UPS systems with 15-min Li-ion backup:
+
+- Unit price: INR 45,20,000 per UPS (INR 1,80,80,000 for 4 units, FOR Hyderabad, excl. GST).
+- Promised arrival: Day 81 from PO.
+- External 800A MBS and DC interconnecting cables are included.
+- EMD 2%, Warranty 24/60 months, Validity 60 days, PBG 10%.
+
+Commercial option: Additional 3% bundle discount applies if CloudCore awards our 5-year
+comprehensive AMC simultaneously.
+
+Clarification before evaluation: BMS SNMP card is included, but seismic Zone-II/III battery
+rack bracing and site load-bank hire for IST are not in our numbers.
+
+Best,
+Meera Krishnan
+Regional Account Manager - Data Centres

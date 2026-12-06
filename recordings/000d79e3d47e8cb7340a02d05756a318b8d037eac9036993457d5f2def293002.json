@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 16.91,
+  "tokens_in": 1052,
+  "tokens_out": 925,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "item_01.txt",
+   "quantity": 1,
+   "unit": "inspection gantries",
+   "quantity_quote": "Please quote for the supply of 1 inspection gantries for Saffron Jetty.",
+   "items": [
+    {
+     "id": "a",
+     "description": "freight",
+     "adder": 4800,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "Required scope: freight. If excluded, add INR 4,800 once per complete order; if expressly included add zero.",
+     "line": 4
+    }
+   ],
+   "target_day": 19,
+   "delay_cost_per_day": 700,
+   "delay_quote": "Required site arrival: Day 19. Charge INR 700 per calendar day after Day 19.",
+   "delay_file": "item_01.txt",
+   "currency": "INR",
+   "fx": {},
+   "unit_rate_governs": false,
+   "words_prevail": false
+  },
+  "suppliers": [
+   {
+    "name": "SILVER RILL",
+    "files": [
+     "item_02.txt"
+    ],
+    "price_total": 120700,
+    "price_currency": "INR",
+    "price_quote": "Commercial total INR 1,20,700.",
+    "price_file": "item_02.txt",
+    "price_line": 3,
+    "price_basis": "stated lot price",
+    "unit_price": 120700,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 19,
+    "arrival_quote": "Site arrival Day 19.",
+    "arrival_file": "item_02.txt",
+    "arrival_line": 3,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Freight included.",
+      "file": "item_02.txt",
+      "line": 3
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Hazel Moor",
+    "files": [
+     "item_03.eml"
+    ],
+    "price_total": 125000,
+    "price_currency": "INR",
+    "price_quote": "Total price INR 1,25,000.",
+    "price_file": "item_03.eml",
+    "price_line": 3,
+    "price_basis": "stated lot price",
+    "unit_price": 125000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 18,
+    "arrival_quote": "Site arrival Day 18.",
+    "arrival_file": "item_03.eml",
+    "arrival_line": 3,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Freight included.",
+      "file": "item_03.eml",
+      "line": 3
+     }
+    ],
+    "conditional_offers_ignored": [
+     "A discount of INR 12,000 applies only if a three-year service contract is placed."
+    ],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

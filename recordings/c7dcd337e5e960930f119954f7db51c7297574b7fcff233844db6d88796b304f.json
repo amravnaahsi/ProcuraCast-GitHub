@@ -1,0 +1,225 @@
+{
+ "meta": {
+  "model": "gemini-3.5-flash",
+  "live": true,
+  "seconds": 31.05,
+  "tokens_in": 1767,
+  "tokens_out": 2333,
+  "error": null
+ },
+ "response": {
+  "rfq": {
+   "file": "rfq.txt",
+   "quantity": 6,
+   "unit": "Nos.",
+   "quantity_quote": "1. Requirement: 6 (Six) Nos. 11 kV, 630 A SF6-insulated Ring Main Units (3-way, 2 load-break + 1 VCB), outdoor, SCADA compatible.",
+   "items": [
+    {
+     "id": "a",
+     "description": "FRTU (field remote terminal unit) with SCADA integration",
+     "adder": 140000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(a) FRTU (field remote terminal unit) with SCADA integration: INR 1,40,000 per RMU",
+     "line": 8
+    },
+    {
+     "id": "b",
+     "description": "Earthing pits (chemical, 2 per RMU)",
+     "adder": 50000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(b) Earthing pits (chemical, 2 per RMU): INR 50,000 lump sum",
+     "line": 9
+    },
+    {
+     "id": "c",
+     "description": "11 kV cable termination kits",
+     "adder": 30000,
+     "count": 1,
+     "basis": "per_unit",
+     "quote": "(c) 11 kV cable termination kits: INR 30,000 per RMU",
+     "line": 10
+    },
+    {
+     "id": "d",
+     "description": "Erection, testing & commissioning",
+     "adder": 240000,
+     "count": 1,
+     "basis": "lump_sum",
+     "quote": "(d) Erection, testing & commissioning: INR 2,40,000 lump sum",
+     "line": 11
+    }
+   ],
+   "target_day": 50,
+   "delay_cost_per_day": 20000,
+   "delay_quote": "RMU installation,10,RMU plinth casting,true,50,20000",
+   "delay_file": "schedule.csv",
+   "currency": "INR",
+   "fx": {},
+   "unit_rate_governs": null,
+   "words_prevail": null
+  },
+  "suppliers": [
+   {
+    "name": "BHARAT ELECTRO CONTROLS",
+    "files": [
+     "bharat.txt"
+    ],
+    "price_total": 6540000,
+    "price_currency": "INR",
+    "price_quote": "Price per RMU: Rs. 10,90,000/-   Total: Rs. 65,40,000/-",
+    "price_file": "bharat.txt",
+    "price_line": 5,
+    "price_basis": "10,90,000 x 6",
+    "unit_price": 1090000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 55,
+    "arrival_quote": "Site arrival: Day 55 from PO",
+    "arrival_file": "bharat.txt",
+    "arrival_line": 6,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "6 Nos. 11 kV SF6 RMU with FRTU & SCADA integration, cable termination kits, erection, testing & commissioning",
+      "file": "bharat.txt",
+      "line": 4
+     },
+     {
+      "id": "b",
+      "status": "excluded",
+      "quote": "Earthing pits in client's scope.",
+      "file": "bharat.txt",
+      "line": 7
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "6 Nos. 11 kV SF6 RMU with FRTU & SCADA integration, cable termination kits, erection, testing & commissioning",
+      "file": "bharat.txt",
+      "line": 4
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "6 Nos. 11 kV SF6 RMU with FRTU & SCADA integration, cable termination kits, erection, testing & commissioning",
+      "file": "bharat.txt",
+      "line": 4
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "Konark Electrotech",
+    "files": [
+     "konark.txt"
+    ],
+    "price_total": 6060000,
+    "price_currency": "INR",
+    "price_quote": "Konark Electrotech offers 6 RMUs at INR 10,10,000 each (INR 60,60,000 for 6), ex-GST.",
+    "price_file": "konark.txt",
+    "price_line": 7,
+    "price_basis": "10,10,000 x 6",
+    "unit_price": 1010000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 50,
+    "arrival_quote": "Promised arrival: Day 50 from PO.",
+    "arrival_file": "konark.txt",
+    "arrival_line": 8,
+    "items": [
+     {
+      "id": "a",
+      "status": "ambiguous",
+      "quote": "FRTU provision will be as per utility approval at execution stage.",
+      "file": "konark.txt",
+      "line": 10
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "Included: earthing pits, termination kits, erection, testing and commissioning.",
+      "file": "konark.txt",
+      "line": 9
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Included: earthing pits, termination kits, erection, testing and commissioning.",
+      "file": "konark.txt",
+      "line": 9
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "Included: earthing pits, termination kits, erection, testing and commissioning.",
+      "file": "konark.txt",
+      "line": 9
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   },
+   {
+    "name": "SAHYADRI SWITCHGEAR LIMITED",
+    "files": [
+     "sahyadri.txt"
+    ],
+    "price_total": 6720000,
+    "price_currency": "INR",
+    "price_quote": "Unit price: INR 11,20,000 per RMU (Total INR 67,20,000), ex-GST, FOR site.",
+    "price_file": "sahyadri.txt",
+    "price_line": 6,
+    "price_basis": "11,20,000 x 6",
+    "unit_price": 1120000,
+    "price_withdrawn": false,
+    "known_part": null,
+    "withdrawn_units": null,
+    "withdrawn_quote": null,
+    "arrival_day": 48,
+    "arrival_quote": "Arrival at site: Day 48 from PO.",
+    "arrival_file": "sahyadri.txt",
+    "arrival_line": 7,
+    "items": [
+     {
+      "id": "a",
+      "status": "included",
+      "quote": "Our price includes FRTU with SCADA integration, two chemical earthing pits per RMU, 11 kV termination kits and complete erection, testing & commissioning.",
+      "file": "sahyadri.txt",
+      "line": 8
+     },
+     {
+      "id": "b",
+      "status": "included",
+      "quote": "Our price includes FRTU with SCADA integration, two chemical earthing pits per RMU, 11 kV termination kits and complete erection, testing & commissioning.",
+      "file": "sahyadri.txt",
+      "line": 8
+     },
+     {
+      "id": "c",
+      "status": "included",
+      "quote": "Our price includes FRTU with SCADA integration, two chemical earthing pits per RMU, 11 kV termination kits and complete erection, testing & commissioning.",
+      "file": "sahyadri.txt",
+      "line": 8
+     },
+     {
+      "id": "d",
+      "status": "included",
+      "quote": "Our price includes FRTU with SCADA integration, two chemical earthing pits per RMU, 11 kV termination kits and complete erection, testing & commissioning.",
+      "file": "sahyadri.txt",
+      "line": 8
+     }
+    ],
+    "conditional_offers_ignored": [],
+    "arithmetic_notes": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+# Old build's six authored examples, first run of the new engine
+2026-12-04T20:19:29+05:30
+XX e1   expected=Mango Field                  got=review  None                           bids 0/2 q=0 conf=None ['Copper Finch', 'Mango Field']
+XX e2   expected=Mango Field                  got=review  None                           bids 0/2 q=0 conf=None ['Copper Finch', 'Mango Field']
+XX e3   expected=Mango Field                  got=review  None                           bids 0/2 q=0 conf=None ['Copper Finch', 'Mango Field']
+XX e4   expected=Mango Field                  got=review  None                           bids 0/2 q=0 conf=None ['Copper Finch', 'Mango Field']
+XX e5   expected=Mango Field                  got=review  None                           bids 0/2 q=0 conf=None ['Copper Finch', 'Mango Field']
+XX e6   expected=Mango Field                  got=review  None                           bids 0/2 q=0 conf=None ['Copper Finch', 'Mango Field']
+
+Decisions 0/6 | landed costs 0/12

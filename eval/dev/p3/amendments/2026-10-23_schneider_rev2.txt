@@ -1,0 +1,14 @@
+From: Nikhil Varma <nikhil.varma@se-critical.example>
+To: infra-proc@cloudcore.example
+Date: 23 October 2026 15:05 IST
+Subject: Superseding Revision 2 - Best & Final Offer SEIT/HYD/2026/9182 (RFQ-103)
+
+Dear Suresh,
+This email supersedes our Revision 1 email dated 16 October 2026. Confirming that DC
+interconnecting cables remain included and promised arrival stays Day 80, we are also
+reducing the 15-min Li-ion Battery Cabinet line item in our 10 October table by INR 80,000
+per UPS (from INR 13,20,000 to INR 12,40,000). This brings our all-in per-UPS rate to
+INR 43,60,000 (INR 1,74,40,000 for 4 systems). External 800A MBS remains excluded.
+
+Regards,
+Nikhil Varma
